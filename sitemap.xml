@@ -91,6 +91,12 @@
     <priority>0.90</priority>
   </url>
   <url>
+    <loc>https://exainfra.in/apps/cellis-ai.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
     <loc>https://exainfra.in/policies/privacy.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
@@ -164,6 +170,12 @@
   </url>
   <url>
     <loc>https://exainfra.in/policies/privacy-exastock.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://exainfra.in/policies/privacy-cellis-ai.html</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>

@@ -19,6 +19,7 @@
 - **`apps/hydrapulse.html`** — HydraPulse (`com.exainfra.hydrapulse`): 100% offline-first hydration tracker, HydraAI coach, Glance widget, and 13 languages.
 - **`apps/scripta-ai.html`** — Scripta AI: Document Writer: 100% private, offline-first AI document editor with on-device AICore/ML Kit intelligence and AES-256-GCM vault.
 - **`apps/exastock.html`** — ExaStock: 100% offline-first inventory control platform with local computer vision AI, Tesseract OCR, and PDF/XLSX corporate reports.
+- **`apps/cellis-ai.html`** — Cellis AI (`com.exainfo.sheetstudio`): 100% offline-first smart spreadsheet studio with native C++/Kotlin calculation engine, on-device OCR, and zero telemetry.
 - **`policies/privacy.html`** — Master Privacy Policy.
 - **`policies/privacy-freshkeeper.html`** — FreshKeeper Google Play Privacy Policy.
 - **`policies/privacy-karyamitra.html`** — KaryaMitra Google Play Privacy Policy.
@@ -32,6 +33,7 @@
 - **`policies/privacy-hydrapulse.html`** — HydraPulse Privacy Policy (`com.exainfra.hydrapulse`).
 - **`policies/privacy-scripta-ai.html`** — Scripta AI: Document Writer Privacy Policy.
 - **`policies/privacy-exastock.html`** — ExaStock Privacy Policy.
+- **`policies/privacy-cellis-ai.html`** — Cellis AI: Smart Spreadsheet Studio Privacy Policy (`com.exainfo.sheetstudio`).
 - **`policies/data-deletion.html`** — User Data & Account Deletion Request Portal.
 - **`policies/terms.html`** — Terms of Service.
 - **`contact.html`** — App Support & Digital Services Desk (wired to `api/contact.php`).
