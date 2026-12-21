@@ -85,7 +85,7 @@
     <priority>0.90</priority>
   </url>
   <url>
-    <loc>https://exainfra.in/apps/stocktime.html</loc>
+    <loc>https://exainfra.in/apps/exastock.html</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
@@ -163,7 +163,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://exainfra.in/policies/privacy-stocktime.html</loc>
+    <loc>https://exainfra.in/policies/privacy-exastock.html</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
