@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KaryaMitra (कार्य मित्र) — Regional Voice-First To-Do Companion | Android App</title>
+  <meta name="description" content="KaryaMitra is a regional voice-first task management and daily workflow companion built for Indian languages with Jetpack Compose, Material 3, and Firebase AI.">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="../assets/favicon-48x48.png">
+  <link rel="shortcut icon" href="../favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body class="sovereign-theme">
+  <!-- National Statutory Compliance Ticker -->
+  <div class="national-ticker-bar">
+    <div class="container ticker-inner">
+      <div class="compliance-status-pill">
+        <span class="live-pulse-dot"></span>
+        <span>ANDROID REGIONAL STABLE: <strong>READY</strong></span>
+      </div>
+      <div class="ticker-text">
+        <span>Designed for <strong>Vernacular Indian Dialects</strong> &bull; <strong>Jetpack Compose &bull; Material 3</strong> &bull; <strong>Microphone Safety Verified</strong> &bull; <strong>Google Play 2026</strong></span>
+      </div>
+      <div class="ticker-node">
+        <span>DEVELOPER: EXAINFRA TECHNOLOGIES</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Navigation Header -->
+  <header class="navbar-terminal" id="mainNavbar">
+    <div class="container nav-container">
+      <a href="../index.html" class="brand-wrap">
+        <div class="brand-emblem">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+            <path d="M2 17l10 5 10-5"></path>
+            <path d="M2 12l10 5 10-5"></path>
+          </svg>
+        </div>
+        <div class="brand-text-col">
+          <div class="brand-title">EXA<span>INFRA</span></div>
+          <div class="brand-sub">APP PUBLISHER &amp; DIGITAL STUDIO</div>
+        </div>
+      </a>
+
+      <!-- Desktop Nav Menu -->
+      <nav class="nav-menu">
+        <a href="../index.html" class="nav-link">Home</a>
+        <a href="../apps/index.html" class="nav-link active">Android Apps</a>
+        <a href="../index.html#services" class="nav-link">Digital Services</a>
+        <a href="../about.html" class="nav-link">About Us</a>
+        <a href="../policies/privacy.html" class="nav-link">Privacy &amp; Policies</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="../contact.html" class="btn btn-primary btn-sm nav-contact-btn">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+          <span>Developer Support</span>
+        </a>
+
+        <!-- Mobile Hamburger Toggle -->
+        <button class="mobile-toggle-btn" id="btnMobileToggle" aria-label="Open Navigation Menu" aria-expanded="false" aria-controls="mobileNavDrawer">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Backdrop & Drawer -->
+  <div class="mobile-nav-backdrop" id="mobileNavBackdrop" onclick="closeMobileNav()"></div>
+  <div class="mobile-nav-drawer" id="mobileNavDrawer" role="dialog" aria-modal="true" aria-label="Mobile Navigation Menu">
+    <div class="mobile-nav-header">
+      <div class="brand-title">EXA<span style="color:var(--saffron-600);">INFRA</span></div>
+      <button class="mobile-close-btn" id="btnMobileClose" aria-label="Close Mobile Menu">&times;</button>
+    </div>
+    <div class="mobile-nav-links">
+      <a href="../index.html" class="mobile-link">Home</a>
+      <a href="../apps/index.html" class="mobile-link active">📱 Published Android Apps</a>
+      <a href="../apps/freshkeeper.html" class="mobile-link">🍏 FreshKeeper</a>
+      <a href="../apps/karyamitra.html" class="mobile-link">🎙️ KaryaMitra</a>
+      <a href="../about.html" class="mobile-link">🏢 About ExaInfra</a>
+      <a href="../policies/privacy.html" class="mobile-link">🛡️ Privacy &amp; Policies</a>
+      <a href="../policies/data-deletion.html" class="mobile-link">🗑️ Data Deletion Portal</a>
+      <a href="../contact.html" class="mobile-link">✉️ Support Desk</a>
+    </div>
+    <div style="margin-top: 1.5rem;">
+      <a href="../contact.html" class="btn btn-primary btn-full" onclick="closeMobileNav()">
+        <span>✉️ Contact Support Desk</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="apps-hero-section">
+    <div class="container">
+      <div class="app-product-header">
+        <div class="app-product-icon-large" style="background: linear-gradient(135deg, #D97706 0%, #EA580C 100%);">
+          🎙️
+        </div>
+        <div class="app-product-meta">
+          <div style="display:flex; align-items:center; gap:0.6rem; margin-bottom:0.4rem;">
+            <span class="app-pill" style="background:rgba(217, 119, 6, 0.25); border-color:#D97706; color:#FDE68A;">
+              ★ GOOGLE PLAY STORE
+            </span>
+            <span class="app-pill">v1.0 &bull; Android 8.0+</span>
+            <span class="app-pill">🇮🇳 Regional First</span>
+          </div>
+          <h1>KaryaMitra (कार्य मित्र)</h1>
+          <p class="app-product-tagline">
+            Your Regional Voice-First Task Companion. Dictate to-dos, manage daily errands, and organize projects across vernacular Indian languages with zero typing barrier.
+          </p>
+
+          <div style="display:flex; gap:1rem; align-items:center; flex-wrap:wrap; margin-top:1.25rem;">
+            <!-- Google Play Store Button -->
+            <a href="https://play.google.com/store/apps/details?id=com.example.todo" target="_blank" rel="noopener" class="btn-google-play">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M3.6 2.3c-.4.4-.6 1-.6 1.8v15.8c0 .8.2 1.4.6 1.8l.1.1 9.3-9.3v-.4L3.7 2.2l-.1.1z" fill="#00E676"/>
+                <path d="M16.1 15.2l-3.1-3.1v-.4l3.1-3.1.1.1 3.7 2.1c1 .6 1 1.5 0 2.1l-3.8 2.3v.1z" fill="#FFD600"/>
+                <path d="M13 11.9L3.6 21.7c.3.3.8.4 1.4.1l11.1-6.4-3.1-3.5z" fill="#F44336"/>
+                <path d="M13 12.1l3.1-3.5L5 2.2c-.6-.3-1.1-.2-1.4.1L13 12.1z" fill="#00B0FF"/>
+              </svg>
+              <div>
+                <span class="play-badge-sub">GET IT ON</span>
+                <span class="play-badge-main">Google Play</span>
+              </div>
+            </a>
+
+            <!-- Dedicated Privacy Policy Link Button -->
+            <a href="../policies/privacy-karyamitra.html" class="btn" style="background:rgba(255, 255, 255, 0.12); color:#FFFFFF; border:1px solid rgba(255, 255, 255, 0.25);">
+              <span>🛡️ Google Play Privacy Policy</span>
+            </a>
+
+            <a href="../policies/data-deletion.html" class="btn" style="background:transparent; color:#94A3B8; border:1px solid rgba(255, 255, 255, 0.15);">
+              <span>🗑️ Data Deletion Portal</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Details Section -->
+  <main class="container">
+    <div class="app-detail-layout">
+
+      <!-- Column 1: App Features, Deep Dive & Permissions -->
+      <div>
+        <div class="section-header-block" style="text-align:left; margin-bottom:1.5rem;">
+          <span class="section-tag" style="background:var(--saffron-light); color:var(--saffron-700); border-color:var(--saffron-border);">
+            VOICE-FIRST UX &bull; ZERO TYPING FRICTION &bull; PRIVACY GUARANTEED
+          </span>
+          <h2 class="section-title" style="font-size:2rem; margin-top:0.4rem;">
+            Empowering Bharat with Voice-Driven Productivity
+          </h2>
+          <p class="section-desc" style="max-width:100%; margin:0;">
+            Most task apps are built solely for English typists. KaryaMitra breaks this divide by enabling intuitive, natural speech dictation in regional Indian languages. Speak your tasks naturally, and let intelligent models categorize deadlines and priorities.
+          </p>
+        </div>
+
+        <!-- 4-Feature Cards Grid -->
+        <div class="app-features-grid">
+          <div class="app-feature-box">
+            <div class="feature-box-icon" style="color:#D97706; background:var(--saffron-light);">
+              🎙️
+            </div>
+            <h3>Vernacular Voice Dictation</h3>
+            <p>
+              Tap and speak in Hindi, Marathi, Telugu, Tamil, Kannada, Bengali, Gujarati, or Hinglish. Instantaneous acoustic conversion into organized task checklists.
+            </p>
+          </div>
+
+          <div class="app-feature-box">
+            <div class="feature-box-icon" style="color:#059669; background:var(--emerald-light);">
+              ✨
+            </div>
+            <h3>Smart AI Due Date Parsing</h3>
+            <p>
+              Say *"कल शाम 5 बजे किराना लाना"* and KaryaMitra automatically extracts the title, sets tomorrow 5:00 PM as the deadline, and assigns priority.
+            </p>
+          </div>
+
+          <div class="app-feature-box">
+            <div class="feature-box-icon" style="color:#0284C7; background:var(--blue-light);">
+              ⚡
+            </div>
+            <h3>Ultra-Lightweight &amp; Fast</h3>
+            <p>
+              Engineered with Jetpack Compose and optimized for high performance on affordable Android handsets (supports Android 8.0 Oreo through Android 15).
+            </p>
+          </div>
+
+          <div class="app-feature-box">
+            <div class="feature-box-icon" style="color:#7C3AED; background:#F5F3FF;">
+              🛡️
+            </div>
+            <h3>No Ambient Listening</h3>
+            <p>
+              Microphone access is strictly gated behind physical user clicks. We never record background audio or listen when the app is idle.
+            </p>
+          </div>
+        </div>
+
+        <!-- Google Play Permissions Transparency Card -->
+        <div style="background:var(--bg-card); border:1px solid var(--border-card); border-radius:var(--radius-lg); padding:2rem; margin-top:2rem; box-shadow:var(--shadow-sm);">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem; flex-wrap:wrap; gap:0.5rem;">
+            <h3 style="font-size:1.25rem; color:var(--navy-authority); margin:0;">
+              🛡️ Google Play Permissions Transparency
+            </h3>
+            <a href="../policies/privacy-karyamitra.html" style="font-size:0.85rem; color:var(--saffron-600); font-weight:700; text-decoration:none;">
+              Read Full Play Store Policy &rarr;
+            </a>
+          </div>
+          <p style="font-size:0.9rem; color:var(--text-secondary); line-height:1.7; margin-bottom:1.25rem;">
+            In conformance with Google Play Store Safety section guidelines, KaryaMitra discloses its exact audio usage policy:
+          </p>
+
+          <div class="policy-table-wrap" style="margin:0;">
+            <table class="policy-table">
+              <thead>
+                <tr>
+                  <th>Permission</th>
+                  <th>Operational Purpose</th>
+                  <th>Continuous Recording?</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><span class="permission-tag">RECORD_AUDIO</span></td>
+                  <td>Active speech-to-text dictation when the mic button is pressed.</td>
+                  <td><strong>NO</strong> (Zero ambient or background listening)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Column 2: Smartphone Mockup & Technical Specifications -->
+      <div>
+
+        <!-- Realistic Android Device Frame Preview -->
+        <div class="smartphone-frame">
+          <div class="smartphone-notch"></div>
+          <div class="smartphone-screen">
+            <div class="phone-mockup-header">
+              <span>9:41 AM</span>
+              <span>100% 🔋</span>
+            </div>
+
+            <!-- KaryaMitra UI Preview Mockup -->
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem;">
+              <div>
+                <div style="font-size:0.75rem; color:#D97706; font-weight:700;">कार्य मित्र &bull; KARYAMITRA</div>
+                <div style="font-size:1.1rem; font-weight:800; color:#0F172A;">आज के कार्य (Today)</div>
+              </div>
+              <div style="font-size:0.8rem; background:#FEF3C7; color:#92400E; padding:0.2rem 0.5rem; border-radius:12px; font-weight:700;">
+                🇮🇳 हिंदी
+              </div>
+            </div>
+
+            <!-- Task Card 1 -->
+            <div class="phone-mockup-card">
+              <div style="display:flex; align-items:flex-start; gap:0.5rem;">
+                <input type="checkbox" checked style="margin-top:0.25rem;">
+                <div>
+                  <div style="font-size:0.85rem; font-weight:700; text-decoration:line-through; color:#94A3B8;">बिजली बिल भुगतान (EB Bill)</div>
+                  <div style="font-size:0.72rem; color:#059669;">✔ संपन्न (Done at 9:15 AM)</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Task Card 2 -->
+            <div class="phone-mockup-card" style="border-left:4px solid #D97706;">
+              <div style="display:flex; align-items:flex-start; gap:0.5rem;">
+                <input type="checkbox" style="margin-top:0.25rem;">
+                <div>
+                  <div style="font-size:0.85rem; font-weight:700; color:#0F172A;">बैंक मैनेजर से मुलाकात (SBI Branch)</div>
+                  <div style="font-size:0.72rem; color:#D97706; font-weight:600;">⏰ दोपहर 2:30 बजे &bull; उच्च प्राथमिकता</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Task Card 3 -->
+            <div class="phone-mockup-card">
+              <div style="display:flex; align-items:flex-start; gap:0.5rem;">
+                <input type="checkbox" style="margin-top:0.25rem;">
+                <div>
+                  <div style="font-size:0.85rem; font-weight:700; color:#0F172A;">सीमेंट सप्लायर को भुगतान रसीद भेजना</div>
+                  <div style="font-size:0.72rem; color:#64748B;">कल शाम 5:00 बजे तक</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Big Voice Dictation Button Mockup -->
+            <div style="background:linear-gradient(135deg, #D97706 0%, #EA580C 100%); color:#FFF; border-radius:50px; padding:0.85rem 1.25rem; text-align:center; font-size:0.88rem; font-weight:700; margin-top:2.5rem; display:flex; align-items:center; justify-content:center; gap:0.5rem; box-shadow:0 8px 16px rgba(217,119,6,0.3);">
+              <span>🎙️</span> बोलकर कार्य जोड़ें (Tap to Speak)
+            </div>
+          </div>
+        </div>
+
+        <!-- Technical Specification Card -->
+        <div class="spec-box-card">
+          <h3 style="font-size:1.05rem; color:var(--navy-authority); margin-bottom:1rem; border-bottom:1px solid var(--border-card); padding-bottom:0.5rem;">
+            📱 Technical Profile
+          </h3>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Application ID</span>
+            <span class="spec-val" style="font-family:var(--font-mono); font-size:0.78rem;">com.example.todo</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Platform</span>
+            <span class="spec-val">Android (Kotlin)</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Minimum OS</span>
+            <span class="spec-val">Android 8.0 Oreo (API 26)</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Target OS</span>
+            <span class="spec-val">Android 15 (API 35)</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">UI Framework</span>
+            <span class="spec-val">Jetpack Compose &bull; Material 3</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">AI Models</span>
+            <span class="spec-val">Firebase AI Natural Parser</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Audio Mode</span>
+            <span class="spec-val">On-Demand Voice Dictation</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Developer</span>
+            <span class="spec-val">ExaInfra Technologies</span>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer-terminal">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-col">
+          <div class="brand-title" style="margin-bottom:0.75rem; color:#FFFFFF;">EXA<span style="color:var(--saffron-500);">INFRA</span></div>
+          <p style="font-size:0.88rem; color:#94A3B8; line-height:1.65; margin-bottom:1rem;">
+            ExaInfra Technologies — Android &amp; web application publisher and digital services studio built for privacy, speed, and reliability.
+          </p>
+          <div style="font-size:0.78rem; color:#64748B; font-weight:600; letter-spacing:0.04em;">
+            DATA JURISDICTION: REPUBLIC OF INDIA &bull; DPDP ACT 2023
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Android Applications</h4>
+          <ul>
+            <li><a href="freshkeeper.html">FreshKeeper Grocery Tracker</a></li>
+            <li><a href="karyamitra.html">KaryaMitra Regional To-Do</a></li>
+            <li><a href="../policies/privacy-sanatan-ai.html">Sanatan AI Privacy Policy</a></li>
+            <li><a href="../policies/privacy-scalp-vault.html">Scalp Vault Privacy Policy</a></li>
+            <li><a href="../policies/privacy-studio-pro.html">Studio Pro Privacy Policy</a></li>
+            <li><a href="../policies/privacy-timepay-365.html">TimePay 365 Privacy Policy</a></li>
+            <li><a href="../policies/privacy-document-studio.html">Document Studio Privacy Policy</a></li>
+            <li><a href="../policies/privacy-clipforge-ai.html">ClipForge AI Privacy Policy</a></li>
+            <li><a href="../policies/privacy-tynto.html">Tynto Privacy Policy</a></li>
+            <li><a href="../policies/privacy-hydrapulse.html">HydraPulse Privacy Policy</a></li>
+            <li><a href="../policies/privacy-ai-presentation-studio.html">AI Presentation Studio Privacy Policy</a></li>
+            <li><a href="index.html">All Mobile Applications</a></li>
+            <li><a href="../policies/data-deletion.html">User Data Deletion Portal</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Studio &amp; Policies</h4>
+          <ul>
+            <li><a href="../index.html">ExaInfra Studio Home</a></li>
+            <li><a href="../index.html#services">Digital Services</a></li>
+            <li><a href="../about.html">About ExaInfra</a></li>
+            <li><a href="../policies/privacy.html">Master Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Compliance &amp; Support</h4>
+          <p style="font-size:0.85rem; color:#94A3B8; line-height:1.6; margin-bottom:0.75rem;">
+            Google Play verified developer entity and statutory data protection office.
+          </p>
+          <div style="font-size:0.85rem; margin-bottom:0.6rem;">
+            <a href="mailto:privacy@exainfra.in" style="color:var(--saffron-400); text-decoration:none; font-weight:700;">✉ privacy@exainfra.in</a>
+          </div>
+          <div style="font-size:0.78rem; color:#64748B; font-weight:600;">
+            GOOGLE PLAY VERIFIED DEVELOPER
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          &copy; 2026 ExaInfra Technologies. All Rights Reserved. Engineered for Indian Statutory &amp; Google Play Standards.
+        </div>
+        <div style="display:flex; gap:1.5rem; flex-wrap:wrap;">
+          <a href="../policies/privacy-karyamitra.html" style="color:#94A3B8; text-decoration:none;">KaryaMitra Policy</a>
+          <a href="../policies/data-deletion.html" style="color:var(--saffron-400); text-decoration:none; font-weight:600;">Data Deletion</a>
+          <a href="../policies/terms.html" style="color:#94A3B8; text-decoration:none;">Terms of Service</a>
+          <a href="../contact.html" style="color:#94A3B8; text-decoration:none;">Contact Desk</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="../app.js"></script>
+</body>
+</html>
+

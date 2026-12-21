@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About ClipForge AI — 100% Offline Mobile Video Editor | ExaInfra.in</title>
+  <meta name="description" content="ClipForge AI: 100% offline-first Android video studio for Reels, Shorts, and widescreen edits with Media3, Jetpack Compose Material 3, SRT captions, and MP4 H.264/HEVC export.">
+  <link rel="canonical" href="https://exainfra.in/apps/clipforge-ai.html">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0B192C">
+
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="../assets/favicon-48x48.png">
+  <link rel="shortcut icon" href="../favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css?v=20261209">
+</head>
+<body class="sovereign-theme">
+  <!-- Top Status Bar -->
+  <div class="national-ticker-bar">
+    <div class="container ticker-inner">
+      <div class="compliance-status-pill">
+        <span class="live-pulse-dot"></span>
+        <span>OFFLINE MOBILE VIDEO STUDIO: <strong>ZERO CLOUD UPLOADS</strong></span>
+      </div>
+      <div class="ticker-text">
+        <span><strong>Jetpack Compose Material 3</strong> &bull; <strong>AndroidX Media3</strong> &bull; <strong>Room DB</strong> &bull; <strong>H.264 / HEVC Export</strong></span>
+      </div>
+      <div class="ticker-node">
+        <span>PUBLISHER: EXAINFRA TECHNOLOGIES</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Navigation Header -->
+  <header class="navbar-terminal" id="mainNavbar">
+    <div class="container nav-container">
+      <a href="../index.html" class="brand-wrap">
+        <div class="brand-emblem">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+            <path d="M2 17l10 5 10-5"></path>
+            <path d="M2 12l10 5 10-5"></path>
+          </svg>
+        </div>
+        <div class="brand-text-col">
+          <div class="brand-title">EXA<span>INFRA</span></div>
+          <div class="brand-sub">APP PUBLISHER &amp; DIGITAL STUDIO</div>
+        </div>
+      </a>
+
+      <!-- Desktop Nav Menu -->
+      <nav class="nav-menu">
+        <a href="../index.html" class="nav-link">Home</a>
+        <a href="../apps/index.html" class="nav-link active">Android Apps</a>
+        <a href="../index.html#services" class="nav-link">Digital Services</a>
+        <a href="../about.html" class="nav-link">About Us</a>
+        <a href="../policies/privacy.html" class="nav-link">Privacy &amp; Policies</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="../contact.html" class="btn btn-primary btn-sm nav-contact-btn">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+          <span>Developer Support</span>
+        </a>
+
+        <button class="mobile-toggle-btn" id="btnMobileToggle" aria-label="Open Navigation Menu" aria-expanded="false" aria-controls="mobileNavDrawer">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Backdrop & Drawer -->
+  <div class="mobile-nav-backdrop" id="mobileNavBackdrop" onclick="closeMobileNav()"></div>
+  <div class="mobile-nav-drawer" id="mobileNavDrawer" role="dialog" aria-modal="true" aria-label="Mobile Navigation Menu">
+    <div class="mobile-nav-header">
+      <div class="brand-title">EXA<span>INFRA</span></div>
+      <button class="mobile-close-btn" id="btnMobileClose" aria-label="Close Mobile Menu">&times;</button>
+    </div>
+    <div class="mobile-nav-links">
+      <a href="../index.html" class="mobile-link">Home</a>
+      <a href="../apps/index.html" class="mobile-link">📱 Published Android Apps</a>
+      <a href="../apps/freshkeeper.html" class="mobile-link">🍏 FreshKeeper</a>
+      <a href="../apps/karyamitra.html" class="mobile-link">🎙️ KaryaMitra</a>
+      <a href="../apps/sanatan-ai.html" class="mobile-link">🕉️ Sanatan AI</a>
+      <a href="../apps/scalp-vault.html" class="mobile-link">🛡️ Scalp Vault</a>
+      <a href="../apps/studio-pro.html" class="mobile-link">🎚️ Studio Pro</a>
+      <a href="../apps/timepay-365.html" class="mobile-link">⏱️ TimePay 365</a>
+      <a href="../apps/document-studio.html" class="mobile-link">📄 Document Studio</a>
+      <a href="../apps/clipforge-ai.html" class="mobile-link active">🎬 ClipForge AI</a>
+      <a href="../about.html" class="mobile-link">🏢 About ExaInfra</a>
+      <a href="../policies/privacy-clipforge-ai.html" class="mobile-link">🔒 ClipForge AI Privacy</a>
+      <a href="../contact.html" class="mobile-link">✉️ Support Desk</a>
+    </div>
+    <div style="margin-top: 1.5rem;">
+      <a href="../contact.html" class="btn btn-primary btn-full" onclick="closeMobileNav()">
+        <span>✉️ Contact Support Desk</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="apps-hero-section">
+    <div class="container">
+      <div class="app-product-header">
+        <div class="app-product-icon-large" style="background: linear-gradient(135deg, #6D28D9 0%, #3B82F6 100%);">
+          🎬
+        </div>
+        <div class="app-product-meta">
+          <div style="display:flex; align-items:center; gap:0.6rem; margin-bottom:0.4rem; flex-wrap:wrap;">
+            <span class="app-pill" style="background:rgba(109, 40, 217, 0.25); border-color:#8B5CF6; color:#DDD6FE;">
+              ★ VIDEO STUDIO
+            </span>
+            <span class="app-pill">100% Offline-First</span>
+            <span class="app-pill">Zero Cloud Uploads</span>
+          </div>
+          <h1>About ClipForge AI</h1>
+          <p class="app-product-tagline">
+            Welcome to <strong>ClipForge AI</strong> — a modern, high-performance video editor designed for creators who demand powerful editing tools without compromising privacy, speed, or creative control.
+          </p>
+
+          <div style="display:flex; gap:1rem; align-items:center; flex-wrap:wrap; margin-top:1.25rem;">
+            <a href="../policies/privacy-clipforge-ai.html" class="btn btn-primary">
+              <span>🔒 ClipForge AI Privacy Policy</span>
+            </a>
+
+            <a href="mailto:contact@exainfra.in" class="btn" style="background:rgba(255, 255, 255, 0.12); color:#FFFFFF; border:1px solid rgba(255, 255, 255, 0.25);">
+              <span>✉️ contact@exainfra.in</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Details Section -->
+  <main class="container">
+    <div class="app-detail-layout">
+
+      <!-- Column 1: Intro, 7 Key Features & Philosophy -->
+      <div>
+        <div class="about-card">
+          <span class="section-tag" style="background:#F5F3FF; color:#6D28D9; border-color:#DDD6FE; margin-bottom:0.75rem;">
+            YOUR MOBILE STUDIO
+          </span>
+          <h2>Edit Videos 100% Offline With Zero Cloud Uploads</h2>
+          <p style="margin-bottom:0;">
+            Whether you're crafting high-energy social media Reels, polished YouTube Shorts, widescreen videos, or square posts, <strong>ClipForge AI</strong> puts a full-featured video production studio right in your pocket.
+          </p>
+        </div>
+
+        <div class="section-header-block" style="text-align:left; margin:2rem 0 1rem;">
+          <span class="section-tag">CAPABILITIES</span>
+          <h2 class="section-title" style="font-size:1.85rem; margin-top:0.35rem;">✨ Key Features</h2>
+        </div>
+
+        <div class="about-card">
+          <ul style="list-style:none; padding:0; margin:0; color:var(--text-secondary); line-height:1.85;">
+            <li>⚡ <strong>Offline-First Architecture:</strong> Edit and render videos anywhere — on a plane, in the field, or offline — with zero data usage or network dependency.</li>
+            <li>🎨 <strong>Precision Canvas &amp; Formatting:</strong> 1-tap aspect ratio presets (📱 9:16 Reel, 🎬 16:9 Widescreen, 🔲 1:1 Square, 4K UHD) with smart face-centering and animated zoom.</li>
+            <li>✂️ <strong>Intuitive Timeline &amp; Trim Controls:</strong> Multi-clip timeline, 100ms precision scrubbing, instant clip splitting, and non-destructive trimming.</li>
+            <li>🎵 <strong>Audio Waveform &amp; Highlights:</strong> Interactive audio waveform inspection, automatic quiet section removal, M4A audio extraction, and looping soundtrack mixing.</li>
+            <li>📝 <strong>Captions &amp; SRT Subtitles:</strong> Add custom clip captions, animate subtitle text, or import/export standard UTF-8 SRT subtitle files.</li>
+            <li>📐 <strong>Creative Templates &amp; Styles:</strong> Browse 100+ subject and rhythm combinations to auto-style your cuts in seconds.</li>
+            <li>🚀 <strong>Flexible Export Options:</strong> Export MP4s in H.264 or HEVC (H.265) with custom bitrate selection, size estimation, and 1-tap quality presets.</li>
+          </ul>
+        </div>
+
+        <!-- Our Philosophy -->
+        <div class="about-card" style="background:var(--emerald-light); border-color:var(--emerald-border);">
+          <h2 style="color:#065F46;">💡 Our Philosophy</h2>
+          <blockquote style="border-left:3px solid #059669; padding-left:0.9rem; margin:0 0 1rem 0; color:#064E3B; font-style:italic; font-weight:600;">
+            "Powerful creative tools should respect your privacy, your device resources, and your data."
+          </blockquote>
+          <ol style="padding-left:1.35rem; color:#065F46; line-height:1.8; margin-bottom:0;">
+            <li><strong>Privacy First:</strong> Your videos are your stories. They stay on your device, always.</li>
+            <li><strong>Speed &amp; Efficiency:</strong> Built natively with modern Android Jetpack Compose and Media3 for smooth performance and fast rendering.</li>
+            <li><strong>No Subscriptions or Lock-In:</strong> Full control over your draft files, local exports, and creative pipeline.</li>
+          </ol>
+        </div>
+
+        <!-- Support & Architecture -->
+        <div class="about-card">
+          <h2>🤝 Support &amp; Technology</h2>
+          <ul style="list-style:disc; padding-left:1.35rem; color:var(--text-secondary); line-height:1.8; margin-bottom:0;">
+            <li><strong>Contact Email:</strong> <a href="mailto:contact@exainfra.in" style="color:var(--saffron-700); font-weight:700;">contact@exainfra.in</a></li>
+            <li><strong>Support Desk:</strong> <a href="../contact.html?subject=ClipForge%20AI%20Support" style="color:var(--saffron-700); font-weight:700;">ExaInfra Support Desk</a></li>
+            <li><strong>Built With:</strong> Kotlin, Jetpack Compose Material 3, AndroidX Media3, Room, and Material Design.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Column 2: Real Screenshot Preview & Technical Specifications -->
+      <div>
+        <div class="smartphone-frame">
+          <div class="smartphone-notch"></div>
+          <div class="smartphone-screen" style="padding:0; min-height:auto; background:#0F172A;">
+            <img src="../assets/clipforge-ai-preview.jpg" alt="ClipForge AI mobile video studio showing Reel preview, -0.1s/+0.1s/Split timeline controls, Templates, Brand, and Export Quality Presets" style="width:100%; height:auto; display:block;" loading="lazy">
+          </div>
+        </div>
+
+        <div class="spec-box-card">
+          <h3 style="font-size:1.05rem; color:var(--navy-authority); margin-bottom:1rem; border-bottom:1px solid var(--border-card); padding-bottom:0.5rem;">
+            📱 Technical &amp; Privacy Profile
+          </h3>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Application</span>
+            <span class="spec-val">ClipForge AI</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Architecture</span>
+            <span class="spec-val">Kotlin, Compose M3, Media3, Room</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Operation Mode</span>
+            <span class="spec-val">100% Offline-First</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Network Access</span>
+            <span class="spec-val">Removed (No Internet Permission)</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Export Codecs</span>
+            <span class="spec-val">MP4 (H.264 / HEVC H.265) &amp; M4A</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Telemetry / Ads</span>
+            <span class="spec-val">None (COPPA &amp; GDPR Safe)</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Contact Email</span>
+            <span class="spec-val">contact@exainfra.in</span>
+          </div>
+
+          <div style="display:flex; flex-direction:column; gap:0.65rem; margin-top:1.25rem;">
+            <a href="../policies/privacy-clipforge-ai.html" class="btn btn-primary btn-full">
+              🔒 Read Privacy Policy
+            </a>
+            <a href="../contact.html?subject=ClipForge%20AI%20Support" class="btn btn-full" style="background:var(--bg-subtle); color:var(--navy-authority); border:1px solid var(--border-card);">
+              ✉️ Contact App Support
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer-terminal">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-col">
+          <div class="brand-title" style="margin-bottom:0.75rem; color:#FFFFFF;">EXA<span style="color:var(--saffron-500);">INFRA</span></div>
+          <p style="font-size:0.88rem; color:#94A3B8; line-height:1.65; margin-bottom:1rem;">
+            ExaInfra Technologies — Android &amp; web application publisher and digital services studio built for privacy, speed, and reliability.
+          </p>
+          <div style="font-size:0.78rem; color:#64748B; font-weight:600; letter-spacing:0.04em;">
+            DATA JURISDICTION: REPUBLIC OF INDIA &bull; DPDP ACT 2023
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Android Applications</h4>
+          <ul>
+            <li><a href="freshkeeper.html">FreshKeeper Grocery Tracker</a></li>
+            <li><a href="karyamitra.html">KaryaMitra Regional To-Do</a></li>
+            <li><a href="sanatan-ai.html">Sanatan AI Devotional Companion</a></li>
+            <li><a href="scalp-vault.html">Scalp Vault Clinical Trichoscopy</a></li>
+            <li><a href="studio-pro.html">Studio Pro Audio Editor &amp; DAW</a></li>
+            <li><a href="timepay-365.html">TimePay 365 Time &amp; Payroll</a></li>
+            <li><a href="document-studio.html">Document Studio PDF &amp; Vault</a></li>
+            <li><a href="clipforge-ai.html">ClipForge AI Video Studio</a></li>
+            <li><a href="tynto.html">Tynto Digital Notebook</a></li>
+            <li><a href="hydrapulse.html">HydraPulse Hydration Tracker</a></li>
+            <li><a href="index.html">All Mobile Applications</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Studio &amp; Policies</h4>
+          <ul>
+            <li><a href="../index.html">ExaInfra Studio Home</a></li>
+            <li><a href="../about.html">About ExaInfra</a></li>
+            <li><a href="../policies/privacy-clipforge-ai.html">ClipForge AI Privacy Policy</a></li>
+            <li><a href="../policies/privacy-tynto.html">Tynto Privacy Policy</a></li>
+            <li><a href="../policies/privacy-hydrapulse.html">HydraPulse Privacy Policy</a></li>
+            <li><a href="../policies/privacy-ai-presentation-studio.html">AI Presentation Studio Privacy Policy</a></li>
+            <li><a href="../policies/privacy.html">Master Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Compliance &amp; Support</h4>
+          <p style="font-size:0.85rem; color:#94A3B8; line-height:1.6; margin-bottom:0.75rem;">
+            Official developer support and privacy compliance desk.
+          </p>
+          <div style="font-size:0.85rem; margin-bottom:0.6rem;">
+            <a href="mailto:contact@exainfra.in" style="color:var(--saffron-400); text-decoration:none; font-weight:700;">✉ contact@exainfra.in</a>
+          </div>
+          <div style="font-size:0.78rem; color:#64748B; font-weight:600;">
+            GOOGLE PLAY VERIFIED DEVELOPER
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          &copy; 2026 ExaInfra Technologies. All Rights Reserved.
+        </div>
+        <div style="display:flex; gap:1.5rem; flex-wrap:wrap;">
+          <a href="../policies/privacy-clipforge-ai.html" style="color:#94A3B8; text-decoration:none;">ClipForge AI Policy</a>
+          <a href="../policies/data-deletion.html" style="color:var(--saffron-400); text-decoration:none; font-weight:600;">Data Deletion</a>
+          <a href="../policies/terms.html" style="color:#94A3B8; text-decoration:none;">Terms of Service</a>
+          <a href="../contact.html" style="color:#94A3B8; text-decoration:none;">Contact Desk</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="../app.js?v=20261209"></script>
+</body>
+</html>

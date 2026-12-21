@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Scripta AI: Document Writer — Private, Offline-First AI Document Workspace | ExaInfra.in</title>
+  <meta name="description" content="Scripta AI: Document Writer is a 100% private, offline-first AI document editor for Android featuring on-device AICore/ML Kit intelligence, AES-256-GCM hardware vault, and multi-format export.">
+  <link rel="canonical" href="https://exainfra.in/apps/scripta-ai.html">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0B192C">
+
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="../assets/favicon-48x48.png">
+  <link rel="shortcut icon" href="../favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css?v=20261209">
+</head>
+<body class="sovereign-theme">
+  <!-- Top Status Bar -->
+  <div class="national-ticker-bar">
+    <div class="container ticker-inner">
+      <div class="compliance-status-pill">
+        <span class="live-pulse-dot"></span>
+        <span>DOCUMENT WORKSPACE: <strong>100% ON-DEVICE</strong></span>
+      </div>
+      <div class="ticker-text">
+        <span><strong>Zero Cloud Latency</strong> &bull; <strong>AES-256-GCM Keystore Vault</strong> &bull; <strong>Android AICore / ML Kit AI</strong> &bull; <strong>Multi-Format Interoperability</strong></span>
+      </div>
+      <div class="ticker-node">
+        <span>PUBLISHER: SCRIPTA AI STUDIO / EXAINFRA</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Navigation Header -->
+  <header class="navbar-terminal" id="mainNavbar">
+    <div class="container nav-container">
+      <a href="../index.html" class="brand-wrap">
+        <div class="brand-emblem">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+            <path d="M2 17l10 5 10-5"></path>
+            <path d="M2 12l10 5 10-5"></path>
+          </svg>
+        </div>
+        <div class="brand-text-col">
+          <div class="brand-title">EXA<span>INFRA</span></div>
+          <div class="brand-sub">APP PUBLISHER &amp; DIGITAL STUDIO</div>
+        </div>
+      </a>
+
+      <!-- Desktop Nav Menu -->
+      <nav class="nav-menu">
+        <a href="../index.html" class="nav-link">Home</a>
+        <a href="../apps/index.html" class="nav-link active">Android Apps</a>
+        <a href="../index.html#services" class="nav-link">Digital Services</a>
+        <a href="../about.html" class="nav-link">About Us</a>
+        <a href="../policies/privacy.html" class="nav-link">Privacy &amp; Policies</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="../contact.html" class="btn btn-primary btn-sm nav-contact-btn">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+          <span>Developer Support</span>
+        </a>
+
+        <button class="mobile-toggle-btn" id="btnMobileToggle" aria-label="Open Navigation Menu" aria-expanded="false" aria-controls="mobileNavDrawer">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Backdrop & Drawer -->
+  <div class="mobile-nav-backdrop" id="mobileNavBackdrop" onclick="closeMobileNav()"></div>
+  <div class="mobile-nav-drawer" id="mobileNavDrawer" role="dialog" aria-modal="true" aria-label="Mobile Navigation Menu">
+    <div class="mobile-nav-header">
+      <div class="brand-title">EXA<span>INFRA</span></div>
+      <button class="mobile-close-btn" id="btnMobileClose" aria-label="Close Mobile Menu">&times;</button>
+    </div>
+    <div class="mobile-nav-links">
+      <a href="../index.html" class="mobile-link">Home</a>
+      <a href="../apps/index.html" class="mobile-link">📱 Published Android Apps</a>
+      <a href="../apps/freshkeeper.html" class="mobile-link">🍏 FreshKeeper</a>
+      <a href="../apps/karyamitra.html" class="mobile-link">🎙️ KaryaMitra</a>
+      <a href="../apps/sanatan-ai.html" class="mobile-link">🕉️ Sanatan AI</a>
+      <a href="../apps/scalp-vault.html" class="mobile-link">🛡️ Scalp Vault</a>
+      <a href="../apps/studio-pro.html" class="mobile-link">🎚️ Studio Pro</a>
+      <a href="../apps/timepay-365.html" class="mobile-link">⏱️ TimePay 365</a>
+      <a href="../apps/document-studio.html" class="mobile-link">📄 Document Studio</a>
+      <a href="../apps/clipforge-ai.html" class="mobile-link">🎬 ClipForge AI</a>
+      <a href="../apps/tynto.html" class="mobile-link">📓 Tynto</a>
+      <a href="../apps/hydrapulse.html" class="mobile-link">💧 HydraPulse</a>
+      <a href="../apps/scripta-ai.html" class="mobile-link active">✍️ Scripta AI</a>
+      <a href="../about.html" class="mobile-link">🏢 About ExaInfra</a>
+      <a href="../policies/privacy-scripta-ai.html" class="mobile-link">🔒 Scripta AI Privacy</a>
+      <a href="../contact.html" class="mobile-link">✉️ Support Desk</a>
+    </div>
+    <div style="margin-top: 1.5rem;">
+      <a href="../contact.html" class="btn btn-primary btn-full" onclick="closeMobileNav()">
+        <span>✉️ Contact Support Desk</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="apps-hero-section">
+    <div class="container">
+      <div class="app-product-header">
+        <div class="app-product-icon-large" style="background: linear-gradient(135deg, #1E1B4B 0%, #312E81 50%, #4338CA 100%); font-size:2.8rem; display:flex; align-items:center; justify-content:center;">
+          ✍️
+        </div>
+        <div class="app-product-meta">
+          <div style="display:flex; align-items:center; gap:0.6rem; margin-bottom:0.4rem; flex-wrap:wrap;">
+            <span class="app-pill" style="background:rgba(99, 102, 241, 0.25); border-color:#6366F1; color:#C7D2FE;">
+              ★ AI DOCUMENT WRITER
+            </span>
+            <span class="app-pill">100% Offline-First</span>
+            <span class="app-pill">Android Keystore AES-256 Vault</span>
+          </div>
+          <h1>About Scripta AI: Document Writer</h1>
+          <p class="app-product-tagline">
+            Welcome to Scripta AI: Document Writer—the private, offline-first writing space built for people who demand full data sovereignty, zero latency, and powerful artificial intelligence without compromising privacy.
+          </p>
+
+          <div style="display:flex; gap:1rem; align-items:center; flex-wrap:wrap; margin-top:1.25rem;">
+            <a href="../policies/privacy-scripta-ai.html" class="btn btn-primary" style="background:#4F46E5; border-color:#6366F1;">
+              <span>🔒 Scripta AI Privacy Policy</span>
+            </a>
+
+            <a href="mailto:contact@exainfra.in" class="btn" style="background:rgba(255, 255, 255, 0.12); color:#FFFFFF; border:1px solid rgba(255, 255, 255, 0.25);">
+              <span>✉️ contact@exainfra.in</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Details Section -->
+  <main class="container">
+    <div class="app-detail-layout">
+
+      <!-- Column 1: Mission, Features, Technical Specifications -->
+      <div>
+        <div class="about-card">
+          <span class="section-tag" style="background:#EEF2FF; color:#4338CA; border-color:#C7D2FE; margin-bottom:0.75rem;">
+            OUR MISSION
+          </span>
+          <h2>Your Words Belong to You, and Only You</h2>
+          <p style="margin-bottom:0.75rem;">
+            In an era where most document applications continuously stream your private thoughts, financial drafts, and business strategies to cloud servers, <strong>Scripta AI</strong> takes a radically different approach: <strong>Your words belong to you, and only you.</strong>
+          </p>
+          <p style="margin-bottom:0;">
+            Our mission is to combine state-of-the-art on-device artificial intelligence with rich text formatting, multi-format export capability, and hardware-backed encryption—delivering a seamless professional workspace that works 100% offline.
+          </p>
+        </div>
+
+        <div class="section-header-block" style="text-align:left; margin:2rem 0 1rem;">
+          <span class="section-tag">WHY SCRIPTA AI?</span>
+          <h2 class="section-title" style="font-size:1.85rem; margin-top:0.35rem;">Core Product Pillars</h2>
+        </div>
+
+        <div class="app-features-grid">
+          <div class="app-feature-box">
+            <div class="feature-box-icon" style="color:#4338CA; background:#EEF2FF;">
+              🛡️
+            </div>
+            <h3>100% Data Sovereignty &amp; Zero Cloud Dependency</h3>
+            <p>
+              Every sentence you type, every document you format, and every AI prompt you run stays strictly inside your device hardware. There are no mandatory accounts, no background analytics, and no remote document uploads.
+            </p>
+          </div>
+
+          <div class="app-feature-box">
+            <div class="feature-box-icon" style="color:#059669; background:var(--emerald-light);">
+              ⚡
+            </div>
+            <h3>Zero Latency Local AI Intelligence</h3>
+            <p>
+              Leveraging on-device neural acceleration (Android AICore, ML Kit GenAI), Scripta AI provides instant text drafting, summarization, proofreading, and smart document formatting with zero network delay.
+            </p>
+          </div>
+
+          <div class="app-feature-box">
+            <div class="feature-box-icon" style="color:#D97706; background:var(--saffron-light);">
+              🔐
+            </div>
+            <h3>Hardware-Backed Encrypted Vault</h3>
+            <p>
+              Protect your most sensitive manuscripts, legal notes, and financial reports. Scripta AI integrates AES-256-GCM hardware encryption backed by the Android Keystore, requiring biometric or device credential verification to unlock private copies.
+            </p>
+          </div>
+
+          <div class="app-feature-box">
+            <div class="feature-box-icon" style="color:#0284C7; background:var(--blue-light);">
+              📑
+            </div>
+            <h3>Multi-Format Interoperability</h3>
+            <p>
+              Import and export all popular document types effortlessly: Microsoft Word (<code>.docx</code>), PDF &amp; protected PDF, HTML web pages (<code>.html</code>), Markdown (<code>.md</code>), Plain Text (<code>.txt</code>), and Data Sheets (<code>.csv</code>, <code>.xlsx</code>).
+            </p>
+          </div>
+
+          <div class="app-feature-box" style="grid-column: 1 / -1;">
+            <div class="feature-box-icon" style="color:#7C3AED; background:#F5F3FF;">
+              📱
+            </div>
+            <h3>Adaptive Across All Android Form Factors</h3>
+            <p>
+              Whether you're writing on an Android Phone, 7" or 10" Tablet, or Foldable display, Scripta AI dynamically adapts its layout with vertical split panes, NavigationRail sidebars, and responsive multi-column document grids.
+            </p>
+          </div>
+        </div>
+
+        <!-- Technical Highlights Table -->
+        <div style="background:var(--bg-card); border:1px solid var(--border-card); border-radius:var(--radius-lg); padding:2rem; margin-bottom:1.5rem; box-shadow:var(--shadow-sm);">
+          <h3 style="font-size:1.25rem; color:var(--navy-authority); margin:0 0 1rem 0;">
+            🛠️ Key Technical Highlights
+          </h3>
+          <div class="policy-table-wrap" style="margin:0;">
+            <table class="policy-table">
+              <thead>
+                <tr>
+                  <th>Component</th>
+                  <th>Technical Specification</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>Architecture</strong></td><td>Modern Android Jetpack Compose, Kotlin 2.0, MVVM &amp; Coroutines</td></tr>
+                <tr><td><strong>Local Database</strong></td><td>Android Room Database with instant revision history snapshots</td></tr>
+                <tr><td><strong>On-Device AI</strong></td><td>Local AICore / ML Kit Prompt API with zero-network transmission</td></tr>
+                <tr><td><strong>Security &amp; Encryption</strong></td><td>Android Security Crypto, Keystore-backed AES-256-GCM Vault</td></tr>
+                <tr><td><strong>Format Engine</strong></td><td>Jsoup, Apache PDFBox Android, ZXing QR, Bouncy Castle Crypto</td></tr>
+                <tr><td><strong>Platform Target</strong></td><td>Android 16 (API 36), Minimum SDK 26 (Android 8.0+)</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Permissions Summary -->
+        <div style="background:var(--bg-card); border:1px solid var(--border-card); border-radius:var(--radius-lg); padding:2rem; margin-bottom:1.5rem; box-shadow:var(--shadow-sm);">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem; flex-wrap:wrap; gap:0.5rem;">
+            <h3 style="font-size:1.25rem; color:var(--navy-authority); margin:0;">
+              🛡️ Minimal Device Permissions
+            </h3>
+            <a href="../policies/privacy-scripta-ai.html" style="font-size:0.85rem; color:#4F46E5; font-weight:700; text-decoration:none;">
+              Read Privacy Policy &rarr;
+            </a>
+          </div>
+          <div class="policy-table-wrap" style="margin:0;">
+            <table class="policy-table">
+              <thead>
+                <tr>
+                  <th>Permission</th>
+                  <th>Purpose</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td><span class="permission-tag">CAMERA</span></td><td>Used solely when manually initiating a local document scan or OCR image capture. Images are processed 100% locally.</td></tr>
+                <tr><td><span class="permission-tag">STORAGE / SAF</span></td><td>Storage Access Framework used strictly to let you select, import, or export document files directly on your device.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="about-card">
+          <h2>Publisher &amp; Support</h2>
+          <p style="margin-bottom:0.6rem;">
+            Scripta AI: Document Writer is published by <strong>Scripta AI Studio</strong> in partnership with <strong>ExaInfra Technologies</strong>.
+          </p>
+          <p style="margin-bottom:0;">
+            <strong>Support &amp; Inquiries:</strong> <a href="mailto:contact@exainfra.in" style="color:var(--saffron-700); font-weight:700;">contact@exainfra.in</a> &bull; <a href="../contact.html?subject=Scripta%20AI%20Support" style="color:var(--saffron-700); font-weight:700;">ExaInfra Developer Desk</a>
+          </p>
+        </div>
+      </div>
+
+      <!-- Column 2: Technical Specifications & Action Card -->
+      <div>
+        <div class="spec-box-card">
+          <h3 style="font-size:1.05rem; color:var(--navy-authority); margin-bottom:1rem; border-bottom:1px solid var(--border-card); padding-bottom:0.5rem;">
+            📱 Technical &amp; Security Profile
+          </h3>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Application Name</span>
+            <span class="spec-val">Scripta AI: Document Writer</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Publisher</span>
+            <span class="spec-val">Scripta AI Studio</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Data Architecture</span>
+            <span class="spec-val">100% On-Device / Offline-First</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Encryption Standard</span>
+            <span class="spec-val">Android Keystore AES-256-GCM</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">AI Processing Engine</span>
+            <span class="spec-val">On-Device AICore &amp; ML Kit</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Supported Formats</span>
+            <span class="spec-val">DOCX, PDF, HTML, MD, TXT, CSV, XLSX</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Developer Support</span>
+            <span class="spec-val">contact@exainfra.in</span>
+          </div>
+
+          <div style="display:flex; flex-direction:column; gap:0.65rem; margin-top:1.25rem;">
+            <a href="../policies/privacy-scripta-ai.html" class="btn btn-primary btn-full" style="background:#4F46E5; border-color:#6366F1;">
+              🔒 Read Privacy Policy
+            </a>
+            <a href="../contact.html?subject=Scripta%20AI%20Support" class="btn btn-full" style="background:var(--bg-subtle); color:var(--navy-authority); border:1px solid var(--border-card);">
+              ✉️ Contact App Support
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer-terminal">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-col">
+          <div class="brand-title" style="margin-bottom:0.75rem; color:#FFFFFF;">EXA<span style="color:var(--saffron-500);">INFRA</span></div>
+          <p style="font-size:0.88rem; color:#94A3B8; line-height:1.65; margin-bottom:1rem;">
+            ExaInfra Technologies &amp; Scripta AI Studio — Android &amp; web application publisher built for data privacy, offline performance, and security.
+          </p>
+          <div style="font-size:0.78rem; color:#64748B; font-weight:600; letter-spacing:0.04em;">
+            DATA JURISDICTION: REPUBLIC OF INDIA &bull; DPDP ACT 2023
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Android Applications</h4>
+          <ul>
+            <li><a href="freshkeeper.html">FreshKeeper Grocery Tracker</a></li>
+            <li><a href="karyamitra.html">KaryaMitra Regional To-Do</a></li>
+            <li><a href="sanatan-ai.html">Sanatan AI Devotional Companion</a></li>
+            <li><a href="scalp-vault.html">Scalp Vault Clinical Trichoscopy</a></li>
+            <li><a href="studio-pro.html">Studio Pro Audio Editor &amp; DAW</a></li>
+            <li><a href="timepay-365.html">TimePay 365 Time &amp; Payroll</a></li>
+            <li><a href="document-studio.html">Document Studio PDF &amp; Vault</a></li>
+            <li><a href="clipforge-ai.html">ClipForge AI Video Studio</a></li>
+            <li><a href="tynto.html">Tynto Digital Notebook</a></li>
+            <li><a href="hydrapulse.html">HydraPulse Hydration Tracker</a></li>
+            <li><a href="scripta-ai.html">Scripta AI Document Writer</a></li>
+            <li><a href="index.html">All Mobile Applications</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Studio &amp; Policies</h4>
+          <ul>
+            <li><a href="../index.html">ExaInfra Studio Home</a></li>
+            <li><a href="../about.html">About ExaInfra</a></li>
+            <li><a href="../policies/privacy-scripta-ai.html">Scripta AI Privacy Policy</a></li>
+            <li><a href="../policies/privacy-tynto.html">Tynto Privacy Policy</a></li>
+            <li><a href="../policies/privacy-hydrapulse.html">HydraPulse Privacy Policy</a></li>
+            <li><a href="../policies/privacy.html">Master Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Compliance &amp; Support</h4>
+          <p style="font-size:0.85rem; color:#94A3B8; line-height:1.6; margin-bottom:0.75rem;">
+            Official developer support and privacy compliance desk.
+          </p>
+          <div style="font-size:0.85rem; margin-bottom:0.6rem;">
+            <a href="mailto:contact@exainfra.in" style="color:var(--saffron-400); text-decoration:none; font-weight:700;">✉ contact@exainfra.in</a>
+          </div>
+          <div style="font-size:0.78rem; color:#64748B; font-weight:600;">
+            GOOGLE PLAY VERIFIED DEVELOPER
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          &copy; 2026 ExaInfra Technologies &amp; Scripta AI Studio. All Rights Reserved.
+        </div>
+        <div style="display:flex; gap:1.5rem; flex-wrap:wrap;">
+          <a href="../policies/privacy-scripta-ai.html" style="color:#94A3B8; text-decoration:none;">Scripta AI Policy</a>
+          <a href="../policies/data-deletion.html" style="color:var(--saffron-400); text-decoration:none; font-weight:600;">Data Deletion</a>
+          <a href="../policies/terms.html" style="color:#94A3B8; text-decoration:none;">Terms of Service</a>
+          <a href="../contact.html" style="color:#94A3B8; text-decoration:none;">Contact Desk</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="../app.js?v=20261209"></script>
+</body>
+</html>

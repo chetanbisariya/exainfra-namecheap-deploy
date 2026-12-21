@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Android Applications Directory | ExaInfra Software Studio</title>
+  <meta name="description" content="Explore high-utility Android applications published by ExaInfra Technologies on Google Play Store, including FreshKeeper and KaryaMitra.">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="../assets/favicon-48x48.png">
+  <link rel="shortcut icon" href="../favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body class="sovereign-theme">
+  <!-- National Statutory Compliance Ticker -->
+  <div class="national-ticker-bar">
+    <div class="container ticker-inner">
+      <div class="compliance-status-pill">
+        <span class="live-pulse-dot"></span>
+        <span>GOOGLE PLAY DEVELOPER NODE: <strong>ACTIVE</strong></span>
+      </div>
+      <div class="ticker-text">
+        <span>Verified Developer Entity &bull; <strong>Google Play Console Verified</strong> &bull; <strong>Jetpack Compose &bull; Edge AI</strong> &bull; <strong>DPDP Act 2023</strong></span>
+      </div>
+      <div class="ticker-node">
+        <span>STUDIO: EXAINFRA MOBILE</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Navigation Header -->
+  <header class="navbar-terminal" id="mainNavbar">
+    <div class="container nav-container">
+      <a href="../index.html" class="brand-wrap">
+        <div class="brand-emblem">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+            <path d="M2 17l10 5 10-5"></path>
+            <path d="M2 12l10 5 10-5"></path>
+          </svg>
+        </div>
+        <div class="brand-text-col">
+          <div class="brand-title">EXA<span>INFRA</span></div>
+          <div class="brand-sub">APP PUBLISHER &amp; DIGITAL STUDIO</div>
+        </div>
+      </a>
+
+      <!-- Desktop Nav Menu -->
+      <nav class="nav-menu">
+        <a href="../index.html" class="nav-link">Home</a>
+        <a href="../apps/index.html" class="nav-link active">Android Apps</a>
+        <a href="../index.html#services" class="nav-link">Digital Services</a>
+        <a href="../about.html" class="nav-link">About Us</a>
+        <a href="../policies/privacy.html" class="nav-link">Privacy &amp; Policies</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="../contact.html" class="btn btn-primary btn-sm nav-contact-btn">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+          <span>Support Desk</span>
+        </a>
+
+        <!-- Mobile Hamburger Toggle -->
+        <button class="mobile-toggle-btn" id="btnMobileToggle" aria-label="Open Navigation Menu" aria-expanded="false" aria-controls="mobileNavDrawer">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Backdrop & Drawer -->
+  <div class="mobile-nav-backdrop" id="mobileNavBackdrop" onclick="closeMobileNav()"></div>
+  <div class="mobile-nav-drawer" id="mobileNavDrawer" role="dialog" aria-modal="true" aria-label="Mobile Navigation Menu">
+    <div class="mobile-nav-header">
+      <div class="brand-title">EXA<span style="color:var(--saffron-600);">INFRA</span></div>
+      <button class="mobile-close-btn" id="btnMobileClose" aria-label="Close Mobile Menu">&times;</button>
+    </div>
+    <div class="mobile-nav-links">
+      <a href="../index.html" class="mobile-link">Home</a>
+      <a href="../apps/index.html" class="mobile-link active">📱 Published Android Apps</a>
+      <a href="../apps/freshkeeper.html" class="mobile-link">🍏 FreshKeeper</a>
+      <a href="../apps/karyamitra.html" class="mobile-link">🎙️ KaryaMitra</a>
+      <a href="../apps/scripta-ai.html" class="mobile-link">✍️ Scripta AI</a>
+      <a href="../about.html" class="mobile-link">🏢 About ExaInfra</a>
+      <a href="../policies/privacy.html" class="mobile-link">🛡️ Privacy &amp; Policies</a>
+      <a href="../policies/data-deletion.html" class="mobile-link">🗑️ Data Deletion Portal</a>
+      <a href="../contact.html" class="mobile-link">✉️ Support Desk</a>
+    </div>
+    <div style="margin-top: 1.5rem;">
+      <a href="../contact.html" class="btn btn-primary btn-full" onclick="closeMobileNav()">
+        <span>✉️ Contact Support Desk</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="apps-hero-section">
+    <div class="container" style="text-align:center;">
+      <div style="display:inline-flex; align-items:center; gap:0.5rem; background:rgba(255,255,255,0.1); border:1px solid rgba(255,255,255,0.2); padding:0.35rem 0.85rem; border-radius:var(--radius-full); margin-bottom:1.25rem;">
+        <span style="color:#00E676; font-size:0.9rem;">●</span>
+        <span style="font-size:0.8rem; font-weight:700; letter-spacing:0.04em;">EXAINFRA MOBILE APPLICATION STUDIO</span>
+      </div>
+
+      <h1 style="font-size:2.75rem; font-weight:800; color:#FFFFFF; margin-bottom:1rem; letter-spacing:-0.02em;">
+        High-Utility Android Applications,<br>
+        <span class="highlight-saffron" style="color:var(--saffron-500);">Engineered for Privacy &amp; Performance.</span>
+      </h1>
+
+      <p style="font-size:1.1rem; color:#94A3B8; max-width:700px; margin:0 auto 2rem auto; line-height:1.7;">
+        Explore native Android applications built with Jetpack Compose, on-device Edge AI, and strict privacy standards. Fully compliant with Google Play Console policies and statutory Indian DPDP Act guidelines.
+      </p>
+
+      <div style="display:flex; justify-content:center; gap:1rem; flex-wrap:wrap;">
+        <a href="#apps-grid" class="btn btn-primary">
+          <span>📱 Browse Mobile Apps</span>
+        </a>
+        <a href="../about.html" class="btn" style="background:rgba(255,255,255,0.1); color:#FFFFFF; border:1px solid rgba(255,255,255,0.2);">
+          <span>🏢 About ExaInfra Studio</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Applications Catalog Grid -->
+  <main class="container" id="apps-grid" style="padding:4rem 0 5rem 0;">
+    <div class="section-header-block" style="text-align:center; margin-bottom:3rem;">
+      <span class="section-tag">GOOGLE PLAY CERTIFIED PORTFOLIO</span>
+      <h2 class="section-title">Published &amp; Production Android Apps</h2>
+      <p class="section-desc" style="max-width:650px; margin:0 auto;">
+        Each app features transparent device permission disclosures, offline-first data persistence, and dedicated Google Play policy endpoints.
+      </p>
+    </div>
+
+    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(360px, 1fr)); gap:2rem;">
+
+      <!-- Card 1: FreshKeeper -->
+      <div class="app-catalog-card app-card-freshkeeper">
+        <div style="display:flex; gap:1.25rem; align-items:flex-start; margin-bottom:1.25rem;">
+          <div style="width:68px; height:68px; border-radius:16px; background:linear-gradient(135deg, #059669 0%, #10B981 100%); display:flex; align-items:center; justify-content:center; font-size:2.25rem; flex-shrink:0; box-shadow:0 4px 12px rgba(5,150,105,0.25);">
+            🍏
+          </div>
+          <div>
+            <div style="display:flex; gap:0.4rem; align-items:center; margin-bottom:0.25rem;">
+              <span style="font-size:0.75rem; font-weight:700; background:#E8F5E9; color:#1B5E20; padding:0.15rem 0.45rem; border-radius:4px;">
+                HOUSEHOLD UTILITY
+              </span>
+              <span style="font-size:0.75rem; color:var(--text-muted);">v1.0 &bull; Android 14+</span>
+            </div>
+            <h3 style="font-size:1.5rem; font-weight:800; color:var(--navy-authority); margin:0;">
+              FreshKeeper
+            </h3>
+            <div style="font-size:0.85rem; color:var(--text-muted); font-family:var(--font-mono);">
+              com.example.freshkeeper
+            </div>
+          </div>
+        </div>
+
+        <p style="font-size:0.92rem; color:var(--text-secondary); line-height:1.65; margin-bottom:1.25rem; flex-grow:1;">
+          Smart grocery expiration tracker and pantry organizer. Employs on-device optical character recognition (OCR) and barcode scanning to track food items and eliminate kitchen waste with automated alerts.
+        </p>
+
+        <!-- Tech Pills -->
+        <div style="display:flex; gap:0.4rem; flex-wrap:wrap; margin-bottom:1.5rem;">
+          <span style="font-size:0.75rem; background:var(--bg-subtle); color:var(--navy-authority); padding:0.2rem 0.5rem; border-radius:4px; font-weight:600;">Jetpack Compose</span>
+          <span style="font-size:0.75rem; background:var(--bg-subtle); color:var(--navy-authority); padding:0.2rem 0.5rem; border-radius:4px; font-weight:600;">ML Kit OCR</span>
+          <span style="font-size:0.75rem; background:var(--bg-subtle); color:var(--navy-authority); padding:0.2rem 0.5rem; border-radius:4px; font-weight:600;">Room SQLite</span>
+          <span style="font-size:0.75rem; background:var(--bg-subtle); color:var(--navy-authority); padding:0.2rem 0.5rem; border-radius:4px; font-weight:600;">Edge AI</span>
+        </div>
+
+        <!-- Action Links -->
+        <div style="display:flex; flex-direction:column; gap:0.6rem; border-top:1px solid var(--border-card); padding-top:1.25rem;">
+          <a href="freshkeeper.html" class="btn btn-primary btn-full" style="background:#059669; border-color:#047857;">
+            <span>📱 Explore Features &amp; Screenshots</span>
+          </a>
+          <div style="display:flex; justify-content:space-between; align-items:center; font-size:0.82rem; margin-top:0.25rem;">
+            <a href="../policies/privacy-freshkeeper.html" style="color:var(--navy-authority); font-weight:700; text-decoration:none;">
+              🛡️ Google Play Privacy Policy
+            </a>
+            <a href="../policies/data-deletion.html" style="color:var(--text-muted); text-decoration:none;">
+              🗑️ Deletion Portal
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2: KaryaMitra -->
+      <div class="app-catalog-card app-card-karyamitra">
+        <div style="display:flex; gap:1.25rem; align-items:flex-start; margin-bottom:1.25rem;">
+          <div style="width:68px; height:68px; border-radius:16px; background:linear-gradient(135deg, #D97706 0%, #EA580C 100%); display:flex; align-items:center; justify-content:center; font-size:2.25rem; flex-shrink:0; box-shadow:0 4px 12px rgba(217,119,6,0.25);">
+            🎙️
+          </div>
+          <div>
+            <div style="display:flex; gap:0.4rem; align-items:center; margin-bottom:0.25rem;">
+              <span style="font-size:0.75rem; font-weight:700; background:#FEF3C7; color:#92400E; padding:0.15rem 0.45rem; border-radius:4px;">
+                REGIONAL PRODUCTIVITY
+              </span>
+              <span style="font-size:0.75rem; color:var(--text-muted);">v1.0 &bull; Android 8.0+</span>
+            </div>
+            <h3 style="font-size:1.5rem; font-weight:800; color:var(--navy-authority); margin:0;">
+              KaryaMitra (कार्य मित्र)
+            </h3>
+            <div style="font-size:0.85rem; color:var(--text-muted); font-family:var(--font-mono);">
+              com.example.todo
+            </div>
+          </div>
+        </div>
+
+        <p style="font-size:0.92rem; color:var(--text-secondary); line-height:1.65; margin-bottom:1.25rem; flex-grow:1;">
+          Voice-first task and to-do companion designed for vernacular Indian languages. Simply speak tasks in Hindi, Kannada, Tamil, Telugu, Marathi, or Gujarati to automatically create structured to-do items with zero typing barrier.
+        </p>
+
+        <!-- Tech Pills -->
+        <div style="display:flex; gap:0.4rem; flex-wrap:wrap; margin-bottom:1.5rem;">
+          <span style="font-size:0.75rem; background:var(--bg-subtle); color:var(--navy-authority); padding:0.2rem 0.5rem; border-radius:4px; font-weight:600;">Vernacular Voice</span>
+          <span style="font-size:0.75rem; background:var(--bg-subtle); color:var(--navy-authority); padding:0.2rem 0.5rem; border-radius:4px; font-weight:600;">Jetpack Compose M3</span>
+          <span style="font-size:0.75rem; background:var(--bg-subtle); color:var(--navy-authority); padding:0.2rem 0.5rem; border-radius:4px; font-weight:600;">Firebase AI</span>
+          <span style="font-size:0.75rem; background:var(--bg-subtle); color:var(--navy-authority); padding:0.2rem 0.5rem; border-radius:4px; font-weight:600;">No Ambient Listening</span>
+        </div>
+
+        <!-- Action Links -->
+        <div style="display:flex; flex-direction:column; gap:0.6rem; border-top:1px solid var(--border-card); padding-top:1.25rem;">
+          <a href="karyamitra.html" class="btn btn-primary btn-full" style="background:#D97706; border-color:#B45309;">
+            <span>📱 Explore Features &amp; Screenshots</span>
+          </a>
+          <div style="display:flex; justify-content:space-between; align-items:center; font-size:0.82rem; margin-top:0.25rem;">
+            <a href="../policies/privacy-karyamitra.html" style="color:var(--navy-authority); font-weight:700; text-decoration:none;">
+              🛡️ Google Play Privacy Policy
+            </a>
+            <a href="../policies/data-deletion.html" style="color:var(--text-muted); text-decoration:none;">
+              🗑️ Deletion Portal
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3: Sanatan AI -->
+      <div class="app-catalog-card app-card-karyamitra">
+        <div style="display:flex; gap:1.25rem; align-items:flex-start; margin-bottom:1.25rem;">
+          <div style="width:68px; height:68px; border-radius:16px; background:linear-gradient(135deg, #D97706 0%, #B45309 100%); display:flex; align-items:center; justify-content:center; font-size:2.25rem; flex-shrink:0; box-shadow:0 4px 12px rgba(180,83,9,0.25);">
+            🕉️
+          </div>
+          <div>
+            <div style="display:flex; gap:0.4rem; align-items:center; margin-bottom:0.25rem;">
+              <span style="font-size:0.75rem; font-weight:700; background:#FEF3C7; color:#92400E; padding:0.15rem 0.45rem; border-radius:4px;">
+                SPIRITUAL &amp; PANCHANG
+              </span>
+              <span style="font-size:0.75rem; color:var(--text-muted);">100% Offline-First</span>
+            </div>
+            <h3 style="font-size:1.5rem; font-weight:800; color:var(--navy-authority); margin:0;">
+              Sanatan AI
+            </h3>
+            <div style="font-size:0.85rem; color:var(--text-muted); font-family:var(--font-mono);">
+              On-Device &bull; AES-256-GCM
+            </div>
+          </div>
+        </div>
+
+        <p style="font-size:0.92rem; color:var(--text-secondary); line-height:1.65; margin-bottom:1.25rem; flex-grow:1;">
+          Privacy-first companion for daily Hindu devotional practices, offline scriptures (Bhagavad Gita, Upanishads, Stotrams), precise astronomical Panchang, Japa Mala counter, and encrypted reflection journaling.
+        </p>
+
+        <!-- Tech Pills -->
+        <div style="display:flex; gap:0.4rem; flex-wrap:wrap; margin-bottom:1.5rem;">
+          <span style="font-size:0.75rem; background:var(--bg-subtle); color:var(--navy-authority); padding:0.2rem 0.5rem; border-radius:4px; font-weight:600;">Offline Scriptures</span>
+          <span style="font-size:0.75rem; background:var(--bg-subtle); color:var(--navy-authority); padding:0.2rem 0.5rem; border-radius:4px; font-weight:600;">Panchang Engine</span>
+          <span style="font-size:0.75rem; background:var(--bg-subtle); color:var(--navy-authority); padding:0.2rem 0.5rem; border-radius:4px; font-weight:600;">AES-256 KeyStore</span>
+          <span style="font-size:0.75rem; background:var(--bg-subtle); color:var(--navy-authority); padding:0.2rem 0.5rem; border-radius:4px; font-weight:600;">Zero Ads</span>
+        </div>
+
+        <!-- Action Links -->
+        <div style="display:flex; flex-direction:column; gap:0.6rem; border-top:1px solid var(--border-card); padding-top:1.25rem;">
+          <a href="sanatan-ai.html" class="btn btn-primary btn-full" style="background:#B45309; border-color:#92400E;">
+            <span>📱 About Sanatan AI &amp; Pillars</span>
+          </a>
+          <div style="display:flex; justify-content:space-between; align-items:center; font-size:0.82rem; margin-top:0.25rem;">
+            <a href="../policies/privacy-sanatan-ai.html" style="color:var(--navy-authority); font-weight:700; text-decoration:none;">
+              🛡️ Sanatan AI Privacy Policy
+            </a>
+            <a href="../contact.html?subject=Sanatan%20AI%20Support" style="color:var(--text-muted); text-decoration:none;">
+              ✉️ Support
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4: Scalp Vault -->
+      <div class="app-catalog-card app-card-freshkeeper">
+        <div style="display:flex; gap:1.25rem; align-items:flex-start; margin-bottom:1.25rem;">
+          <div style="width:68px; height:68px; border-radius:16px; background:linear-gradient(135deg, #0284C7 0%, #0F172A 100%); display:flex; align-items:center; justify-content:center; font-size:2.25rem; flex-shrink:0; box-shadow:0 4px 12px rgba(2,132,199,0.25);">
+            🛡️
+          </div>
+          <div>
+            <div style="display:flex; gap:0.4rem; align-items:center; margin-bottom:0.25rem;">
+              <span style="font-size:0.75rem; font-weight:700; background:#E0F2FE; color:#0369A1; padding:0.15rem 0.45rem; border-radius:4px;">
+                CLINICAL TRICHOSCOPY
+              </span>
+              <span style="font-size:0.75rem; color:var(--text-muted);">Android 11.0+ &bull; Zero-Cloud</span>
+            </div>
+            <h3 style="font-size:1.5rem; font-weight:800; color:var(--navy-authority); margin:0;">
+              Scalp Vault
+            </h3>
+            <div style="font-size:0.85rem; color:var(--text-muted); font-family:var(--font-mono);">
+              LiteRT 1.2 &bull; OpenCV 4.12 &bull; SQLCipher 4.6
+            </div>
+          </div>
+        </div>
+
+        <p style="font-size:0.92rem; color:var(--text-secondary); line-height:1.65; margin-bottom:1.25rem; flex-grow:1;">
+          Clinical trichoscopy, on-device AI Norwood-Hamilton staging (I–VII), 6-view CameraX HUD, FU/cm² graft density modeling, microscopic hair thickness counting, and AES-256 PDF/ZIP dossier exports.
+        </p>
+
+        <!-- Tech Pills -->
+        <div style="display:flex; gap:0.4rem; flex-wrap:wrap; margin-bottom:1.5rem;">
+          <span style="font-size:0.75rem; background:var(--bg-subtle); color:var(--navy-authority); padding:0.2rem 0.5rem; border-radius:4px; font-weight:600;">AES-256 SQLCipher</span>
+          <span style="font-size:0.75rem; background:var(--bg-subtle); color:var(--navy-authority); padding:0.2rem 0.5rem; border-radius:4px; font-weight:600;">Hardware Keystore</span>
+          <span style="font-size:0.75rem; background:var(--bg-subtle); color:var(--navy-authority); padding:0.2rem 0.5rem; border-radius:4px; font-weight:600;">FLAG_SECURE</span>
+          <span style="font-size:0.75rem; background:var(--bg-subtle); color:var(--navy-authority); padding:0.2rem 0.5rem; border-radius:4px; font-weight:600;">No Internet Permission</span>
+        </div>
+
+        <!-- Action Links -->
+        <div style="display:flex; flex-direction:column; gap:0.6rem; border-top:1px solid var(--border-card); padding-top:1.25rem;">
+          <a href="scalp-vault.html" class="btn btn-primary btn-full" style="background:#0284C7; border-color:#0369A1;">
+            <span>📱 Explore Scalp Vault &amp; Security</span>
+          </a>
+          <div style="display:flex; justify-content:space-between; align-items:center; font-size:0.82rem; margin-top:0.25rem;">
+            <a href="../policies/privacy-scalp-vault.html" style="color:var(--navy-authority); font-weight:700; text-decoration:none;">
+              📜 Scalp Vault Privacy Policy
+            </a>
+            <a href="mailto:contact@exainfo.com" style="color:var(--text-muted); text-decoration:none;">
+              ✉️ Contact
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 5: Studio Pro -->
+      <div class="app-catalog-card app-card-freshkeeper">
+        <div style="display:flex; gap:1.25rem; align-items:flex-start; margin-bottom:1.25rem;">
+          <div style="width:68px; height:68px; border-radius:16px; background:linear-gradient(135deg, #06B6D4 0%, #2563EB 100%); display:flex; align-items:center; justify-content:center; font-size:2.25rem; flex-shrink:0; box-shadow:0 4px 12px rgba(6,182,212,0.25);">
+            🎚️
+          </div>
+          <div>
+            <div style="display:flex; gap:0.4rem; align-items:center; margin-bottom:0.25rem;">
+              <span style="font-size:0.75rem; font-weight:700; background:#ECFEFF; color:#0E7490; padding:0.15rem 0.45rem; border-radius:4px;">
+                MUSIC &amp; AUDIO
+              </span>
+              <span style="font-size:0.75rem; color:var(--text-muted);">Android 8.0+ &rarr; 15</span>
+            </div>
+            <h3 style="font-size:1.5rem; font-weight:800; color:var(--navy-authority); margin:0;">
+              Studio Pro: Audio Editor &amp; DAW
+            </h3>
+            <div style="font-size:0.85rem; color:var(--text-muted); font-family:var(--font-mono);">
+              com.studiopro
+            </div>
+          </div>
+        </div>
+
+        <p style="font-size:0.92rem; color:var(--text-secondary); line-height:1.65; margin-bottom:1.25rem; flex-grow:1;">
+          Offline multitrack audio editor, recorder, AI stem separator &amp; parametric EQ. Features Vosk speech-to-text, ONNX denoising, 5-band EQ, 24-bit WAV/FLAC export, and zero Internet permission.
+        </p>
+
+        <!-- Tech Pills -->
+        <div style="display:flex; gap:0.4rem; flex-wrap:wrap; margin-bottom:1.5rem;">
+          <span style="font-size:0.75rem; background:var(--bg-subtle); color:var(--navy-authority); padding:0.2rem 0.5rem; border-radius:4px; font-weight:600;">Multitrack DAW</span>
+          <span style="font-size:0.75rem; background:var(--bg-subtle); color:var(--navy-authority); padding:0.2rem 0.5rem; border-radius:4px; font-weight:600;">ONNX Stem Split</span>
+          <span style="font-size:0.75rem; background:var(--bg-subtle); color:var(--navy-authority); padding:0.2rem 0.5rem; border-radius:4px; font-weight:600;">Vosk Offline STT</span>
+          <span style="font-size:0.75rem; background:var(--bg-subtle); color:var(--navy-authority); padding:0.2rem 0.5rem; border-radius:4px; font-weight:600;">No Internet Permission</span>
+        </div>
+
+        <!-- Action Links -->
+        <div style="display:flex; flex-direction:column; gap:0.6rem; border-top:1px solid var(--border-card); padding-top:1.25rem;">
+          <a href="studio-pro.html" class="btn btn-primary btn-full" style="background:#0891B2; border-color:#0E7490;">
+            <span>📱 Explore Studio Pro &amp; Screenshots</span>
+          </a>
+          <div style="display:flex; justify-content:space-between; align-items:center; font-size:0.82rem; margin-top:0.25rem;">
+            <a href="../policies/privacy-studio-pro.html" style="color:var(--navy-authority); font-weight:700; text-decoration:none;">
+              🔒 Studio Pro Privacy Policy
+            </a>
+            <a href="../contact.html?subject=Studio%20Pro%20Support" style="color:var(--text-muted); text-decoration:none;">
+              ✉️ Support
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 6: TimePay 365 -->
+      <div class="app-catalog-card app-card-freshkeeper">
+        <div style="display:flex; gap:1.25rem; align-items:flex-start; margin-bottom:1.25rem;">
+          <div style="width:68px; height:68px; border-radius:16px; background:linear-gradient(135deg, #059669 0%, #0F172A 100%); display:flex; align-items:center; justify-content:center; font-size:2.25rem; flex-shrink:0; box-shadow:0 4px 12px rgba(5,150,105,0.25);">
+            ⏱️
+          </div>
+          <div>
+            <div style="display:flex; gap:0.4rem; align-items:center; margin-bottom:0.25rem;">
+              <span style="font-size:0.75rem; font-weight:700; background:#ECFDF5; color:#047857; padding:0.15rem 0.45rem; border-radius:4px;">
+                WORKFORCE &amp; INVOICING
+              </span>
+              <span style="font-size:0.75rem; color:var(--text-muted);">Android 8.0+ &rarr; SDK 35</span>
+            </div>
+            <h3 style="font-size:1.5rem; font-weight:800; color:var(--navy-authority); margin:0;">
+              TimePay 365
+            </h3>
+            <div style="font-size:0.85rem; color:var(--text-muted); font-family:var(--font-mono);">
+              Offline Payroll &bull; Room Ledger
+            </div>
+          </div>
+        </div>
+
+        <p style="font-size:0.92rem; color:var(--text-secondary); line-height:1.65; margin-bottom:1.25rem; flex-grow:1;">
+          Native Android work tracker, BigDecimal payroll engine, multi-currency earnings calculator, freelancer project ledger, ML Kit OCR shift import, and PDF/CSV/Excel invoicing.
+        </p>
+
+        <!-- Tech Pills -->
+        <div style="display:flex; gap:0.4rem; flex-wrap:wrap; margin-bottom:1.5rem;">
+          <span style="font-size:0.75rem; background:var(--bg-subtle); color:var(--navy-authority); padding:0.2rem 0.5rem; border-radius:4px; font-weight:600;">BigDecimal Payroll</span>
+          <span style="font-size:0.75rem; background:var(--bg-subtle); color:var(--navy-authority); padding:0.2rem 0.5rem; border-radius:4px; font-weight:600;">Invoices &amp; Projects</span>
+          <span style="font-size:0.75rem; background:var(--bg-subtle); color:var(--navy-authority); padding:0.2rem 0.5rem; border-radius:4px; font-weight:600;">ML Kit OCR</span>
+          <span style="font-size:0.75rem; background:var(--bg-subtle); color:var(--navy-authority); padding:0.2rem 0.5rem; border-radius:4px; font-weight:600;">AES-256 Backups</span>
+        </div>
+
+        <!-- Action Links -->
+        <div style="display:flex; flex-direction:column; gap:0.6rem; border-top:1px solid var(--border-card); padding-top:1.25rem;">
+          <a href="timepay-365.html" class="btn btn-primary btn-full" style="background:#059669; border-color:#047857;">
+            <span>📱 Explore TimePay 365 &amp; Workflows</span>
+          </a>
+          <div style="display:flex; justify-content:space-between; align-items:center; font-size:0.82rem; margin-top:0.25rem;">
+            <a href="../policies/privacy-timepay-365.html" style="color:var(--navy-authority); font-weight:700; text-decoration:none;">
+              🔒 TimePay 365 Privacy Policy
+            </a>
+            <a href="../contact.html?subject=TimePay%20365%20Support" style="color:var(--text-muted); text-decoration:none;">
+              ✉️ Support
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 7: Document Studio -->
+      <div class="app-catalog-card app-card-freshkeeper">
+        <div style="display:flex; gap:1.25rem; align-items:flex-start; margin-bottom:1.25rem;">
+          <div style="width:68px; height:68px; border-radius:16px; background:linear-gradient(135deg, #1E3A8A 0%, #2563EB 100%); display:flex; align-items:center; justify-content:center; font-size:2.25rem; flex-shrink:0; box-shadow:0 4px 12px rgba(37,99,235,0.25);">
+            📄
+          </div>
+          <div>
+            <div style="display:flex; gap:0.4rem; align-items:center; margin-bottom:0.25rem;">
+              <span style="font-size:0.75rem; font-weight:700; background:#EFF6FF; color:#1D4ED8; padding:0.15rem 0.45rem; border-radius:4px;">
+                DOCUMENT STUDIO
+              </span>
+              <span style="font-size:0.75rem; color:var(--text-muted);">100% Offline-First</span>
+            </div>
+            <h3 style="font-size:1.5rem; font-weight:800; color:var(--navy-authority); margin:0;">
+              Document Studio
+            </h3>
+            <div style="font-size:0.85rem; color:var(--text-muted); font-family:var(--font-mono);">
+              com.ais.docstudio
+            </div>
+          </div>
+        </div>
+
+        <p style="font-size:0.92rem; color:var(--text-secondary); line-height:1.65; margin-bottom:1.25rem; flex-grow:1;">
+          100% on-device PDF reader, page organizer, offline ML Kit OCR, visual digital signatures, perspective CameraX scanner, and AES-256-GCM Keystore Encrypted Vault.
+        </p>
+
+        <!-- Tech Pills -->
+        <div style="display:flex; gap:0.4rem; flex-wrap:wrap; margin-bottom:1.5rem;">
+          <span style="font-size:0.75rem; background:var(--bg-subtle); color:var(--navy-authority); padding:0.2rem 0.5rem; border-radius:4px; font-weight:600;">PDF &amp; Signing</span>
+          <span style="font-size:0.75rem; background:var(--bg-subtle); color:var(--navy-authority); padding:0.2rem 0.5rem; border-radius:4px; font-weight:600;">ML Kit OCR</span>
+          <span style="font-size:0.75rem; background:var(--bg-subtle); color:var(--navy-authority); padding:0.2rem 0.5rem; border-radius:4px; font-weight:600;">AES-256 Vault</span>
+          <span style="font-size:0.75rem; background:var(--bg-subtle); color:var(--navy-authority); padding:0.2rem 0.5rem; border-radius:4px; font-weight:600;">Material 3</span>
+        </div>
+
+        <!-- Action Links -->
+        <div style="display:flex; flex-direction:column; gap:0.6rem; border-top:1px solid var(--border-card); padding-top:1.25rem;">
+          <a href="document-studio.html" class="btn btn-primary btn-full" style="background:#1D4ED8; border-color:#1E40AF;">
+            <span>📱 Explore Document Studio &amp; Preview</span>
+          </a>
+          <div style="display:flex; justify-content:space-between; align-items:center; font-size:0.82rem; margin-top:0.25rem;">
+            <a href="../policies/privacy-document-studio.html" style="color:var(--navy-authority); font-weight:700; text-decoration:none;">
+              🔒 Document Studio Privacy Policy
+            </a>
+            <a href="../contact.html?subject=Document%20Studio%20Support" style="color:var(--text-muted); text-decoration:none;">
+              ✉️ Support
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 8: ClipForge AI -->
+      <div class="app-catalog-card app-card-freshkeeper">
+        <div style="display:flex; gap:1.25rem; align-items:flex-start; margin-bottom:1.25rem;">
+          <div style="width:68px; height:68px; border-radius:16px; background:linear-gradient(135deg, #6D28D9 0%, #3B82F6 100%); display:flex; align-items:center; justify-content:center; font-size:2.25rem; flex-shrink:0; box-shadow:0 4px 12px rgba(109,40,217,0.25);">
+            🎬
+          </div>
+          <div>
+            <div style="display:flex; gap:0.4rem; align-items:center; margin-bottom:0.25rem;">
+              <span style="font-size:0.75rem; font-weight:700; background:#F5F3FF; color:#6D28D9; padding:0.15rem 0.45rem; border-radius:4px;">
+                VIDEO STUDIO
+              </span>
+              <span style="font-size:0.75rem; color:var(--text-muted);">100% Offline-First</span>
+            </div>
+            <h3 style="font-size:1.5rem; font-weight:800; color:var(--navy-authority); margin:0;">
+              ClipForge AI
+            </h3>
+            <div style="font-size:0.85rem; color:var(--text-muted); font-family:var(--font-mono);">
+              Media3 &bull; Zero Cloud Uploads
+            </div>
+          </div>
+        </div>
+
+        <p style="font-size:0.92rem; color:var(--text-secondary); line-height:1.65; margin-bottom:1.25rem; flex-grow:1;">
+          100% offline-first Android video editor for Reels, Shorts &amp; 4K videos with multi-clip timeline, waveform inspection, SRT captions, 100+ templates, and H.264/HEVC MP4 export.
+        </p>
+
+        <!-- Tech Pills -->
+        <div style="display:flex; gap:0.4rem; flex-wrap:wrap; margin-bottom:1.5rem;">
+          <span style="font-size:0.75rem; background:var(--bg-subtle); color:var(--navy-authority); padding:0.2rem 0.5rem; border-radius:4px; font-weight:600;">AndroidX Media3</span>
+          <span style="font-size:0.75rem; background:var(--bg-subtle); color:var(--navy-authority); padding:0.2rem 0.5rem; border-radius:4px; font-weight:600;">Compose M3</span>
+          <span style="font-size:0.75rem; background:var(--bg-subtle); color:var(--navy-authority); padding:0.2rem 0.5rem; border-radius:4px; font-weight:600;">SRT &amp; Waveforms</span>
+          <span style="font-size:0.75rem; background:var(--bg-subtle); color:var(--navy-authority); padding:0.2rem 0.5rem; border-radius:4px; font-weight:600;">No Internet Permission</span>
+        </div>
+
+        <!-- Action Links -->
+        <div style="display:flex; flex-direction:column; gap:0.6rem; border-top:1px solid var(--border-card); padding-top:1.25rem;">
+          <a href="clipforge-ai.html" class="btn btn-primary btn-full" style="background:#6D28D9; border-color:#5B21B6;">
+            <span>📱 Explore ClipForge AI &amp; Preview</span>
+          </a>
+          <div style="display:flex; justify-content:space-between; align-items:center; font-size:0.82rem; margin-top:0.25rem;">
+            <a href="../policies/privacy-clipforge-ai.html" style="color:var(--navy-authority); font-weight:700; text-decoration:none;">
+              🔒 ClipForge AI Privacy Policy
+            </a>
+            <a href="../contact.html?subject=ClipForge%20AI%20Support" style="color:var(--text-muted); text-decoration:none;">
+              ✉️ Support
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 9: Tynto -->
+      <div class="app-catalog-card app-card-freshkeeper">
+        <div style="display:flex; gap:1.25rem; align-items:flex-start; margin-bottom:1.25rem;">
+          <div style="width:68px; height:68px; border-radius:16px; background:linear-gradient(135deg, #0F5132 0%, #1E293B 100%); display:flex; align-items:center; justify-content:center; font-size:2.25rem; flex-shrink:0; box-shadow:0 4px 12px rgba(15,81,50,0.25);">
+            📓
+          </div>
+          <div>
+            <div style="display:flex; gap:0.4rem; align-items:center; margin-bottom:0.25rem;">
+              <span style="font-size:0.75rem; font-weight:700; background:#ECFDF5; color:#047857; padding:0.15rem 0.45rem; border-radius:4px;">
+                DIGITAL NOTEBOOK
+              </span>
+              <span style="font-size:0.75rem; color:var(--text-muted);">Offline-First</span>
+            </div>
+            <h3 style="font-size:1.5rem; font-weight:800; color:var(--navy-authority); margin:0;">
+              Tynto
+            </h3>
+            <div style="font-size:0.85rem; color:var(--text-muted); font-family:var(--font-mono);">
+              AES-256-GCM &bull; Android Keystore
+            </div>
+          </div>
+        </div>
+
+        <p style="font-size:0.92rem; color:var(--text-secondary); line-height:1.65; margin-bottom:1.25rem; flex-grow:1;">
+          Privacy-first digital notebook bringing natural pressure-aware ink, Markdown writing, math graphing, study tools, SAFE encrypted backups, and on-device ML Kit / AICore intelligence together.
+        </p>
+
+        <!-- Tech Pills -->
+        <div style="display:flex; gap:0.4rem; flex-wrap:wrap; margin-bottom:1.5rem;">
+          <span style="font-size:0.75rem; background:var(--bg-subtle); color:var(--navy-authority); padding:0.2rem 0.5rem; border-radius:4px; font-weight:600;">Natural Ink &amp; MD</span>
+          <span style="font-size:0.75rem; background:var(--bg-subtle); color:var(--navy-authority); padding:0.2rem 0.5rem; border-radius:4px; font-weight:600;">AES-256-GCM</span>
+          <span style="font-size:0.75rem; background:var(--bg-subtle); color:var(--navy-authority); padding:0.2rem 0.5rem; border-radius:4px; font-weight:600;">ML Kit &amp; AICore</span>
+          <span style="font-size:0.75rem; background:var(--bg-subtle); color:var(--navy-authority); padding:0.2rem 0.5rem; border-radius:4px; font-weight:600;">SAFE Backups</span>
+        </div>
+
+        <!-- Action Links -->
+        <div style="display:flex; flex-direction:column; gap:0.6rem; border-top:1px solid var(--border-card); padding-top:1.25rem;">
+          <a href="tynto.html" class="btn btn-primary btn-full" style="background:#0F5132; border-color:#0A3622;">
+            <span>📱 Explore Tynto &amp; Preview</span>
+          </a>
+          <div style="display:flex; justify-content:space-between; align-items:center; font-size:0.82rem; margin-top:0.25rem;">
+            <a href="../policies/privacy-tynto.html" style="color:var(--navy-authority); font-weight:700; text-decoration:none;">
+              🔒 Tynto Privacy Policy
+            </a>
+            <a href="../contact.html?subject=Tynto%20Support" style="color:var(--text-muted); text-decoration:none;">
+              ✉️ Support
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 10: HydraPulse -->
+      <div class="app-catalog-card app-card-freshkeeper">
+        <div style="display:flex; gap:1.25rem; align-items:flex-start; margin-bottom:1.25rem;">
+          <div style="width:68px; height:68px; border-radius:16px; background:linear-gradient(135deg, #0284C7 0%, #06B6D4 100%); display:flex; align-items:center; justify-content:center; font-size:2.25rem; flex-shrink:0; box-shadow:0 4px 12px rgba(2,132,199,0.25);">
+            💧
+          </div>
+          <div>
+            <div style="display:flex; gap:0.4rem; align-items:center; margin-bottom:0.25rem;">
+              <span style="font-size:0.75rem; font-weight:700; background:#E0F2FE; color:#0369A1; padding:0.15rem 0.45rem; border-radius:4px;">
+                HEALTH &amp; HYDRATION
+              </span>
+              <span style="font-size:0.75rem; color:var(--text-muted);">v1.0.0 &bull; Android 15+</span>
+            </div>
+            <h3 style="font-size:1.5rem; font-weight:800; color:var(--navy-authority); margin:0;">
+              HydraPulse
+            </h3>
+            <div style="font-size:0.85rem; color:var(--text-muted); font-family:var(--font-mono);">
+              com.exainfra.hydrapulse
+            </div>
+          </div>
+        </div>
+
+        <p style="font-size:0.92rem; color:var(--text-secondary); line-height:1.65; margin-bottom:1.25rem; flex-grow:1;">
+          100% offline-first hydration calculator and reminder app with HydraAI on-device coach, 8 beverage hydration factors, Glance widget, JSON/CSV exports, and 13 languages.
+        </p>
+
+        <!-- Tech Pills -->
+        <div style="display:flex; gap:0.4rem; flex-wrap:wrap; margin-bottom:1.5rem;">
+          <span style="font-size:0.75rem; background:var(--bg-subtle); color:var(--navy-authority); padding:0.2rem 0.5rem; border-radius:4px; font-weight:600;">HydraAI Coach</span>
+          <span style="font-size:0.75rem; background:var(--bg-subtle); color:var(--navy-authority); padding:0.2rem 0.5rem; border-radius:4px; font-weight:600;">Glance Widget</span>
+          <span style="font-size:0.75rem; background:var(--bg-subtle); color:var(--navy-authority); padding:0.2rem 0.5rem; border-radius:4px; font-weight:600;">13 Languages</span>
+          <span style="font-size:0.75rem; background:var(--bg-subtle); color:var(--navy-authority); padding:0.2rem 0.5rem; border-radius:4px; font-weight:600;">No Internet Permission</span>
+        </div>
+
+        <!-- Action Links -->
+        <div style="display:flex; flex-direction:column; gap:0.6rem; border-top:1px solid var(--border-card); padding-top:1.25rem;">
+          <a href="hydrapulse.html" class="btn btn-primary btn-full" style="background:#0284C7; border-color:#0369A1;">
+            <span>📱 Explore HydraPulse &amp; Features</span>
+          </a>
+          <div style="display:flex; justify-content:space-between; align-items:center; font-size:0.82rem; margin-top:0.25rem;">
+            <a href="../policies/privacy-hydrapulse.html" style="color:var(--navy-authority); font-weight:700; text-decoration:none;">
+              🔒 HydraPulse Privacy Policy
+            </a>
+            <a href="../contact.html?subject=HydraPulse%20Support" style="color:var(--text-muted); text-decoration:none;">
+              ✉️ Support
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 11: Scripta AI: Document Writer -->
+      <div class="app-catalog-card app-card-freshkeeper">
+        <div style="display:flex; gap:1.25rem; align-items:flex-start; margin-bottom:1.25rem;">
+          <div style="width:68px; height:68px; border-radius:16px; background:linear-gradient(135deg, #1E1B4B 0%, #312E81 50%, #4338CA 100%); display:flex; align-items:center; justify-content:center; font-size:2.25rem; flex-shrink:0; box-shadow:0 4px 12px rgba(67,56,202,0.25);">
+            ✍️
+          </div>
+          <div>
+            <div style="display:flex; gap:0.4rem; align-items:center; margin-bottom:0.25rem;">
+              <span style="font-size:0.75rem; font-weight:700; background:#EEF2FF; color:#4338CA; padding:0.15rem 0.45rem; border-radius:4px;">
+                AI DOCUMENT WRITER
+              </span>
+              <span style="font-size:0.75rem; color:var(--text-muted);">100% Offline-First</span>
+            </div>
+            <h3 style="font-size:1.5rem; font-weight:800; color:var(--navy-authority); margin:0;">
+              Scripta AI
+            </h3>
+            <div style="font-size:0.85rem; color:var(--text-muted); font-family:var(--font-mono);">
+              AES-256-GCM &bull; Android AICore / ML Kit
+            </div>
+          </div>
+        </div>
+
+        <p style="font-size:0.92rem; color:var(--text-secondary); line-height:1.65; margin-bottom:1.25rem; flex-grow:1;">
+          Private, offline-first document workspace combining on-device AI drafting, summarization, proofreading, Keystore-backed AES-256-GCM encrypted vault, and multi-format DOCX/PDF/MD/HTML exports.
+        </p>
+
+        <!-- Tech Pills -->
+        <div style="display:flex; gap:0.4rem; flex-wrap:wrap; margin-bottom:1.5rem;">
+          <span style="font-size:0.75rem; background:var(--bg-subtle); color:var(--navy-authority); padding:0.2rem 0.5rem; border-radius:4px; font-weight:600;">On-Device AICore</span>
+          <span style="font-size:0.75rem; background:var(--bg-subtle); color:var(--navy-authority); padding:0.2rem 0.5rem; border-radius:4px; font-weight:600;">AES-256 Vault</span>
+          <span style="font-size:0.75rem; background:var(--bg-subtle); color:var(--navy-authority); padding:0.2rem 0.5rem; border-radius:4px; font-weight:600;">DOCX &amp; PDF Export</span>
+          <span style="font-size:0.75rem; background:var(--bg-subtle); color:var(--navy-authority); padding:0.2rem 0.5rem; border-radius:4px; font-weight:600;">Zero Cloud Latency</span>
+        </div>
+
+        <!-- Action Links -->
+        <div style="display:flex; flex-direction:column; gap:0.6rem; border-top:1px solid var(--border-card); padding-top:1.25rem;">
+          <a href="scripta-ai.html" class="btn btn-primary btn-full" style="background:#4338CA; border-color:#3730A3;">
+            <span>📱 Explore Scripta AI &amp; Features</span>
+          </a>
+          <div style="display:flex; justify-content:space-between; align-items:center; font-size:0.82rem; margin-top:0.25rem;">
+            <a href="../policies/privacy-scripta-ai.html" style="color:var(--navy-authority); font-weight:700; text-decoration:none;">
+              🔒 Scripta AI Privacy Policy
+            </a>
+            <a href="../contact.html?subject=Scripta%20AI%20Support" style="color:var(--text-muted); text-decoration:none;">
+              ✉️ Support
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Google Play Compliance Notice Banner -->
+    <div style="background:var(--bg-card); border:1px solid var(--border-card); border-radius:var(--radius-lg); padding:2rem; margin-top:3.5rem; display:flex; justify-content:space-between; align-items:center; gap:2rem; flex-wrap:wrap; box-shadow:var(--shadow-sm);">
+      <div>
+        <h3 style="font-size:1.15rem; color:var(--navy-authority); margin-bottom:0.35rem;">
+          🏛️ Google Play Developer Compliance &amp; Policy Standards
+        </h3>
+        <p style="font-size:0.88rem; color:var(--text-secondary); margin:0;">
+          All ExaInfra mobile applications comply with the 2026 Google Play Developer Program Policies, India's DPDP Act 2023, and GDPR transparency requirements.
+        </p>
+      </div>
+      <div style="display:flex; gap:0.75rem; flex-shrink:0;">
+        <a href="../policies/privacy.html" class="btn btn-sm" style="background:var(--bg-subtle); color:var(--navy-authority); border:1px solid var(--border-card);">
+          Master Privacy Policy
+        </a>
+        <a href="../policies/data-deletion.html" class="btn btn-primary btn-sm">
+          User Data Deletion Portal
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer-terminal">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-col">
+          <div class="brand-title" style="margin-bottom:0.75rem; color:#FFFFFF;">EXA<span style="color:var(--saffron-500);">INFRA</span></div>
+          <p style="font-size:0.88rem; color:#94A3B8; line-height:1.65; margin-bottom:1rem;">
+            ExaInfra Technologies — Android &amp; web application publisher and digital services studio built for privacy, speed, and reliability.
+          </p>
+          <div style="font-size:0.78rem; color:#64748B; font-weight:600; letter-spacing:0.04em;">
+            DATA JURISDICTION: REPUBLIC OF INDIA &bull; DPDP ACT 2023
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Android Applications</h4>
+          <ul>
+            <li><a href="freshkeeper.html">FreshKeeper Grocery Tracker</a></li>
+            <li><a href="karyamitra.html">KaryaMitra Regional To-Do</a></li>
+            <li><a href="../policies/privacy-sanatan-ai.html">Sanatan AI Privacy Policy</a></li>
+            <li><a href="../policies/privacy-scalp-vault.html">Scalp Vault Privacy Policy</a></li>
+            <li><a href="../policies/privacy-studio-pro.html">Studio Pro Privacy Policy</a></li>
+            <li><a href="../policies/privacy-timepay-365.html">TimePay 365 Privacy Policy</a></li>
+            <li><a href="../policies/privacy-document-studio.html">Document Studio Privacy Policy</a></li>
+            <li><a href="../policies/privacy-clipforge-ai.html">ClipForge AI Privacy Policy</a></li>
+            <li><a href="../policies/privacy-tynto.html">Tynto Privacy Policy</a></li>
+            <li><a href="../policies/privacy-hydrapulse.html">HydraPulse Privacy Policy</a></li>
+            <li><a href="../policies/privacy-scripta-ai.html">Scripta AI Privacy Policy</a></li>
+            <li><a href="../policies/privacy-ai-presentation-studio.html">AI Presentation Studio Privacy Policy</a></li>
+            <li><a href="index.html">All Mobile Applications</a></li>
+            <li><a href="../policies/data-deletion.html">User Data Deletion Portal</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Studio &amp; Policies</h4>
+          <ul>
+            <li><a href="../index.html">ExaInfra Studio Home</a></li>
+            <li><a href="../index.html#services">Digital Services</a></li>
+            <li><a href="../about.html">About ExaInfra</a></li>
+            <li><a href="../policies/privacy.html">Master Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Compliance &amp; Support</h4>
+          <p style="font-size:0.85rem; color:#94A3B8; line-height:1.6; margin-bottom:0.75rem;">
+            Google Play verified developer entity and statutory data protection office.
+          </p>
+          <div style="font-size:0.85rem; margin-bottom:0.6rem;">
+            <a href="mailto:privacy@exainfra.in" style="color:var(--saffron-400); text-decoration:none; font-weight:700;">✉ privacy@exainfra.in</a>
+          </div>
+          <div style="font-size:0.78rem; color:#64748B; font-weight:600;">
+            GOOGLE PLAY VERIFIED DEVELOPER
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          &copy; 2026 ExaInfra Technologies. All Rights Reserved. Engineered for Indian Statutory &amp; Google Play Standards.
+        </div>
+        <div style="display:flex; gap:1.5rem; flex-wrap:wrap;">
+          <a href="../policies/privacy.html" style="color:#94A3B8; text-decoration:none;">Privacy Policy</a>
+          <a href="../policies/terms.html" style="color:#94A3B8; text-decoration:none;">Terms of Service</a>
+          <a href="../policies/data-deletion.html" style="color:var(--saffron-400); text-decoration:none; font-weight:600;">Data Deletion</a>
+          <a href="../contact.html" style="color:#94A3B8; text-decoration:none;">Contact Desk</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="../app.js"></script>
+</body>
+</html>
+

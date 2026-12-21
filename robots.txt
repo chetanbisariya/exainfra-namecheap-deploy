@@ -1,0 +1,24 @@
+User-agent: *
+Allow: /
+Allow: /index.html
+Allow: /about.html
+Allow: /contact.html
+Allow: /apps/
+Allow: /policies/
+Allow: /assets/
+Allow: /sitemap.html
+Allow: /sitemap.xml
+Allow: /style.css
+Allow: /app.js
+Allow: /.well-known/security.txt
+
+Disallow: /api/
+Disallow: /*.json$
+Disallow: /*.sqlite$
+Disallow: /*.sql$
+Disallow: /*.md$
+Disallow: /*.zip$
+Disallow: /*.py$
+
+Host: https://exainfra.in
+Sitemap: https://exainfra.in/sitemap.xml

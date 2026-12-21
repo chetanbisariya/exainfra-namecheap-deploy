@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Document Studio (com.ais.docstudio) — Offline PDF Editor, OCR, Signing &amp; Encrypted Vault | ExaInfra.in</title>
+  <meta name="description" content="Document Studio (com.ais.docstudio): 100% on-device, offline-first Android PDF reader, page organizer, ML Kit OCR, visual digital signatures, CameraX scanner, and AES-256-GCM Encrypted Vault.">
+  <link rel="canonical" href="https://exainfra.in/apps/document-studio.html">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0B192C">
+
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="../assets/favicon-48x48.png">
+  <link rel="shortcut icon" href="../favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css?v=20261209">
+</head>
+<body class="sovereign-theme">
+  <!-- Top Status Bar -->
+  <div class="national-ticker-bar">
+    <div class="container ticker-inner">
+      <div class="compliance-status-pill">
+        <span class="live-pulse-dot"></span>
+        <span>PRIVATE DOCUMENT WORKSPACE: <strong>100% ON-DEVICE</strong></span>
+      </div>
+      <div class="ticker-text">
+        <span><strong>Offline PDF &amp; ML Kit OCR</strong> &bull; <strong>AES-256-GCM Keystore Vault</strong> &bull; <strong>Material 3 Adaptive UI</strong> &bull; <strong>Zero Telemetry</strong></span>
+      </div>
+      <div class="ticker-node">
+        <span>PACKAGE: COM.AIS.DOCSTUDIO</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Navigation Header -->
+  <header class="navbar-terminal" id="mainNavbar">
+    <div class="container nav-container">
+      <a href="../index.html" class="brand-wrap">
+        <div class="brand-emblem">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+            <path d="M2 17l10 5 10-5"></path>
+            <path d="M2 12l10 5 10-5"></path>
+          </svg>
+        </div>
+        <div class="brand-text-col">
+          <div class="brand-title">EXA<span>INFRA</span></div>
+          <div class="brand-sub">APP PUBLISHER &amp; DIGITAL STUDIO</div>
+        </div>
+      </a>
+
+      <!-- Desktop Nav Menu -->
+      <nav class="nav-menu">
+        <a href="../index.html" class="nav-link">Home</a>
+        <a href="../apps/index.html" class="nav-link active">Android Apps</a>
+        <a href="../index.html#services" class="nav-link">Digital Services</a>
+        <a href="../about.html" class="nav-link">About Us</a>
+        <a href="../policies/privacy.html" class="nav-link">Privacy &amp; Policies</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="../contact.html" class="btn btn-primary btn-sm nav-contact-btn">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+          <span>Developer Support</span>
+        </a>
+
+        <button class="mobile-toggle-btn" id="btnMobileToggle" aria-label="Open Navigation Menu" aria-expanded="false" aria-controls="mobileNavDrawer">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Backdrop & Drawer -->
+  <div class="mobile-nav-backdrop" id="mobileNavBackdrop" onclick="closeMobileNav()"></div>
+  <div class="mobile-nav-drawer" id="mobileNavDrawer" role="dialog" aria-modal="true" aria-label="Mobile Navigation Menu">
+    <div class="mobile-nav-header">
+      <div class="brand-title">EXA<span>INFRA</span></div>
+      <button class="mobile-close-btn" id="btnMobileClose" aria-label="Close Mobile Menu">&times;</button>
+    </div>
+    <div class="mobile-nav-links">
+      <a href="../index.html" class="mobile-link">Home</a>
+      <a href="../apps/index.html" class="mobile-link">📱 Published Android Apps</a>
+      <a href="../apps/freshkeeper.html" class="mobile-link">🍏 FreshKeeper</a>
+      <a href="../apps/karyamitra.html" class="mobile-link">🎙️ KaryaMitra</a>
+      <a href="../apps/sanatan-ai.html" class="mobile-link">🕉️ Sanatan AI</a>
+      <a href="../apps/scalp-vault.html" class="mobile-link">🛡️ Scalp Vault</a>
+      <a href="../apps/studio-pro.html" class="mobile-link">🎚️ Studio Pro</a>
+      <a href="../apps/timepay-365.html" class="mobile-link">⏱️ TimePay 365</a>
+      <a href="../apps/document-studio.html" class="mobile-link active">📄 Document Studio</a>
+      <a href="../about.html" class="mobile-link">🏢 About ExaInfra</a>
+      <a href="../policies/privacy-document-studio.html" class="mobile-link">🔒 Document Studio Privacy</a>
+      <a href="../contact.html" class="mobile-link">✉️ Support Desk</a>
+    </div>
+    <div style="margin-top: 1.5rem;">
+      <a href="../contact.html" class="btn btn-primary btn-full" onclick="closeMobileNav()">
+        <span>✉️ Contact Support Desk</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="apps-hero-section">
+    <div class="container">
+      <div class="app-product-header">
+        <div class="app-product-icon-large" style="background: linear-gradient(135deg, #1E3A8A 0%, #2563EB 100%);">
+          📄
+        </div>
+        <div class="app-product-meta">
+          <div style="display:flex; align-items:center; gap:0.6rem; margin-bottom:0.4rem; flex-wrap:wrap;">
+            <span class="app-pill" style="background:rgba(37, 99, 235, 0.25); border-color:#3B82F6; color:#BFDBFE;">
+              ★ PRIVATE DOCUMENT WORKSPACE
+            </span>
+            <span class="app-pill">com.ais.docstudio</span>
+            <span class="app-pill">100% Offline-First</span>
+          </div>
+          <h1>About Document Studio</h1>
+          <p class="app-product-tagline">
+            A modern, privacy-first Android application designed for professionals, students, medical practitioners, legal experts, and anyone who handles sensitive documents — 100% local computing power, zero latency, maximum security.
+          </p>
+
+          <div style="display:flex; gap:1rem; align-items:center; flex-wrap:wrap; margin-top:1.25rem;">
+            <a href="../policies/privacy-document-studio.html" class="btn btn-primary">
+              <span>🔒 Document Studio Privacy Policy</span>
+            </a>
+
+            <a href="mailto:contact@exainfra.in" class="btn" style="background:rgba(255, 255, 255, 0.12); color:#FFFFFF; border:1px solid rgba(255, 255, 255, 0.25);">
+              <span>✉️ contact@exainfra.in</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Details Section -->
+  <main class="container">
+    <div class="app-detail-layout">
+
+      <!-- Column 1: Core Principles, 7 Key Features, Permissions & Commitment -->
+      <div>
+        <div class="about-card">
+          <span class="section-tag" style="background:var(--blue-light); color:var(--blue-sky); border-color:var(--blue-border); margin-bottom:0.75rem;">
+            WELCOME TO DOCUMENT STUDIO
+          </span>
+          <h2>100% Local Computing Power, Zero Latency, Maximum Security</h2>
+          <p>
+            In an era where most document managers upload files to cloud servers, <strong>Document Studio</strong> takes the opposite approach: previewing, PDF page editing, ML Kit OCR text recognition, visual digital signing, and AES-256-GCM encryption all run strictly on your Android device.
+          </p>
+        </div>
+
+        <div class="section-header-block" style="text-align:left; margin:2rem 0 1rem;">
+          <span class="section-tag">CORE PRINCIPLES</span>
+          <h2 class="section-title" style="font-size:1.85rem; margin-top:0.35rem;">Built on Three Pillars</h2>
+        </div>
+
+        <div class="app-features-grid">
+          <div class="app-feature-box">
+            <div class="feature-box-icon" style="color:#059669; background:var(--emerald-light);">
+              🔒
+            </div>
+            <h3>1. Uncompromising Local Privacy</h3>
+            <p>
+              Your files should never leave your pocket. Document Studio processes every PDF, image, and text document entirely on your device. No cloud processing, no server queues, and zero telemetry.
+            </p>
+          </div>
+
+          <div class="app-feature-box">
+            <div class="feature-box-icon" style="color:#2563EB; background:var(--blue-light);">
+              ⚡
+            </div>
+            <h3>2. Powerful Native PDF &amp; Document Engines</h3>
+            <p>
+              Why install separate apps for viewing, scanning, signing, merging, compressing, and running OCR? Document Studio brings a complete suite of professional document utilities into one cohesive Material 3 interface.
+            </p>
+          </div>
+
+          <div class="app-feature-box" style="grid-column: 1 / -1;">
+            <div class="feature-box-icon" style="color:#7C3AED; background:#F5F3FF;">
+              🎯
+            </div>
+            <h3>3. Clean &amp; Adaptive Material Design</h3>
+            <p>
+              Designed following Google's latest Material 3 design system, Document Studio adapts effortlessly to phones, foldables, tablets, and desktop windows with light, dark, and dynamic color options.
+            </p>
+          </div>
+        </div>
+
+        <!-- Key Features at a Glance -->
+        <div class="about-card">
+          <h2>🚀 Key Features at a Glance</h2>
+          <ul style="list-style:none; padding:0; margin:0; color:var(--text-secondary); line-height:1.85;">
+            <li>📄 <strong>In-App Document Reader:</strong> Continuous PDF scrolling, 100% offline embedded text search, page slider, bookmarks, and table of contents.</li>
+            <li>📑 <strong>PDF Page Organizer:</strong> Reorder, rotate 90°, duplicate, extract page ranges, split, or merge multiple PDFs into a single file.</li>
+            <li>🔤 <strong>On-Device ML Kit OCR:</strong> Extract editable text and embed invisible text layers into scanned PDFs without an internet connection.</li>
+            <li>✍️ <strong>Visual Digital Signatures:</strong> Draw or type reusable signatures, store them securely, and stamp them onto any PDF page.</li>
+            <li>🔐 <strong>AES-256 Encrypted Vault:</strong> Protect sensitive documents with hardware-backed Android Keystore PIN protection and PDF password encryption.</li>
+            <li>📸 <strong>Perspective Document Scanner:</strong> Capture physical pages using CameraX with 4-corner perspective warping and B&amp;W/receipt filters.</li>
+            <li>📁 <strong>Smart Collections &amp; Batch Queue:</strong> Organize files with custom tags, notes, and collections while WorkManager runs background compression and conversions.</li>
+          </ul>
+        </div>
+
+        <!-- Permissions Table -->
+        <div style="background:var(--bg-card); border:1px solid var(--border-card); border-radius:var(--radius-lg); padding:2rem; margin-bottom:1.5rem; box-shadow:var(--shadow-sm);">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem; flex-wrap:wrap; gap:0.5rem;">
+            <h3 style="font-size:1.25rem; color:var(--navy-authority); margin:0;">
+              🛡️ Minimal Android Permissions
+            </h3>
+            <a href="../policies/privacy-document-studio.html" style="font-size:0.85rem; color:var(--saffron-600); font-weight:700; text-decoration:none;">
+              Read Full Privacy Policy &rarr;
+            </a>
+          </div>
+          <div class="policy-table-wrap" style="margin:0;">
+            <table class="policy-table">
+              <thead>
+                <tr>
+                  <th>Permission</th>
+                  <th>Purpose</th>
+                  <th>Data Handling</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><span class="permission-tag">CAMERA</span></td>
+                  <td>Used only by the <strong>Document Scanner</strong> tool to capture physical pages.</td>
+                  <td>Processed locally into PDFs/images; frames never leave the workflow.</td>
+                </tr>
+                <tr>
+                  <td><span class="permission-tag">READ_EXTERNAL_STORAGE</span> / SAF</td>
+                  <td>Lets you select, preview, edit, and organize files from your device or SD card.</td>
+                  <td>Accessed strictly on user selection via Android Storage Access Framework.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Our Commitment -->
+        <div class="about-card" style="background:var(--emerald-light); border-color:var(--emerald-border);">
+          <h2 style="color:#065F46;">🤝 Our Commitment</h2>
+          <p style="color:#064E3B; margin-bottom:0;">
+            We believe privacy is not an extra feature—it is a fundamental requirement. We promise to keep Document Studio fast, responsive, ad-free, and 100% local.
+          </p>
+        </div>
+      </div>
+
+      <!-- Column 2: Real Screenshot Preview & Technical Specifications -->
+      <div>
+        <div class="smartphone-frame">
+          <div class="smartphone-notch"></div>
+          <div class="smartphone-screen" style="padding:0; min-height:auto; background:#F8FAFC;">
+            <img src="../assets/document-studio-preview.jpg" alt="Document Studio Android app Private Workspace screen showing document search, Import, Batch, Files, Tools, and Favorites" style="width:100%; height:auto; display:block;" loading="lazy">
+          </div>
+        </div>
+
+        <div class="spec-box-card">
+          <h3 style="font-size:1.05rem; color:var(--navy-authority); margin-bottom:1rem; border-bottom:1px solid var(--border-card); padding-bottom:0.5rem;">
+            📱 Technical &amp; Privacy Profile
+          </h3>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Application</span>
+            <span class="spec-val">Document Studio</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Package Name</span>
+            <span class="spec-val" style="font-family:var(--font-mono);">com.ais.docstudio</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Local Database</span>
+            <span class="spec-val">Room (StudioDatabase) &amp; SAF</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Vault Encryption</span>
+            <span class="spec-val">AES-256-GCM (Keystore PIN)</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">OCR &amp; Scanner</span>
+            <span class="spec-val">Offline ML Kit &amp; CameraX</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Telemetry / Ads</span>
+            <span class="spec-val">None (Zero SDKs)</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Contact Email</span>
+            <span class="spec-val">contact@exainfra.in</span>
+          </div>
+
+          <div style="display:flex; flex-direction:column; gap:0.65rem; margin-top:1.25rem;">
+            <a href="../policies/privacy-document-studio.html" class="btn btn-primary btn-full">
+              🔒 Read Privacy Policy
+            </a>
+            <a href="../contact.html?subject=Document%20Studio%20Support" class="btn btn-full" style="background:var(--bg-subtle); color:var(--navy-authority); border:1px solid var(--border-card);">
+              ✉️ Contact App Support
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer-terminal">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-col">
+          <div class="brand-title" style="margin-bottom:0.75rem; color:#FFFFFF;">EXA<span style="color:var(--saffron-500);">INFRA</span></div>
+          <p style="font-size:0.88rem; color:#94A3B8; line-height:1.65; margin-bottom:1rem;">
+            ExaInfra Technologies — Android &amp; web application publisher and digital services studio built for privacy, speed, and reliability.
+          </p>
+          <div style="font-size:0.78rem; color:#64748B; font-weight:600; letter-spacing:0.04em;">
+            DATA JURISDICTION: REPUBLIC OF INDIA &bull; DPDP ACT 2023
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Android Applications</h4>
+          <ul>
+            <li><a href="freshkeeper.html">FreshKeeper Grocery Tracker</a></li>
+            <li><a href="karyamitra.html">KaryaMitra Regional To-Do</a></li>
+            <li><a href="sanatan-ai.html">Sanatan AI Devotional Companion</a></li>
+            <li><a href="scalp-vault.html">Scalp Vault Clinical Trichoscopy</a></li>
+            <li><a href="studio-pro.html">Studio Pro Audio Editor &amp; DAW</a></li>
+            <li><a href="timepay-365.html">TimePay 365 Time &amp; Payroll</a></li>
+            <li><a href="document-studio.html">Document Studio PDF &amp; Vault</a></li>
+            <li><a href="clipforge-ai.html">ClipForge AI Video Studio</a></li>
+            <li><a href="tynto.html">Tynto Digital Notebook</a></li>
+            <li><a href="hydrapulse.html">HydraPulse Hydration Tracker</a></li>
+            <li><a href="index.html">All Mobile Applications</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Studio &amp; Policies</h4>
+          <ul>
+            <li><a href="../index.html">ExaInfra Studio Home</a></li>
+            <li><a href="../about.html">About ExaInfra</a></li>
+            <li><a href="../policies/privacy-document-studio.html">Document Studio Privacy Policy</a></li>
+            <li><a href="../policies/privacy-clipforge-ai.html">ClipForge AI Privacy Policy</a></li>
+            <li><a href="../policies/privacy-tynto.html">Tynto Privacy Policy</a></li>
+            <li><a href="../policies/privacy-hydrapulse.html">HydraPulse Privacy Policy</a></li>
+            <li><a href="../policies/privacy-ai-presentation-studio.html">AI Presentation Studio Privacy Policy</a></li>
+            <li><a href="../policies/privacy.html">Master Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Compliance &amp; Support</h4>
+          <p style="font-size:0.85rem; color:#94A3B8; line-height:1.6; margin-bottom:0.75rem;">
+            Official developer support and privacy compliance desk.
+          </p>
+          <div style="font-size:0.85rem; margin-bottom:0.6rem;">
+            <a href="mailto:contact@exainfra.in" style="color:var(--saffron-400); text-decoration:none; font-weight:700;">✉ contact@exainfra.in</a>
+          </div>
+          <div style="font-size:0.78rem; color:#64748B; font-weight:600;">
+            GOOGLE PLAY VERIFIED DEVELOPER
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          &copy; 2026 ExaInfra Technologies. All Rights Reserved.
+        </div>
+        <div style="display:flex; gap:1.5rem; flex-wrap:wrap;">
+          <a href="../policies/privacy-document-studio.html" style="color:#94A3B8; text-decoration:none;">Document Studio Policy</a>
+          <a href="../policies/data-deletion.html" style="color:var(--saffron-400); text-decoration:none; font-weight:600;">Data Deletion</a>
+          <a href="../policies/terms.html" style="color:#94A3B8; text-decoration:none;">Terms of Service</a>
+          <a href="../contact.html" style="color:#94A3B8; text-decoration:none;">Contact Desk</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="../app.js?v=20261209"></script>
+</body>
+</html>

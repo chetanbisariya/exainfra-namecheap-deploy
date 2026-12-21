@@ -1,0 +1,8 @@
+# ExaInfra.in Security Policy (RFC 9116)
+Contact: mailto:support@exainfra.in
+Contact: mailto:privacy@exainfra.in
+Expires: 2027-12-09T00:00:00.000Z
+Preferred-Languages: en
+Canonical: https://exainfra.in/.well-known/security.txt
+Policy: https://exainfra.in/policies/privacy.html
+Acknowledgments: https://exainfra.in/contact.html

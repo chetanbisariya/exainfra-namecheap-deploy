@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Studio Pro: Audio Editor &amp; DAW (com.studiopro) | ExaInfra.in</title>
+  <meta name="description" content="Studio Pro: Audio Editor &amp; DAW — Offline multitrack audio editor, recorder, AI stem separator &amp; parametric EQ for Android with zero internet permissions required.">
+  <link rel="canonical" href="https://exainfra.in/apps/studio-pro.html">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0B192C">
+
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="../assets/favicon-48x48.png">
+  <link rel="shortcut icon" href="../favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css?v=20261209">
+</head>
+<body class="sovereign-theme">
+  <!-- Top Status Bar -->
+  <div class="national-ticker-bar">
+    <div class="container ticker-inner">
+      <div class="compliance-status-pill">
+        <span class="live-pulse-dot"></span>
+        <span>OFFLINE MULTITRACK DAW: <strong>100% LOCAL</strong></span>
+      </div>
+      <div class="ticker-text">
+        <span><strong>Music &amp; Audio</strong> &bull; <strong>Vosk &amp; ONNX Neural Audio</strong> &bull; <strong>Zero Internet Permission</strong> &bull; <strong>64-bit arm64-v8a / x86_64</strong></span>
+      </div>
+      <div class="ticker-node">
+        <span>PACKAGE: COM.STUDIOPRO</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Navigation Header -->
+  <header class="navbar-terminal" id="mainNavbar">
+    <div class="container nav-container">
+      <a href="../index.html" class="brand-wrap">
+        <div class="brand-emblem">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+            <path d="M2 17l10 5 10-5"></path>
+            <path d="M2 12l10 5 10-5"></path>
+          </svg>
+        </div>
+        <div class="brand-text-col">
+          <div class="brand-title">EXA<span>INFRA</span></div>
+          <div class="brand-sub">APP PUBLISHER &amp; DIGITAL STUDIO</div>
+        </div>
+      </a>
+
+      <!-- Desktop Nav Menu -->
+      <nav class="nav-menu">
+        <a href="../index.html" class="nav-link">Home</a>
+        <a href="../apps/index.html" class="nav-link active">Android Apps</a>
+        <a href="../index.html#services" class="nav-link">Digital Services</a>
+        <a href="../about.html" class="nav-link">About Us</a>
+        <a href="../policies/privacy.html" class="nav-link">Privacy &amp; Policies</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="../contact.html" class="btn btn-primary btn-sm nav-contact-btn">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+          <span>Developer Support</span>
+        </a>
+
+        <button class="mobile-toggle-btn" id="btnMobileToggle" aria-label="Open Navigation Menu" aria-expanded="false" aria-controls="mobileNavDrawer">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Backdrop & Drawer -->
+  <div class="mobile-nav-backdrop" id="mobileNavBackdrop" onclick="closeMobileNav()"></div>
+  <div class="mobile-nav-drawer" id="mobileNavDrawer" role="dialog" aria-modal="true" aria-label="Mobile Navigation Menu">
+    <div class="mobile-nav-header">
+      <div class="brand-title">EXA<span>INFRA</span></div>
+      <button class="mobile-close-btn" id="btnMobileClose" aria-label="Close Mobile Menu">&times;</button>
+    </div>
+    <div class="mobile-nav-links">
+      <a href="../index.html" class="mobile-link">Home</a>
+      <a href="../apps/index.html" class="mobile-link">📱 Published Android Apps</a>
+      <a href="../apps/freshkeeper.html" class="mobile-link">🍏 FreshKeeper</a>
+      <a href="../apps/karyamitra.html" class="mobile-link">🎙️ KaryaMitra</a>
+      <a href="../apps/sanatan-ai.html" class="mobile-link">🕉️ Sanatan AI</a>
+      <a href="../apps/scalp-vault.html" class="mobile-link">🛡️ Scalp Vault</a>
+      <a href="../apps/studio-pro.html" class="mobile-link active">🎚️ Studio Pro</a>
+      <a href="../about.html" class="mobile-link">🏢 About ExaInfra</a>
+      <a href="../policies/privacy-studio-pro.html" class="mobile-link">🔒 Studio Pro Privacy</a>
+      <a href="../contact.html" class="mobile-link">✉️ Support Desk</a>
+    </div>
+    <div style="margin-top: 1.5rem;">
+      <a href="../contact.html" class="btn btn-primary btn-full" onclick="closeMobileNav()">
+        <span>✉️ Contact Support Desk</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="apps-hero-section">
+    <div class="container">
+      <div class="app-product-header">
+        <div class="app-product-icon-large" style="background: linear-gradient(135deg, #06B6D4 0%, #2563EB 100%);">
+          🎚️
+        </div>
+        <div class="app-product-meta">
+          <div style="display:flex; align-items:center; gap:0.6rem; margin-bottom:0.4rem; flex-wrap:wrap;">
+            <span class="app-pill" style="background:rgba(6, 182, 212, 0.25); border-color:#06B6D4; color:#A5F3FC;">
+              ★ MUSIC &amp; AUDIO
+            </span>
+            <span class="app-pill">com.studiopro</span>
+            <span class="app-pill">Android 8.0+ (API 26) &rarr; Android 15 (API 35)</span>
+          </div>
+          <h1>Studio Pro: Audio Editor &amp; DAW</h1>
+          <p class="app-product-tagline">
+            Offline multitrack audio editor, recorder, AI stem separator &amp; parametric EQ — built for musicians, podcasters, content creators, voiceover artists &amp; sound engineers.
+          </p>
+
+          <div style="display:flex; gap:1rem; align-items:center; flex-wrap:wrap; margin-top:1.25rem;">
+            <a href="https://play.google.com/store/apps/details?id=com.studiopro" target="_blank" rel="noopener" class="btn-google-play">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M3.6 2.3c-.4.4-.6 1-.6 1.8v15.8c0 .8.2 1.4.6 1.8l.1.1 9.3-9.3v-.4L3.7 2.2l-.1.1z" fill="#00E676"/>
+                <path d="M16.1 15.2l-3.1-3.1v-.4l3.1-3.1.1.1 3.7 2.1c1 .6 1 1.5 0 2.1l-3.8 2.3v.1z" fill="#FFD600"/>
+                <path d="M13 11.9L3.6 21.7c.3.3.8.4 1.4.1l11.1-6.4-3.1-3.5z" fill="#F44336"/>
+                <path d="M13 12.1l3.1-3.5L5 2.2c-.6-.3-1.1-.2-1.4.1L13 12.1z" fill="#00B0FF"/>
+              </svg>
+              <div>
+                <span class="play-badge-sub">GET IT ON</span>
+                <span class="play-badge-main">Google Play</span>
+              </div>
+            </a>
+
+            <a href="../policies/privacy-studio-pro.html" class="btn" style="background:rgba(255, 255, 255, 0.12); color:#FFFFFF; border:1px solid rgba(255, 255, 255, 0.25);">
+              <span>🔒 Official Privacy Policy</span>
+            </a>
+
+            <a href="mailto:contact@exainfra.in" class="btn" style="background:transparent; color:#94A3B8; border:1px solid rgba(255, 255, 255, 0.15);">
+              <span>✉️ contact@exainfra.in</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Details Section -->
+  <main class="container">
+    <div class="app-detail-layout">
+
+      <!-- Column 1: About, 5 Key Feature Pillars, Screenshots & Permissions -->
+      <div>
+        <div class="about-card">
+          <span class="section-tag" style="background:var(--blue-light); color:var(--blue-sky); border-color:var(--blue-border); margin-bottom:0.75rem;">
+            ABOUT STUDIO PRO &bull; ZERO INTERNET PERMISSIONS
+          </span>
+          <h2>Desktop-Class Multitrack DAW &amp; AI Audio DSP — 100% Offline</h2>
+          <p>
+            <strong>Studio Pro</strong> is a high-performance, 100% offline digital audio workstation (DAW), multitrack audio editor, and voice recorder built for Android. Designed for musicians, podcasters, voiceover artists, and content creators, Studio Pro brings desktop-class multitrack recording, audio editing, and AI-powered DSP processing directly to your smartphone or tablet—with <strong>zero internet permissions required</strong>.
+          </p>
+          <p style="margin-bottom:0;">
+            Whether you are tracking vocals, editing multi-mic podcast interviews, isolating vocal stems, or mastering audio tracks for video, Studio Pro delivers studio-quality precision without cloud latencies or subscription paywalls.
+          </p>
+        </div>
+
+        <div class="section-header-block" style="text-align:left; margin:2rem 0 1rem;">
+          <span class="section-tag">CAPABILITIES</span>
+          <h2 class="section-title" style="font-size:1.85rem; margin-top:0.35rem;">Key Features</h2>
+        </div>
+
+        <div class="app-features-grid">
+          <div class="app-feature-box">
+            <div class="feature-box-icon" style="color:#0284C7; background:var(--blue-light);">
+              🎵
+            </div>
+            <h3>1. Multitrack Timeline &amp; DAW Editing</h3>
+            <p>
+              Non-destructive multitrack editing with unlimited undo/redo, sample-accurate clip scrubbing, Split/Trim/Move/Cut/Copy/Paste, linear &amp; exponential fades, per-clip gain envelopes, peak normalization (-1 dBFS), and LUFS loudness mastering (-14 LUFS).
+            </p>
+          </div>
+
+          <div class="app-feature-box">
+            <div class="feature-box-icon" style="color:#DC2626; background:var(--crimson-light);">
+              🎙️
+            </div>
+            <h3>2. Realtime Recording Studio</h3>
+            <p>
+              Live 70-bar oscilloscope waveform visualizer, millisecond-accurate OLED timecode clock (<span class="permission-tag">00:00.000</span>), live dBFS peak meter with clipping indicators, and instant pause/resume recording takes.
+            </p>
+          </div>
+
+          <div class="app-feature-box">
+            <div class="feature-box-icon" style="color:#7C3AED; background:#F5F3FF;">
+              🤖
+            </div>
+            <h3>3. 100% Offline AI Audio Tools</h3>
+            <p>
+              Bundled offline <strong>Vosk</strong> speech-to-text with interactive transcript editing (tap a word to seek or delete audio), local <strong>ONNX</strong> AI stem separation (vocals vs. instrumentals), AI denoising, and auto-ducking.
+            </p>
+          </div>
+
+          <div class="app-feature-box">
+            <div class="feature-box-icon" style="color:#059669; background:var(--emerald-light);">
+              🎛️
+            </div>
+            <h3>4. Pro Audio Effects &amp; Track Mixer</h3>
+            <p>
+              5-Band Parametric EQ with interactive frequency response graph and Q-factor, independent Pitch Shift (-12 to +12 semitones) &amp; Speed Stretch (0.5x to 2.0x), dynamic compression, spatial reverb, and per-track faders, pan (L/R), Mute &amp; Solo.
+            </p>
+          </div>
+        </div>
+
+        <!-- Feature 5: Studio-Grade Export Formats -->
+        <div class="about-card">
+          <h2>5. 📁 Studio-Grade Export Formats</h2>
+          <ul style="list-style:disc; padding-left:1.35rem; color:var(--text-secondary); line-height:1.75; margin-bottom:0;">
+            <li><strong>Export Options:</strong> 24-bit Lossless Studio WAV, 16-bit Lossless FLAC, and High-Bitrate AAC (up to 320 kbps).</li>
+            <li><strong>Sample Rates:</strong> Supports 44.1 kHz and 48 kHz export sample rates.</li>
+          </ul>
+        </div>
+
+        <!-- Tablet & UI Screenshots Gallery -->
+        <div class="about-card">
+          <h2>📸 Studio Pro UI Screenshots</h2>
+          <p style="margin-bottom:1.25rem;">
+            7-inch Tablet &amp; Android UI views showcasing the Audio Studio project launcher, multitrack timeline, live 48 kHz OLED recording studio, and mastering controls.
+          </p>
+          <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(180px, 1fr)); gap:1rem;">
+            <a href="../assets/studio-pro-1.png" target="_blank" rel="noopener" style="display:block; border:1px solid var(--border-card); border-radius:var(--radius-md); overflow:hidden; background:#07111E;">
+              <img src="../assets/studio-pro-1.png" alt="Studio Pro Audio Studio workspace with New Multi-Track Project, Quick Record, Import Audio, and Recent Sessions" style="width:100%; height:auto; display:block;" loading="lazy">
+            </a>
+            <a href="../assets/studio-pro-2.png" target="_blank" rel="noopener" style="display:block; border:1px solid var(--border-card); border-radius:var(--radius-md); overflow:hidden; background:#07111E;">
+              <img src="../assets/studio-pro-2.png" alt="Studio Pro multitrack timeline with Master -70.0 LUFS meter, 2 tracks, Mute and Solo toggles" style="width:100%; height:auto; display:block;" loading="lazy">
+            </a>
+            <a href="../assets/studio-pro-3.png" target="_blank" rel="noopener" style="display:block; border:1px solid var(--border-card); border-radius:var(--radius-md); overflow:hidden; background:#07111E;">
+              <img src="../assets/studio-pro-3.png" alt="Studio Pro Live Recording view showing 48 kHz Microphone Input, -45.8 dBFS meter, 00:02.365 OLED clock, and waveform oscilloscope" style="width:100%; height:auto; display:block;" loading="lazy">
+            </a>
+            <a href="../assets/studio-pro-4.png" target="_blank" rel="noopener" style="display:block; border:1px solid var(--border-card); border-radius:var(--radius-md); overflow:hidden; background:#07111E;">
+              <img src="../assets/studio-pro-4.png" alt="Studio Pro recording session export and mastering timeline view" style="width:100%; height:auto; display:block;" loading="lazy">
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Column 2: Featured Device Preview & Technical Specifications -->
+      <div>
+        <div class="smartphone-frame">
+          <div class="smartphone-notch"></div>
+          <div class="smartphone-screen" style="padding:0; min-height:auto; background:#0B1120;">
+            <img src="../assets/studio-pro-1.png" alt="Studio Pro Audio Studio workspace preview" style="width:100%; height:auto; display:block;" loading="lazy">
+          </div>
+        </div>
+
+        <div class="spec-box-card">
+          <h3 style="font-size:1.05rem; color:var(--navy-authority); margin-bottom:1rem; border-bottom:1px solid var(--border-card); padding-bottom:0.5rem;">
+            📊 Technical Specifications
+          </h3>
+          <div class="spec-list-row">
+            <span class="spec-lbl">App Name</span>
+            <span class="spec-val">Studio Pro: Audio Editor &amp; DAW</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Package Name</span>
+            <span class="spec-val" style="font-family:var(--font-mono);">com.studiopro</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Category</span>
+            <span class="spec-val">Music &amp; Audio</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Minimum OS</span>
+            <span class="spec-val">Android 8.0 (API 26)</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Target OS</span>
+            <span class="spec-val">Android 15 (API 35)</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Architecture</span>
+            <span class="spec-val">64-bit (arm64-v8a, x86_64)</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Internet Permission</span>
+            <span class="spec-val">NOT DECLARED (None)</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Data Telemetry</span>
+            <span class="spec-val">0% (Zero SDKs)</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Storage</span>
+            <span class="spec-val">SAF &amp; Room Database</span>
+          </div>
+
+          <div style="display:flex; flex-direction:column; gap:0.65rem; margin-top:1.25rem;">
+            <a href="../policies/privacy-studio-pro.html" class="btn btn-primary btn-full">
+              🔒 Read Privacy Policy
+            </a>
+            <a href="../contact.html?subject=Studio%20Pro%20Support" class="btn btn-full" style="background:var(--bg-subtle); color:var(--navy-authority); border:1px solid var(--border-card);">
+              ✉️ Contact App Support
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer-terminal">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-col">
+          <div class="brand-title" style="margin-bottom:0.75rem; color:#FFFFFF;">EXA<span style="color:var(--saffron-500);">INFRA</span></div>
+          <p style="font-size:0.88rem; color:#94A3B8; line-height:1.65; margin-bottom:1rem;">
+            ExaInfra Technologies — Android &amp; web application publisher and digital services studio built for privacy, speed, and reliability.
+          </p>
+          <div style="font-size:0.78rem; color:#64748B; font-weight:600; letter-spacing:0.04em;">
+            DATA JURISDICTION: REPUBLIC OF INDIA &bull; DPDP ACT 2023
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Android Applications</h4>
+          <ul>
+            <li><a href="freshkeeper.html">FreshKeeper Grocery Tracker</a></li>
+            <li><a href="karyamitra.html">KaryaMitra Regional To-Do</a></li>
+            <li><a href="sanatan-ai.html">Sanatan AI Devotional Companion</a></li>
+            <li><a href="scalp-vault.html">Scalp Vault Clinical Trichoscopy</a></li>
+            <li><a href="studio-pro.html">Studio Pro Audio Editor &amp; DAW</a></li>
+            <li><a href="timepay-365.html">TimePay 365 Time &amp; Payroll</a></li>
+            <li><a href="document-studio.html">Document Studio PDF &amp; Vault</a></li>
+            <li><a href="clipforge-ai.html">ClipForge AI Video Studio</a></li>
+            <li><a href="tynto.html">Tynto Digital Notebook</a></li>
+            <li><a href="hydrapulse.html">HydraPulse Hydration Tracker</a></li>
+            <li><a href="index.html">All Mobile Applications</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Studio &amp; Policies</h4>
+          <ul>
+            <li><a href="../index.html">ExaInfra Studio Home</a></li>
+            <li><a href="../about.html">About ExaInfra</a></li>
+            <li><a href="../policies/privacy-studio-pro.html">Studio Pro Privacy Policy</a></li>
+            <li><a href="../policies/privacy-timepay-365.html">TimePay 365 Privacy Policy</a></li>
+            <li><a href="../policies/privacy-document-studio.html">Document Studio Privacy Policy</a></li>
+            <li><a href="../policies/privacy-clipforge-ai.html">ClipForge AI Privacy Policy</a></li>
+            <li><a href="../policies/privacy-tynto.html">Tynto Privacy Policy</a></li>
+            <li><a href="../policies/privacy-hydrapulse.html">HydraPulse Privacy Policy</a></li>
+            <li><a href="../policies/privacy-ai-presentation-studio.html">AI Presentation Studio Privacy Policy</a></li>
+            <li><a href="../policies/privacy.html">Master Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Compliance &amp; Support</h4>
+          <p style="font-size:0.85rem; color:#94A3B8; line-height:1.6; margin-bottom:0.75rem;">
+            Official developer support and privacy compliance desk.
+          </p>
+          <div style="font-size:0.85rem; margin-bottom:0.6rem;">
+            <a href="mailto:contact@exainfra.in" style="color:var(--saffron-400); text-decoration:none; font-weight:700;">✉ contact@exainfra.in</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          &copy; 2026 ExaInfra Technologies. All Rights Reserved.
+        </div>
+        <div style="display:flex; gap:1.5rem; flex-wrap:wrap;">
+          <a href="../policies/privacy-studio-pro.html" style="color:#94A3B8; text-decoration:none;">Studio Pro Policy</a>
+          <a href="../policies/data-deletion.html" style="color:var(--saffron-400); text-decoration:none; font-weight:600;">Data Deletion</a>
+          <a href="../policies/terms.html" style="color:#94A3B8; text-decoration:none;">Terms of Service</a>
+          <a href="../contact.html" style="color:#94A3B8; text-decoration:none;">Contact Desk</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="../app.js?v=20261209"></script>
+</body>
+</html>

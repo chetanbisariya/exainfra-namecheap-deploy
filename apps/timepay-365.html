@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TimePay 365 — Offline Time Tracker, Payroll Engine &amp; Invoicing | ExaInfra.in</title>
+  <meta name="description" content="TimePay 365 is a native Android application for recording work, estimating wages, managing multi-currency earnings, and turning completed shifts into invoices offline.">
+  <link rel="canonical" href="https://exainfra.in/apps/timepay-365.html">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0B192C">
+
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="../assets/favicon-48x48.png">
+  <link rel="shortcut icon" href="../favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css?v=20261209">
+</head>
+<body class="sovereign-theme">
+  <!-- Top Status Bar -->
+  <div class="national-ticker-bar">
+    <div class="container ticker-inner">
+      <div class="compliance-status-pill">
+        <span class="live-pulse-dot"></span>
+        <span>OFFLINE WORK &amp; PAYROLL LEDGER: <strong>100% LOCAL-FIRST</strong></span>
+      </div>
+      <div class="ticker-text">
+        <span><strong>BigDecimal Engine</strong> &bull; <strong>Android 8.0+ (API 26) &rarr; SDK 35</strong> &bull; <strong>Room &amp; Compose M3</strong> &bull; <strong>AES-256-GCM Backups</strong></span>
+      </div>
+      <div class="ticker-node">
+        <span>PUBLISHER: EXAINFRA</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Navigation Header -->
+  <header class="navbar-terminal" id="mainNavbar">
+    <div class="container nav-container">
+      <a href="../index.html" class="brand-wrap">
+        <div class="brand-emblem">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+            <path d="M2 17l10 5 10-5"></path>
+            <path d="M2 12l10 5 10-5"></path>
+          </svg>
+        </div>
+        <div class="brand-text-col">
+          <div class="brand-title">EXA<span>INFRA</span></div>
+          <div class="brand-sub">APP PUBLISHER &amp; DIGITAL STUDIO</div>
+        </div>
+      </a>
+
+      <!-- Desktop Nav Menu -->
+      <nav class="nav-menu">
+        <a href="../index.html" class="nav-link">Home</a>
+        <a href="../apps/index.html" class="nav-link active">Android Apps</a>
+        <a href="../index.html#services" class="nav-link">Digital Services</a>
+        <a href="../about.html" class="nav-link">About Us</a>
+        <a href="../policies/privacy.html" class="nav-link">Privacy &amp; Policies</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="../contact.html" class="btn btn-primary btn-sm nav-contact-btn">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+          <span>Developer Support</span>
+        </a>
+
+        <button class="mobile-toggle-btn" id="btnMobileToggle" aria-label="Open Navigation Menu" aria-expanded="false" aria-controls="mobileNavDrawer">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Backdrop & Drawer -->
+  <div class="mobile-nav-backdrop" id="mobileNavBackdrop" onclick="closeMobileNav()"></div>
+  <div class="mobile-nav-drawer" id="mobileNavDrawer" role="dialog" aria-modal="true" aria-label="Mobile Navigation Menu">
+    <div class="mobile-nav-header">
+      <div class="brand-title">EXA<span>INFRA</span></div>
+      <button class="mobile-close-btn" id="btnMobileClose" aria-label="Close Mobile Menu">&times;</button>
+    </div>
+    <div class="mobile-nav-links">
+      <a href="../index.html" class="mobile-link">Home</a>
+      <a href="../apps/index.html" class="mobile-link">📱 Published Android Apps</a>
+      <a href="../apps/freshkeeper.html" class="mobile-link">🍏 FreshKeeper</a>
+      <a href="../apps/karyamitra.html" class="mobile-link">🎙️ KaryaMitra</a>
+      <a href="../apps/sanatan-ai.html" class="mobile-link">🕉️ Sanatan AI</a>
+      <a href="../apps/scalp-vault.html" class="mobile-link">🛡️ Scalp Vault</a>
+      <a href="../apps/studio-pro.html" class="mobile-link">🎚️ Studio Pro</a>
+      <a href="../apps/timepay-365.html" class="mobile-link active">⏱️ TimePay 365</a>
+      <a href="../about.html" class="mobile-link">🏢 About ExaInfra</a>
+      <a href="../policies/privacy-timepay-365.html" class="mobile-link">🔒 TimePay 365 Privacy</a>
+      <a href="../contact.html" class="mobile-link">✉️ Support Desk</a>
+    </div>
+    <div style="margin-top: 1.5rem;">
+      <a href="../contact.html" class="btn btn-primary btn-full" onclick="closeMobileNav()">
+        <span>✉️ Contact Support Desk</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="apps-hero-section">
+    <div class="container">
+      <div class="app-product-header">
+        <div class="app-product-icon-large" style="background: linear-gradient(135deg, #059669 0%, #0F172A 100%);">
+          ⏱️
+        </div>
+        <div class="app-product-meta">
+          <div style="display:flex; align-items:center; gap:0.6rem; margin-bottom:0.4rem; flex-wrap:wrap;">
+            <span class="app-pill" style="background:rgba(16, 185, 129, 0.25); border-color:#10B981; color:#A7F3D0;">
+              ★ WORKFORCE &amp; INVOICING
+            </span>
+            <span class="app-pill">Android 8.0+ (API 26) &rarr; SDK 35</span>
+            <span class="app-pill">Offline Payroll &amp; Ledger</span>
+          </div>
+          <h1>TimePay 365</h1>
+          <p class="app-product-tagline">
+            Native Android application for recording work, estimating wages, managing multi-currency earnings, and turning completed shifts into invoices. The time tracker, payroll engine, reporting, and local ledger work offline.
+          </p>
+
+          <div style="display:flex; gap:1rem; align-items:center; flex-wrap:wrap; margin-top:1.25rem;">
+            <a href="../policies/privacy-timepay-365.html" class="btn btn-primary">
+              <span>🔒 TimePay 365 Privacy Policy</span>
+            </a>
+
+            <a href="../contact.html?subject=TimePay%20365%20Support" class="btn" style="background:rgba(255, 255, 255, 0.12); color:#FFFFFF; border:1px solid rgba(255, 255, 255, 0.25);">
+              <span>✉️ App Support &amp; Inquiries</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Details Section -->
+  <main class="container">
+    <div class="app-detail-layout">
+
+      <!-- Column 1: Workflows, Financial Model, CSV, Permissions, Architecture & Tests -->
+      <div>
+        <!-- Workflows Table -->
+        <div class="about-card">
+          <span class="section-tag" style="background:var(--emerald-light); color:var(--emerald-700); border-color:var(--emerald-border); margin-bottom:0.75rem;">
+            WORKFLOWS &amp; WIDGET
+          </span>
+          <h2>Complete Time, Payroll, Project &amp; Invoice Workflows</h2>
+          <div class="policy-table-wrap" style="margin-bottom:1rem;">
+            <table class="policy-table">
+              <thead>
+                <tr>
+                  <th>Screen</th>
+                  <th>Available Actions</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>Dashboard</strong></td><td>View estimated net earnings, hours and premium hours for common periods. Tap a chart day to inspect its total.</td></tr>
+                <tr><td><strong>Profile &amp; jobs</strong></td><td>Set name, country, preferred language, home currency, and time zone. Manage job schedules, contact details, pay frequencies, deductions, premium policies, and effective-dated rates. Profile setup can be skipped.</td></tr>
+                <tr><td><strong>Time tracker</strong></td><td>Clock in and out, pause, record paid or unpaid breaks, edit notes and project, or attach an approximate location on demand. The live total shows elapsed payable time and base earnings.</td></tr>
+                <tr><td><strong>Timesheets</strong></td><td>Add, amend, duplicate, and delete eligible entries. Filter by date, job and project. Submit, approve, reject, lock and reopen entries. Apply status actions to selected entries and share CSV, Excel or PDF.</td></tr>
+                <tr><td><strong>Earnings</strong></td><td>Review hours, gross, deductions, average gross per hour and estimated net. Filter by date and job, and compare employment currencies.</td></tr>
+                <tr><td><strong>Calendar</strong></td><td>Browse day, week, month and year views. Add shifts, leave, holidays and other calendar events. Repeat weekly and optionally schedule an upcoming shift notification.</td></tr>
+                <tr><td><strong>Currency</strong></td><td>Retrieve and cache dated Frankfurter rates, store manual rates, convert across ISO 4217 currencies recognised by Android, and view conversion history. Enable background rate refresh in Profile.</td></tr>
+                <tr><td><strong>Salary calculator</strong></td><td>Convert hourly, daily, weekly, biweekly, semimonthly, monthly and annual pay. Model unpaid leave, overtime, paid holidays and manually specified deductions. A labelled example is available without populating the ledger.</td></tr>
+                <tr><td><strong>Invoices &amp; payments</strong></td><td>Manage clients, select completed shifts, apply discounts and tax, share an invoice PDF and record partial or full receipts. Compare calendar-month receipts with estimated employer wages.</td></tr>
+                <tr><td><strong>Freelancer projects</strong></td><td>Create and edit fixed-price client projects, set cost budgets, record dated expenses and receipt references, review projected margin, issue a project invoice, and track receipts and outstanding balances.</td></tr>
+                <tr><td><strong>Import time</strong></td><td>Scan printed or screenshot text using CameraX or Android's photo picker and the bundled ML Kit Latin recognizer. Import CSV or dictate an English shift using an available system recognizer. Review, correct and save each draft individually.</td></tr>
+                <tr><td><strong>Goals</strong></td><td>Track income targets and view conservative, expected and optimistic projections based on the last 28 calendar days.</td></tr>
+                <tr><td><strong>Data &amp; backups</strong></td><td>Export account data as JSON, save or restore a portable password-encrypted ledger, or delete local records.</td></tr>
+                <tr><td><strong>Android Widget</strong></td><td>Shows today's available estimated net, weekly hours and the elapsed timer. Idle widget opens the tracker; active widget can clock out. Active app locking hides widget financial data during refresh.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Financial Model & Fixed-Price Project Accounting -->
+        <div class="about-card">
+          <h2>Financial Model &amp; Precision Rules</h2>
+          <ul style="list-style:disc; padding-left:1.35rem; color:var(--text-secondary); line-height:1.75;">
+            <li><strong>Exact Decimal Math:</strong> Monetary calculations use <code>BigDecimal</code>. Room persists amounts and quotation rates as exact decimal text. Posted amounts use ISO currency precision with half-even rounding. Excel exports use inline strings to preserve exact amounts and neutralise formulas in text.</li>
+            <li><strong>Time-Zone &amp; DST Handling:</strong> Shifts persist timestamp instants and an IANA time-zone ID. Breaks and pauses persist as intervals. Manual entries allow the later offset for ambiguous timestamps and reject local times within a daylight-saving gap.</li>
+            <li><strong>Overtime &amp; Premium Splitting:</strong> Removes unpaid breaks, includes paid breaks, and splits payable time at local day, premium and zone transitions. Weekly thresholds use Monday-based weeks. By default, overlapping premiums use the largest multiplier; stacking explicitly multiplies applicable premiums.</li>
+            <li><strong>Effective-Dated Snapshots:</strong> Job pay amounts are annualised where needed and stored as effective-dated hourly equivalents. Completed entries retain base rate, payroll totals and home-currency quotes intact across rate updates.</li>
+            <li><strong>Salary &amp; Employer Comparisons:</strong> Salary conversion uses 52 weekly, 26 biweekly, 24 semimonthly and 12 monthly payments. Timesheet biweekly filters use a fixed Monday anchor. Employer payment comparisons use the recorded receipt month and job currency.</li>
+          </ul>
+        </div>
+
+        <div class="about-card">
+          <h2>Fixed-Price Project Accounting &amp; CSV Import</h2>
+          <p>
+            Under <strong>More &rarr; Projects</strong>, enter an agreed price and cost budget in the project currency. Project expenses reduce projected margin and remaining budget. Issuing a project invoice runs in a single transaction, snapshots and locks the agreed price (one invoice per fixed-price project), and links into the main invoice ledger with PDF sharing and partial-payment tracking. Encrypted backups include project records, and v1/v2 backups restore cleanly into v3.
+          </p>
+          <p style="margin-bottom:0.65rem;">
+            <strong>CSV Import Format:</strong> UTF-8 with header and ISO dates in the selected job's time zone (finish earlier than start is treated as an overnight shift):
+          </p>
+          <pre style="background:#0B192C; color:#E2E8F0; padding:1rem; border-radius:var(--radius-sm); overflow-x:auto; font-family:var(--font-mono); font-size:0.82rem; line-height:1.55;">date,start,end,unpaid_minutes,notes
+2026-06-01,09:00,18:00,60,Client site
+2026-06-02,22:00,06:00,30,"Night shift, west office"</pre>
+        </div>
+
+        <!-- External Services, Permissions & Security -->
+        <div class="about-card">
+          <h2>External Services, Permissions &amp; Security</h2>
+          <ul style="list-style:disc; padding-left:1.35rem; color:var(--text-secondary); line-height:1.75;">
+            <li><strong>Exchange Rates:</strong> Public Frankfurter API (<code>https://api.frankfurter.dev/v1/</code>) requires no API key; daily refresh sends job/home currency codes only, and cached quotes work offline with manual rate support.</li>
+            <li><strong>Assistant:</strong> Built-in question interpreter runs locally. Optional online intent classification (under <em>More &rarr; AI provider</em>) sends only the submitted question to a user-configured HTTPS OpenAI-compatible endpoint; credentials are encrypted with an Android Keystore AES key, and only allowlisted intent/period responses are accepted while math stays local.</li>
+            <li><strong>OCR, Camera &amp; Speech:</strong> Bundled ML Kit Latin recognizer runs OCR locally on device; camera access is requested only on the capture screen. Speech uses the device recognizer with offline preference.</li>
+            <li><strong>Location &amp; Notifications:</strong> One-time <code>ACCESS_COARSE_LOCATION</code> is requested only when tapping the location tag; WorkManager schedules shifts and rate refreshes.</li>
+            <li><strong>Lock &amp; Backups:</strong> App lock uses Biometric/device credentials (Android 11+) or device credentials on earlier versions. Portable backups use <strong>AES-256-GCM</strong> with <strong>PBKDF2-HMAC-SHA256</strong> (per-file salt, 600,000 iterations). Restore replaces the ledger in one Room transaction.</li>
+          </ul>
+        </div>
+
+        <!-- Project Architecture & Verification -->
+        <div class="about-card">
+          <h2>Architecture, Build &amp; Verification</h2>
+          <ul style="list-style:disc; padding-left:1.35rem; color:var(--text-secondary); line-height:1.75;">
+            <li><code>domain/</code> — deterministic pay, currency, interval, calendar and import calculations.</li>
+            <li><code>data/</code> — Room DAOs/entities, transactional operations, DataStore preferences, and network adapters.</li>
+            <li><code>ui/</code> — Compose Material 3 screens, reusable UI and lifecycle-aware ViewModel state.</li>
+            <li><code>platform/</code> — Android integration for reports, authentication, backup, location, notifications, widgets and reminders.</li>
+            <li><code>app/schemas/</code> — versioned Room migrations (1&rarr;2 optional coordinates; 2&rarr;3 fixed-price projects, expenses and invoice links).</li>
+            <li><strong>Build &amp; Checks:</strong> Gradle 8.11.1 wrapper, JDK 17 or 21, SDK Platform 35 / Build Tools 35.0.0. Passed 14 JVM tests and 6 Android instrumentation tests on API 28 with Wi-Fi &amp; mobile data disabled (2026-12-07 update), plus zero Android lint errors.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Column 2: Phone Preview & Technical Specifications -->
+      <div>
+        <div class="smartphone-frame">
+          <div class="smartphone-notch"></div>
+          <div class="smartphone-screen">
+            <div class="phone-mockup-header">
+              <span>04:12:08</span>
+              <span>Offline Ledger &bull; 🔒</span>
+            </div>
+
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem;">
+              <div>
+                <div style="font-size:0.75rem; color:#059669; font-weight:700;">TIMEPAY 365 &bull; TRACKER</div>
+                <div style="font-size:1.1rem; font-weight:800; color:#0F172A;">Shift &amp; Payroll</div>
+              </div>
+              <div style="font-size:0.72rem; background:#ECFDF5; color:#047857; padding:0.2rem 0.5rem; border-radius:12px; font-weight:700;">
+                ⏱️ BigDecimal
+              </div>
+            </div>
+
+            <div class="phone-mockup-card" style="border-left:4px solid #059669;">
+              <div style="font-size:0.75rem; color:#059669; font-weight:700;">LIVE SHIFT TIMER</div>
+              <div style="font-size:0.88rem; font-weight:700; color:#0F172A; margin-top:0.2rem;">Payable Time &amp; Base Earnings</div>
+              <div style="font-size:0.72rem; color:#64748B;">Paid / unpaid breaks &bull; IANA TZ</div>
+            </div>
+
+            <div class="phone-mockup-card">
+              <div style="font-size:0.84rem; font-weight:700; color:#0F172A;">📄 Timesheets &amp; Invoices</div>
+              <div style="font-size:0.72rem; color:#64748B;">CSV, Excel &amp; PDF exports &bull; Fixed-price projects</div>
+            </div>
+
+            <div class="phone-mockup-card">
+              <div style="font-size:0.84rem; font-weight:700; color:#0F172A;">💱 Multi-Currency &amp; Backups</div>
+              <div style="font-size:0.72rem; color:#059669;">AES-256-GCM PBKDF2-HMAC-SHA256</div>
+            </div>
+
+            <div style="background:linear-gradient(135deg, #059669 0%, #0F172A 100%); color:#FFF; border-radius:12px; padding:0.8rem; text-align:center; font-size:0.84rem; font-weight:700; margin-top:2rem;">
+              🔒 Local Room SQLite Workspace
+            </div>
+          </div>
+        </div>
+
+        <div class="spec-box-card">
+          <h3 style="font-size:1.05rem; color:var(--navy-authority); margin-bottom:1rem; border-bottom:1px solid var(--border-card); padding-bottom:0.5rem;">
+            📱 Technical Specifications
+          </h3>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Application</span>
+            <span class="spec-val">TimePay 365</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Minimum Android</span>
+            <span class="spec-val">Android 8.0 (API 26)</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Target SDK</span>
+            <span class="spec-val">Android 15 (SDK 35 / BT 35.0.0)</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Toolchain</span>
+            <span class="spec-val">Gradle 8.11.1 &bull; JDK 17 / 21</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">UI &amp; Storage</span>
+            <span class="spec-val">Compose M3 &bull; Room &bull; DataStore</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Backup Crypto</span>
+            <span class="spec-val">AES-256-GCM (600k PBKDF2)</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Publisher</span>
+            <span class="spec-val">ExaInfra</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Contact</span>
+            <span class="spec-val">contact@exainfra.in</span>
+          </div>
+
+          <div style="display:flex; flex-direction:column; gap:0.65rem; margin-top:1.25rem;">
+            <a href="../policies/privacy-timepay-365.html" class="btn btn-primary btn-full">
+              🔒 Read Privacy Policy
+            </a>
+            <a href="../contact.html?subject=TimePay%20365%20Support" class="btn btn-full" style="background:var(--bg-subtle); color:var(--navy-authority); border:1px solid var(--border-card);">
+              ✉️ Contact App Support
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer-terminal">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-col">
+          <div class="brand-title" style="margin-bottom:0.75rem; color:#FFFFFF;">EXA<span style="color:var(--saffron-500);">INFRA</span></div>
+          <p style="font-size:0.88rem; color:#94A3B8; line-height:1.65; margin-bottom:1rem;">
+            ExaInfra Technologies — Android &amp; web application publisher and digital services studio built for privacy, speed, and reliability.
+          </p>
+          <div style="font-size:0.78rem; color:#64748B; font-weight:600; letter-spacing:0.04em;">
+            DATA JURISDICTION: REPUBLIC OF INDIA &bull; DPDP ACT 2023
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Android Applications</h4>
+          <ul>
+            <li><a href="freshkeeper.html">FreshKeeper Grocery Tracker</a></li>
+            <li><a href="karyamitra.html">KaryaMitra Regional To-Do</a></li>
+            <li><a href="sanatan-ai.html">Sanatan AI Devotional Companion</a></li>
+            <li><a href="scalp-vault.html">Scalp Vault Clinical Trichoscopy</a></li>
+            <li><a href="studio-pro.html">Studio Pro Audio Editor &amp; DAW</a></li>
+            <li><a href="timepay-365.html">TimePay 365 Time &amp; Payroll</a></li>
+            <li><a href="document-studio.html">Document Studio PDF &amp; Vault</a></li>
+            <li><a href="clipforge-ai.html">ClipForge AI Video Studio</a></li>
+            <li><a href="tynto.html">Tynto Digital Notebook</a></li>
+            <li><a href="hydrapulse.html">HydraPulse Hydration Tracker</a></li>
+            <li><a href="index.html">All Mobile Applications</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Studio &amp; Policies</h4>
+          <ul>
+            <li><a href="../index.html">ExaInfra Studio Home</a></li>
+            <li><a href="../about.html">About ExaInfra</a></li>
+            <li><a href="../policies/privacy-timepay-365.html">TimePay 365 Privacy Policy</a></li>
+            <li><a href="../policies/privacy-document-studio.html">Document Studio Privacy Policy</a></li>
+            <li><a href="../policies/privacy-clipforge-ai.html">ClipForge AI Privacy Policy</a></li>
+            <li><a href="../policies/privacy-tynto.html">Tynto Privacy Policy</a></li>
+            <li><a href="../policies/privacy-hydrapulse.html">HydraPulse Privacy Policy</a></li>
+            <li><a href="../policies/privacy-ai-presentation-studio.html">AI Presentation Studio Privacy Policy</a></li>
+            <li><a href="../policies/privacy.html">Master Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Compliance &amp; Support</h4>
+          <p style="font-size:0.85rem; color:#94A3B8; line-height:1.6; margin-bottom:0.75rem;">
+            Official developer support and privacy compliance desk.
+          </p>
+          <div style="font-size:0.85rem; margin-bottom:0.6rem;">
+            <a href="mailto:contact@exainfra.in" style="color:var(--saffron-400); text-decoration:none; font-weight:700;">✉ contact@exainfra.in</a>
+          </div>
+          <div style="font-size:0.78rem; color:#64748B; font-weight:600;">
+            GOOGLE PLAY VERIFIED DEVELOPER
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          &copy; 2026 ExaInfra Technologies. All Rights Reserved.
+        </div>
+        <div style="display:flex; gap:1.5rem; flex-wrap:wrap;">
+          <a href="../policies/privacy-timepay-365.html" style="color:#94A3B8; text-decoration:none;">TimePay 365 Policy</a>
+          <a href="../policies/data-deletion.html" style="color:var(--saffron-400); text-decoration:none; font-weight:600;">Data Deletion</a>
+          <a href="../policies/terms.html" style="color:#94A3B8; text-decoration:none;">Terms of Service</a>
+          <a href="../contact.html" style="color:#94A3B8; text-decoration:none;">Contact Desk</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="../app.js?v=20261209"></script>
+</body>
+</html>

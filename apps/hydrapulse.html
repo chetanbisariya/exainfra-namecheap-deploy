@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About HydraPulse (com.exainfra.hydrapulse) — Offline Hydration Tracker &amp; HydraAI Coach | ExaInfra.in</title>
+  <meta name="description" content="HydraPulse (com.exainfra.hydrapulse · v1.0.0 · Android 15 / API 35+): 100% offline-first hydration calculator, HydraAI on-device coach, Glance widget, and 13-language support.">
+  <link rel="canonical" href="https://exainfra.in/apps/hydrapulse.html">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0B192C">
+
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="../assets/favicon-48x48.png">
+  <link rel="shortcut icon" href="../favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css?v=20261209">
+</head>
+<body class="sovereign-theme">
+  <!-- Top Status Bar -->
+  <div class="national-ticker-bar">
+    <div class="container ticker-inner">
+      <div class="compliance-status-pill">
+        <span class="live-pulse-dot"></span>
+        <span>OFFLINE HYDRATION &amp; WELLNESS: <strong>100% ON-DEVICE</strong></span>
+      </div>
+      <div class="ticker-text">
+        <span><strong>v1.0.0 &bull; Android 15 / API 35+</strong> &bull; <strong>HydraAI On-Device Coach</strong> &bull; <strong>13 Languages + RTL</strong> &bull; <strong>No Internet Permission</strong></span>
+      </div>
+      <div class="ticker-node">
+        <span>PACKAGE: COM.EXAINFRA.HYDRAPULSE</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Navigation Header -->
+  <header class="navbar-terminal" id="mainNavbar">
+    <div class="container nav-container">
+      <a href="../index.html" class="brand-wrap">
+        <div class="brand-emblem">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+            <path d="M2 17l10 5 10-5"></path>
+            <path d="M2 12l10 5 10-5"></path>
+          </svg>
+        </div>
+        <div class="brand-text-col">
+          <div class="brand-title">EXA<span>INFRA</span></div>
+          <div class="brand-sub">APP PUBLISHER &amp; DIGITAL STUDIO</div>
+        </div>
+      </a>
+
+      <!-- Desktop Nav Menu -->
+      <nav class="nav-menu">
+        <a href="../index.html" class="nav-link">Home</a>
+        <a href="../apps/index.html" class="nav-link active">Android Apps</a>
+        <a href="../index.html#services" class="nav-link">Digital Services</a>
+        <a href="../about.html" class="nav-link">About Us</a>
+        <a href="../policies/privacy.html" class="nav-link">Privacy &amp; Policies</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="../contact.html" class="btn btn-primary btn-sm nav-contact-btn">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+          <span>Developer Support</span>
+        </a>
+
+        <button class="mobile-toggle-btn" id="btnMobileToggle" aria-label="Open Navigation Menu" aria-expanded="false" aria-controls="mobileNavDrawer">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Backdrop & Drawer -->
+  <div class="mobile-nav-backdrop" id="mobileNavBackdrop" onclick="closeMobileNav()"></div>
+  <div class="mobile-nav-drawer" id="mobileNavDrawer" role="dialog" aria-modal="true" aria-label="Mobile Navigation Menu">
+    <div class="mobile-nav-header">
+      <div class="brand-title">EXA<span>INFRA</span></div>
+      <button class="mobile-close-btn" id="btnMobileClose" aria-label="Close Mobile Menu">&times;</button>
+    </div>
+    <div class="mobile-nav-links">
+      <a href="../index.html" class="mobile-link">Home</a>
+      <a href="../apps/index.html" class="mobile-link">📱 Published Android Apps</a>
+      <a href="../apps/freshkeeper.html" class="mobile-link">🍏 FreshKeeper</a>
+      <a href="../apps/karyamitra.html" class="mobile-link">🎙️ KaryaMitra</a>
+      <a href="../apps/sanatan-ai.html" class="mobile-link">🕉️ Sanatan AI</a>
+      <a href="../apps/scalp-vault.html" class="mobile-link">🛡️ Scalp Vault</a>
+      <a href="../apps/studio-pro.html" class="mobile-link">🎚️ Studio Pro</a>
+      <a href="../apps/timepay-365.html" class="mobile-link">⏱️ TimePay 365</a>
+      <a href="../apps/document-studio.html" class="mobile-link">📄 Document Studio</a>
+      <a href="../apps/clipforge-ai.html" class="mobile-link">🎬 ClipForge AI</a>
+      <a href="../apps/tynto.html" class="mobile-link">📓 Tynto</a>
+      <a href="../apps/hydrapulse.html" class="mobile-link active">💧 HydraPulse</a>
+      <a href="../about.html" class="mobile-link">🏢 About ExaInfra</a>
+      <a href="../policies/privacy-hydrapulse.html" class="mobile-link">🔒 HydraPulse Privacy</a>
+      <a href="../contact.html" class="mobile-link">✉️ Support Desk</a>
+    </div>
+    <div style="margin-top: 1.5rem;">
+      <a href="../contact.html" class="btn btn-primary btn-full" onclick="closeMobileNav()">
+        <span>✉️ Contact Support Desk</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="apps-hero-section">
+    <div class="container">
+      <div class="app-product-header">
+        <div class="app-product-icon-large" style="background: linear-gradient(135deg, #0284C7 0%, #06B6D4 100%);">
+          💧
+        </div>
+        <div class="app-product-meta">
+          <div style="display:flex; align-items:center; gap:0.6rem; margin-bottom:0.4rem; flex-wrap:wrap;">
+            <span class="app-pill" style="background:rgba(6, 182, 212, 0.25); border-color:#06B6D4; color:#A5F3FC;">
+              ★ HEALTH &amp; HYDRATION
+            </span>
+            <span class="app-pill">com.exainfra.hydrapulse</span>
+            <span class="app-pill">v1.0.0 &bull; Android 15 / API 35+</span>
+          </div>
+          <h1>About HydraPulse</h1>
+          <p class="app-product-tagline">
+            HydraPulse is developed by ExaInfra with a simple belief: daily hydration tracking should be scientifically grounded, effortless, and completely private.
+          </p>
+
+          <div style="display:flex; gap:1rem; align-items:center; flex-wrap:wrap; margin-top:1.25rem;">
+            <a href="../policies/privacy-hydrapulse.html" class="btn btn-primary">
+              <span>🔒 HydraPulse Privacy Policy</span>
+            </a>
+
+            <a href="mailto:contact@exainfra.in" class="btn" style="background:rgba(255, 255, 255, 0.12); color:#FFFFFF; border:1px solid rgba(255, 255, 255, 0.25);">
+              <span>✉️ contact@exainfra.in</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Details Section -->
+  <main class="container">
+    <div class="app-detail-layout">
+
+      <!-- Column 1: What Makes HydraPulse Different, Permissions & Wellness Notice -->
+      <div>
+        <div class="section-header-block" style="text-align:left; margin:0 0 1.25rem;">
+          <span class="section-tag" style="background:var(--blue-light); color:var(--blue-sky); border-color:var(--blue-border);">
+            WHAT MAKES HYDRAPULSE DIFFERENT
+          </span>
+          <h2 class="section-title" style="font-size:1.85rem; margin-top:0.35rem;">Scientifically Grounded &amp; 100% Private</h2>
+        </div>
+
+        <div class="app-features-grid">
+          <div class="app-feature-box">
+            <div class="feature-box-icon" style="color:#059669; background:var(--emerald-light);">
+              🔒
+            </div>
+            <h3>Privacy Without Compromise</h3>
+            <p>
+              Your health and hydration habits belong solely to you. HydraPulse works 100% offline with zero internet permissions, zero cloud lock-in, and zero subscriptions.
+            </p>
+          </div>
+
+          <div class="app-feature-box">
+            <div class="feature-box-icon" style="color:#0284C7; background:var(--blue-light);">
+              🧪
+            </div>
+            <h3>Science-Backed Daily Targets</h3>
+            <p>
+              Calculates an itemized daily fluid target from your weight, age, biological sex, activity level, workout duration and intensity, climate/heat stress, optional hardware step count, and physiological modifiers—plus beverage-specific effective hydration factors across 8 drink types (Water, Electrolyte/ORS, Milk, Herbal Tea, Tea, Juice, Coffee, and Soda).
+            </p>
+          </div>
+
+          <div class="app-feature-box">
+            <div class="feature-box-icon" style="color:#7C3AED; background:#F5F3FF;">
+              🤖
+            </div>
+            <h3>HydraAI On-Device Coach</h3>
+            <p>
+              Smart pacing forecasts, adaptive reminder cadence suggestions, habit insights, and natural-language quick logging—running entirely on your phone.
+            </p>
+          </div>
+
+          <div class="app-feature-box">
+            <div class="feature-box-icon" style="color:#D97706; background:var(--saffron-light);">
+              🌍
+            </div>
+            <h3>Built for Everyone</h3>
+            <p>
+              Crafted with Material 3 Expressive design, an interactive Glance home screen widget, local JSON/CSV backup &amp; restore, and 13 languages (English, Hindi, Tamil, Telugu, Kannada, Malayalam, Bengali, Marathi, Gujarati, Spanish, French, German, and Arabic with full RTL support).
+            </p>
+          </div>
+        </div>
+
+        <!-- Permissions Table -->
+        <div style="background:var(--bg-card); border:1px solid var(--border-card); border-radius:var(--radius-lg); padding:2rem; margin-bottom:1.5rem; box-shadow:var(--shadow-sm);">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem; flex-wrap:wrap; gap:0.5rem;">
+            <h3 style="font-size:1.25rem; color:var(--navy-authority); margin:0;">
+              🛡️ Device Permissions Used
+            </h3>
+            <a href="../policies/privacy-hydrapulse.html" style="font-size:0.85rem; color:var(--saffron-600); font-weight:700; text-decoration:none;">
+              Read Full Privacy Policy &rarr;
+            </a>
+          </div>
+          <div class="policy-table-wrap" style="margin:0;">
+            <table class="policy-table">
+              <thead>
+                <tr>
+                  <th>Permission</th>
+                  <th>Purpose</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td><span class="permission-tag">POST_NOTIFICATIONS</span></td><td>Local hydration reminders and quick-log actions (+250 mL, +500 mL, Snooze 15m).</td></tr>
+                <tr><td><span class="permission-tag">SCHEDULE_EXACT_ALARM</span></td><td>Optional, for on-schedule local reminders (falls back to inexact alarms).</td></tr>
+                <tr><td><span class="permission-tag">RECEIVE_BOOT_COMPLETED</span></td><td>Reschedules local reminders after device restart, timezone change, or update.</td></tr>
+                <tr><td><span class="permission-tag">VIBRATE</span></td><td>Optional haptic/vibration feedback for reminder notifications.</td></tr>
+                <tr><td><span class="permission-tag">ACTIVITY_RECOGNITION</span></td><td>Optional opt-in to read local hardware step counter (<span class="permission-tag">Sensor.TYPE_STEP_COUNTER</span>).</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Wellness Notice -->
+        <div class="about-card" style="background:var(--saffron-light); border-color:var(--saffron-border);">
+          <h2 style="color:var(--saffron-700);">Wellness Notice</h2>
+          <p style="color:#78350F; margin-bottom:0;">
+            HydraPulse offers general wellness guidance for healthy adults and is not a substitute for professional medical advice. Consult a qualified clinician if you have medical fluid restrictions.
+          </p>
+        </div>
+      </div>
+
+      <!-- Column 2: Phone Preview & Technical Specifications -->
+      <div>
+        <div class="smartphone-frame">
+          <div class="smartphone-notch"></div>
+          <div class="smartphone-screen">
+            <div class="phone-mockup-header">
+              <span>Daily Goal</span>
+              <span>Offline &bull; 💧</span>
+            </div>
+
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem;">
+              <div>
+                <div style="font-size:0.75rem; color:#0284C7; font-weight:700;">HYDRAPULSE &bull; HYDRAAI</div>
+                <div style="font-size:1.1rem; font-weight:800; color:#0F172A;">2,650 mL Target</div>
+              </div>
+              <div style="font-size:0.72rem; background:#E0F2FE; color:#0369A1; padding:0.2rem 0.5rem; border-radius:12px; font-weight:700;">
+                13 Languages
+              </div>
+            </div>
+
+            <div class="phone-mockup-card" style="border-left:4px solid #0284C7;">
+              <div style="font-size:0.75rem; color:#0284C7; font-weight:700;">HYDRAAI COACH</div>
+              <div style="font-size:0.86rem; font-weight:700; color:#0F172A; margin-top:0.2rem;">Pacing Forecast &amp; Cadence</div>
+              <div style="font-size:0.72rem; color:#64748B;">100% on-device deterministic logic</div>
+            </div>
+
+            <div class="phone-mockup-card">
+              <div style="font-size:0.84rem; font-weight:700; color:#0F172A;">🥤 8 Beverage Hydration Factors</div>
+              <div style="font-size:0.72rem; color:#64748B;">Water, ORS, Milk, Tea, Coffee &amp; more</div>
+            </div>
+
+            <div class="phone-mockup-card">
+              <div style="font-size:0.84rem; font-weight:700; color:#0F172A;">🧩 Glance Widget &amp; Quick-Log</div>
+              <div style="font-size:0.72rem; color:#059669;">+250 mL &bull; +500 mL &bull; Snooze 15m</div>
+            </div>
+
+            <div style="background:linear-gradient(135deg, #0284C7 0%, #06B6D4 100%); color:#FFF; border-radius:12px; padding:0.8rem; text-align:center; font-size:0.84rem; font-weight:700; margin-top:2rem;">
+              🔒 Room &amp; DataStore Local Only
+            </div>
+          </div>
+        </div>
+
+        <div class="spec-box-card">
+          <h3 style="font-size:1.05rem; color:var(--navy-authority); margin-bottom:1rem; border-bottom:1px solid var(--border-card); padding-bottom:0.5rem;">
+            📱 Technical Specifications
+          </h3>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Application</span>
+            <span class="spec-val">HydraPulse</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Package Name</span>
+            <span class="spec-val" style="font-family:var(--font-mono); font-size:0.78rem;">com.exainfra.hydrapulse</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Version / SDK</span>
+            <span class="spec-val">v1.0.0 &bull; Android 15 (API 35+)</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Design &amp; Widget</span>
+            <span class="spec-val">Material 3 Expressive &bull; Glance</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Languages</span>
+            <span class="spec-val">13 (incl. Arabic RTL)</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Internet Permission</span>
+            <span class="spec-val">None (100% Offline)</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Publisher</span>
+            <span class="spec-val">ExaInfra</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Contact</span>
+            <span class="spec-val">contact@exainfra.in</span>
+          </div>
+
+          <div style="display:flex; flex-direction:column; gap:0.65rem; margin-top:1.25rem;">
+            <a href="../policies/privacy-hydrapulse.html" class="btn btn-primary btn-full">
+              🔒 Read Privacy Policy
+            </a>
+            <a href="../contact.html?subject=HydraPulse%20Support" class="btn btn-full" style="background:var(--bg-subtle); color:var(--navy-authority); border:1px solid var(--border-card);">
+              ✉️ Contact App Support
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer-terminal">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-col">
+          <div class="brand-title" style="margin-bottom:0.75rem; color:#FFFFFF;">EXA<span style="color:var(--saffron-500);">INFRA</span></div>
+          <p style="font-size:0.88rem; color:#94A3B8; line-height:1.65; margin-bottom:1rem;">
+            ExaInfra Technologies — Android &amp; web application publisher and digital services studio built for privacy, speed, and reliability.
+          </p>
+          <div style="font-size:0.78rem; color:#64748B; font-weight:600; letter-spacing:0.04em;">
+            DATA JURISDICTION: REPUBLIC OF INDIA &bull; DPDP ACT 2023
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Android Applications</h4>
+          <ul>
+            <li><a href="freshkeeper.html">FreshKeeper Grocery Tracker</a></li>
+            <li><a href="karyamitra.html">KaryaMitra Regional To-Do</a></li>
+            <li><a href="sanatan-ai.html">Sanatan AI Devotional Companion</a></li>
+            <li><a href="scalp-vault.html">Scalp Vault Clinical Trichoscopy</a></li>
+            <li><a href="studio-pro.html">Studio Pro Audio Editor &amp; DAW</a></li>
+            <li><a href="timepay-365.html">TimePay 365 Time &amp; Payroll</a></li>
+            <li><a href="document-studio.html">Document Studio PDF &amp; Vault</a></li>
+            <li><a href="clipforge-ai.html">ClipForge AI Video Studio</a></li>
+            <li><a href="tynto.html">Tynto Digital Notebook</a></li>
+            <li><a href="hydrapulse.html">HydraPulse Hydration Tracker</a></li>
+            <li><a href="index.html">All Mobile Applications</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Studio &amp; Policies</h4>
+          <ul>
+            <li><a href="../index.html">ExaInfra Studio Home</a></li>
+            <li><a href="../about.html">About ExaInfra</a></li>
+            <li><a href="../policies/privacy-hydrapulse.html">HydraPulse Privacy Policy</a></li>
+            <li><a href="../policies/privacy-ai-presentation-studio.html">AI Presentation Studio Privacy Policy</a></li>
+            <li><a href="../policies/privacy.html">Master Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Compliance &amp; Support</h4>
+          <p style="font-size:0.85rem; color:#94A3B8; line-height:1.6; margin-bottom:0.75rem;">
+            Official developer support and privacy compliance desk.
+          </p>
+          <div style="font-size:0.85rem; margin-bottom:0.6rem;">
+            <a href="mailto:contact@exainfra.in" style="color:var(--saffron-400); text-decoration:none; font-weight:700;">✉ contact@exainfra.in</a>
+          </div>
+          <div style="font-size:0.78rem; color:#64748B; font-weight:600;">
+            GOOGLE PLAY VERIFIED DEVELOPER
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          &copy; 2026 ExaInfra Technologies. All Rights Reserved.
+        </div>
+        <div style="display:flex; gap:1.5rem; flex-wrap:wrap;">
+          <a href="../policies/privacy-hydrapulse.html" style="color:#94A3B8; text-decoration:none;">HydraPulse Policy</a>
+          <a href="../policies/data-deletion.html" style="color:var(--saffron-400); text-decoration:none; font-weight:600;">Data Deletion</a>
+          <a href="../policies/terms.html" style="color:#94A3B8; text-decoration:none;">Terms of Service</a>
+          <a href="../contact.html" style="color:#94A3B8; text-decoration:none;">Contact Desk</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="../app.js?v=20261209"></script>
+</body>
+</html>

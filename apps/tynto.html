@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Tynto — Privacy-First Digital Notebook &amp; Ink Studio | ExaInfra.in</title>
+  <meta name="description" content="Tynto is a privacy-first digital notebook for Android that brings natural ink, structured writing, study tools, and on-device AI together—without accounts, ads, or forced cloud sync.">
+  <link rel="canonical" href="https://exainfra.in/apps/tynto.html">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0B192C">
+
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="../assets/favicon-48x48.png">
+  <link rel="shortcut icon" href="../favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css?v=20261209">
+</head>
+<body class="sovereign-theme">
+  <!-- Top Status Bar -->
+  <div class="national-ticker-bar">
+    <div class="container ticker-inner">
+      <div class="compliance-status-pill">
+        <span class="live-pulse-dot"></span>
+        <span>DIGITAL NOTEBOOK: <strong>OFFLINE-FIRST</strong></span>
+      </div>
+      <div class="ticker-text">
+        <span><strong>Natural Ink &amp; Markdown</strong> &bull; <strong>AES-256-GCM &amp; Keystore</strong> &bull; <strong>On-Device ML Kit &amp; AICore</strong> &bull; <strong>SAFE Backups</strong></span>
+      </div>
+      <div class="ticker-node">
+        <span>DEVELOPER: EXAINFRA TECHNOLOGIES</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Navigation Header -->
+  <header class="navbar-terminal" id="mainNavbar">
+    <div class="container nav-container">
+      <a href="../index.html" class="brand-wrap">
+        <div class="brand-emblem">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+            <path d="M2 17l10 5 10-5"></path>
+            <path d="M2 12l10 5 10-5"></path>
+          </svg>
+        </div>
+        <div class="brand-text-col">
+          <div class="brand-title">EXA<span>INFRA</span></div>
+          <div class="brand-sub">APP PUBLISHER &amp; DIGITAL STUDIO</div>
+        </div>
+      </a>
+
+      <!-- Desktop Nav Menu -->
+      <nav class="nav-menu">
+        <a href="../index.html" class="nav-link">Home</a>
+        <a href="../apps/index.html" class="nav-link active">Android Apps</a>
+        <a href="../index.html#services" class="nav-link">Digital Services</a>
+        <a href="../about.html" class="nav-link">About Us</a>
+        <a href="../policies/privacy.html" class="nav-link">Privacy &amp; Policies</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="../contact.html" class="btn btn-primary btn-sm nav-contact-btn">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+          <span>Developer Support</span>
+        </a>
+
+        <button class="mobile-toggle-btn" id="btnMobileToggle" aria-label="Open Navigation Menu" aria-expanded="false" aria-controls="mobileNavDrawer">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Backdrop & Drawer -->
+  <div class="mobile-nav-backdrop" id="mobileNavBackdrop" onclick="closeMobileNav()"></div>
+  <div class="mobile-nav-drawer" id="mobileNavDrawer" role="dialog" aria-modal="true" aria-label="Mobile Navigation Menu">
+    <div class="mobile-nav-header">
+      <div class="brand-title">EXA<span>INFRA</span></div>
+      <button class="mobile-close-btn" id="btnMobileClose" aria-label="Close Mobile Menu">&times;</button>
+    </div>
+    <div class="mobile-nav-links">
+      <a href="../index.html" class="mobile-link">Home</a>
+      <a href="../apps/index.html" class="mobile-link">📱 Published Android Apps</a>
+      <a href="../apps/freshkeeper.html" class="mobile-link">🍏 FreshKeeper</a>
+      <a href="../apps/karyamitra.html" class="mobile-link">🎙️ KaryaMitra</a>
+      <a href="../apps/sanatan-ai.html" class="mobile-link">🕉️ Sanatan AI</a>
+      <a href="../apps/scalp-vault.html" class="mobile-link">🛡️ Scalp Vault</a>
+      <a href="../apps/studio-pro.html" class="mobile-link">🎚️ Studio Pro</a>
+      <a href="../apps/timepay-365.html" class="mobile-link">⏱️ TimePay 365</a>
+      <a href="../apps/document-studio.html" class="mobile-link">📄 Document Studio</a>
+      <a href="../apps/clipforge-ai.html" class="mobile-link">🎬 ClipForge AI</a>
+      <a href="../apps/tynto.html" class="mobile-link active">📓 Tynto</a>
+      <a href="../about.html" class="mobile-link">🏢 About ExaInfra</a>
+      <a href="../policies/privacy-tynto.html" class="mobile-link">🔒 Tynto Privacy</a>
+      <a href="../contact.html" class="mobile-link">✉️ Support Desk</a>
+    </div>
+    <div style="margin-top: 1.5rem;">
+      <a href="../contact.html" class="btn btn-primary btn-full" onclick="closeMobileNav()">
+        <span>✉️ Contact Support Desk</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="apps-hero-section">
+    <div class="container">
+      <div class="app-product-header">
+        <div class="app-product-icon-large" style="background: linear-gradient(135deg, #0F5132 0%, #1E293B 100%);">
+          📓
+        </div>
+        <div class="app-product-meta">
+          <div style="display:flex; align-items:center; gap:0.6rem; margin-bottom:0.4rem; flex-wrap:wrap;">
+            <span class="app-pill" style="background:rgba(16, 185, 129, 0.25); border-color:#10B981; color:#A7F3D0;">
+              ★ DIGITAL NOTEBOOK
+            </span>
+            <span class="app-pill">Offline-First</span>
+            <span class="app-pill">Phones, Foldables &amp; Tablets</span>
+          </div>
+          <h1>About Tynto</h1>
+          <p class="app-product-tagline">
+            Tynto is a privacy-first digital notebook for Android that brings natural ink, structured writing, study tools, and on-device AI together—without accounts, ads, or forced cloud sync. Your ideas stay encrypted on your device and belong only to you.
+          </p>
+
+          <div style="display:flex; gap:1rem; align-items:center; flex-wrap:wrap; margin-top:1.25rem;">
+            <a href="../policies/privacy-tynto.html" class="btn btn-primary">
+              <span>🔒 Tynto Privacy Policy</span>
+            </a>
+
+            <a href="mailto:contact@exainfra.in" class="btn" style="background:rgba(255, 255, 255, 0.12); color:#FFFFFF; border:1px solid rgba(255, 255, 255, 0.25);">
+              <span>✉️ contact@exainfra.in</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Details Section -->
+  <main class="container">
+    <div class="app-detail-layout">
+
+      <!-- Column 1: About, What We Stand For, Permissions & Credits -->
+      <div>
+        <div class="about-card">
+          <span class="section-tag" style="background:var(--emerald-light); color:var(--emerald-700); border-color:var(--emerald-border); margin-bottom:0.75rem;">
+            ABOUT TYNTO
+          </span>
+          <h2>Calm, Effortless Note-Taking Without Trading Away Your Privacy</h2>
+          <p style="margin-bottom:0;">
+            We built <strong>Tynto</strong> because note-taking should feel effortless without trading away your privacy. Whether you're sketching a diagram, marking up lecture notes, solving an equation, drafting in Markdown, or recording a quick voice memo, Tynto gives you one calm, responsive space designed for phones, foldables, and tablets.
+          </p>
+        </div>
+
+        <div class="section-header-block" style="text-align:left; margin:2rem 0 1rem;">
+          <span class="section-tag">WHAT WE STAND FOR</span>
+          <h2 class="section-title" style="font-size:1.85rem; margin-top:0.35rem;">Four Core Pillars</h2>
+        </div>
+
+        <div class="app-features-grid">
+          <div class="app-feature-box">
+            <div class="feature-box-icon" style="color:#059669; background:var(--emerald-light);">
+              🔒
+            </div>
+            <h3>Local &amp; Private by Default</h3>
+            <p>
+              No mandatory sign-ups, no ad trackers, and no developer servers reading your notes. Everything is encrypted at rest with Android Keystore keys and optional notebook locks.
+            </p>
+          </div>
+
+          <div class="app-feature-box">
+            <div class="feature-box-icon" style="color:#D97706; background:var(--saffron-light);">
+              ✒️
+            </div>
+            <h3>Write Your Way</h3>
+            <p>
+              Pressure-aware ink, highlighters, shapes, layers, lasso editing, rich Markdown text, checklists, math solving &amp; graphing, diagrams, flashcards, document scanning, and voice memos.
+            </p>
+          </div>
+
+          <div class="app-feature-box">
+            <div class="feature-box-icon" style="color:#7C3AED; background:#F5F3FF;">
+              🤖
+            </div>
+            <h3>Helpful, On-Device Intelligence</h3>
+            <p>
+              Turn handwriting or photos into searchable text, translate notes, and summarize excerpts using on-device <strong>Google ML Kit</strong> and <strong>Android AICore</strong> where supported.
+            </p>
+          </div>
+
+          <div class="app-feature-box">
+            <div class="feature-box-icon" style="color:#0284C7; background:var(--blue-light);">
+              📦
+            </div>
+            <h3>Yours to Keep</h3>
+            <p>
+              Export individual pages or full notebooks anytime, including password-encrypted <strong>SAFE</strong> backups (plus ZIP, typed text, PDF, and image exports).
+            </p>
+          </div>
+        </div>
+
+        <!-- Permissions Summary -->
+        <div style="background:var(--bg-card); border:1px solid var(--border-card); border-radius:var(--radius-lg); padding:2rem; margin-bottom:1.5rem; box-shadow:var(--shadow-sm);">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem; flex-wrap:wrap; gap:0.5rem;">
+            <h3 style="font-size:1.25rem; color:var(--navy-authority); margin:0;">
+              🛡️ Permissions We Request
+            </h3>
+            <a href="../policies/privacy-tynto.html" style="font-size:0.85rem; color:var(--saffron-600); font-weight:700; text-decoration:none;">
+              Read Full Privacy Policy &rarr;
+            </a>
+          </div>
+          <div class="policy-table-wrap" style="margin:0;">
+            <table class="policy-table">
+              <thead>
+                <tr>
+                  <th>Permission</th>
+                  <th>Purpose</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td><span class="permission-tag">CAMERA</span></td><td>Used with CameraX to scan documents into pages.</td></tr>
+                <tr><td><span class="permission-tag">RECORD_AUDIO</span></td><td>Used for voice recordings and dictation (obtain consent from participants before recording).</td></tr>
+                <tr><td><span class="permission-tag">POST_NOTIFICATIONS</span></td><td>Used for optional task reminders, displaying a generic message.</td></tr>
+                <tr><td><span class="permission-tag">INTERNET</span></td><td>Used strictly for HTTPS downloads/updates of on-device Google ML Kit / AI models (<span class="permission-tag">usesCleartextTraffic="false"</span>).</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="about-card">
+          <h2>Developer &amp; Support</h2>
+          <p style="margin-bottom:0.6rem;">
+            Tynto is crafted and published by <strong>ExaInfra Technologies</strong>.
+          </p>
+          <p style="margin-bottom:0;">
+            <strong>Feedback &amp; support:</strong> <a href="mailto:contact@exainfra.in" style="color:var(--saffron-700); font-weight:700;">contact@exainfra.in</a> &bull; <a href="../contact.html?subject=Tynto%20Support" style="color:var(--saffron-700); font-weight:700;">ExaInfra Support Desk</a>
+          </p>
+        </div>
+      </div>
+
+      <!-- Column 2: Real Screenshot Preview & Technical Specifications -->
+      <div>
+        <div class="smartphone-frame">
+          <div class="smartphone-notch"></div>
+          <div class="smartphone-screen" style="padding:0; min-height:auto; background:#F8FAFC;">
+            <img src="../assets/tynto-preview.jpg" alt="Tynto Android digital notebook library screen showing Journal, Design, Calculus, Physics notebooks, search bar, folders, and + Notebook button" style="width:100%; height:auto; display:block;" loading="lazy">
+          </div>
+        </div>
+
+        <div class="spec-box-card">
+          <h3 style="font-size:1.05rem; color:var(--navy-authority); margin-bottom:1rem; border-bottom:1px solid var(--border-card); padding-bottom:0.5rem;">
+            📱 Technical &amp; Security Profile
+          </h3>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Application</span>
+            <span class="spec-val">Tynto</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Storage &amp; Crypto</span>
+            <span class="spec-val">Android Keystore + AES-256-GCM</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Cloud Auto Backup</span>
+            <span class="spec-val">Disabled (allowBackup="false")</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Network Security</span>
+            <span class="spec-val">HTTPS Only (usesCleartextTraffic="false")</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">On-Device AI</span>
+            <span class="spec-val">ML Kit &amp; Android AICore</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Publisher</span>
+            <span class="spec-val">ExaInfra Technologies</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Support Email</span>
+            <span class="spec-val">contact@exainfra.in</span>
+          </div>
+
+          <div style="display:flex; flex-direction:column; gap:0.65rem; margin-top:1.25rem;">
+            <a href="../policies/privacy-tynto.html" class="btn btn-primary btn-full">
+              🔒 Read Privacy Policy
+            </a>
+            <a href="../contact.html?subject=Tynto%20Support" class="btn btn-full" style="background:var(--bg-subtle); color:var(--navy-authority); border:1px solid var(--border-card);">
+              ✉️ Contact App Support
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer-terminal">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-col">
+          <div class="brand-title" style="margin-bottom:0.75rem; color:#FFFFFF;">EXA<span style="color:var(--saffron-500);">INFRA</span></div>
+          <p style="font-size:0.88rem; color:#94A3B8; line-height:1.65; margin-bottom:1rem;">
+            ExaInfra Technologies — Android &amp; web application publisher and digital services studio built for privacy, speed, and reliability.
+          </p>
+          <div style="font-size:0.78rem; color:#64748B; font-weight:600; letter-spacing:0.04em;">
+            DATA JURISDICTION: REPUBLIC OF INDIA &bull; DPDP ACT 2023
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Android Applications</h4>
+          <ul>
+            <li><a href="freshkeeper.html">FreshKeeper Grocery Tracker</a></li>
+            <li><a href="karyamitra.html">KaryaMitra Regional To-Do</a></li>
+            <li><a href="sanatan-ai.html">Sanatan AI Devotional Companion</a></li>
+            <li><a href="scalp-vault.html">Scalp Vault Clinical Trichoscopy</a></li>
+            <li><a href="studio-pro.html">Studio Pro Audio Editor &amp; DAW</a></li>
+            <li><a href="timepay-365.html">TimePay 365 Time &amp; Payroll</a></li>
+            <li><a href="document-studio.html">Document Studio PDF &amp; Vault</a></li>
+            <li><a href="clipforge-ai.html">ClipForge AI Video Studio</a></li>
+            <li><a href="tynto.html">Tynto Digital Notebook</a></li>
+            <li><a href="hydrapulse.html">HydraPulse Hydration Tracker</a></li>
+            <li><a href="index.html">All Mobile Applications</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Studio &amp; Policies</h4>
+          <ul>
+            <li><a href="../index.html">ExaInfra Studio Home</a></li>
+            <li><a href="../about.html">About ExaInfra</a></li>
+            <li><a href="../policies/privacy-tynto.html">Tynto Privacy Policy</a></li>
+            <li><a href="../policies/privacy-hydrapulse.html">HydraPulse Privacy Policy</a></li>
+            <li><a href="../policies/privacy-ai-presentation-studio.html">AI Presentation Studio Privacy Policy</a></li>
+            <li><a href="../policies/privacy.html">Master Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Compliance &amp; Support</h4>
+          <p style="font-size:0.85rem; color:#94A3B8; line-height:1.6; margin-bottom:0.75rem;">
+            Official developer support and privacy compliance desk.
+          </p>
+          <div style="font-size:0.85rem; margin-bottom:0.6rem;">
+            <a href="mailto:contact@exainfra.in" style="color:var(--saffron-400); text-decoration:none; font-weight:700;">✉ contact@exainfra.in</a>
+          </div>
+          <div style="font-size:0.78rem; color:#64748B; font-weight:600;">
+            GOOGLE PLAY VERIFIED DEVELOPER
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          &copy; 2026 ExaInfra Technologies. All Rights Reserved.
+        </div>
+        <div style="display:flex; gap:1.5rem; flex-wrap:wrap;">
+          <a href="../policies/privacy-tynto.html" style="color:#94A3B8; text-decoration:none;">Tynto Policy</a>
+          <a href="../policies/data-deletion.html" style="color:var(--saffron-400); text-decoration:none; font-weight:600;">Data Deletion</a>
+          <a href="../policies/terms.html" style="color:#94A3B8; text-decoration:none;">Terms of Service</a>
+          <a href="../contact.html" style="color:#94A3B8; text-decoration:none;">Contact Desk</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="../app.js?v=20261209"></script>
+</body>
+</html>

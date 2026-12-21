@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Sanatan AI — Daily Hindu Devotional, Panchang &amp; Scriptures App | ExaInfra.in</title>
+  <meta name="description" content="Welcome to Sanatan AI — your privacy-first, offline-first Android companion for daily Hindu devotional practices, scriptural learning, and precise Panchang calculations.">
+  <link rel="canonical" href="https://exainfra.in/apps/sanatan-ai.html">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0B192C">
+
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="../assets/favicon-48x48.png">
+  <link rel="shortcut icon" href="../favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css?v=20261209">
+</head>
+<body class="sovereign-theme">
+  <!-- Top Status Bar -->
+  <div class="national-ticker-bar">
+    <div class="container ticker-inner">
+      <div class="compliance-status-pill">
+        <span class="live-pulse-dot"></span>
+        <span>PRIVACY-FIRST ANDROID APP: <strong>OFFLINE-FIRST</strong></span>
+      </div>
+      <div class="ticker-text">
+        <span><strong>AES-256-GCM</strong> Hardware KeyStore &bull; <strong>Zero Ads &amp; Zero Telemetry</strong> &bull; <strong>Offline Scriptures &amp; Panchang</strong></span>
+      </div>
+      <div class="ticker-node">
+        <span>DEVELOPER: EXAINFRA TECHNOLOGIES</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Navigation Header -->
+  <header class="navbar-terminal" id="mainNavbar">
+    <div class="container nav-container">
+      <a href="../index.html" class="brand-wrap">
+        <div class="brand-emblem">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+            <path d="M2 17l10 5 10-5"></path>
+            <path d="M2 12l10 5 10-5"></path>
+          </svg>
+        </div>
+        <div class="brand-text-col">
+          <div class="brand-title">EXA<span>INFRA</span></div>
+          <div class="brand-sub">APP PUBLISHER &amp; DIGITAL STUDIO</div>
+        </div>
+      </a>
+
+      <!-- Desktop Nav Menu -->
+      <nav class="nav-menu">
+        <a href="../index.html" class="nav-link">Home</a>
+        <a href="../apps/index.html" class="nav-link active">Android Apps</a>
+        <a href="../index.html#services" class="nav-link">Digital Services</a>
+        <a href="../about.html" class="nav-link">About Us</a>
+        <a href="../policies/privacy.html" class="nav-link">Privacy &amp; Policies</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="../contact.html" class="btn btn-primary btn-sm nav-contact-btn">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+          <span>Developer Support</span>
+        </a>
+
+        <button class="mobile-toggle-btn" id="btnMobileToggle" aria-label="Open Navigation Menu" aria-expanded="false" aria-controls="mobileNavDrawer">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Backdrop & Drawer -->
+  <div class="mobile-nav-backdrop" id="mobileNavBackdrop" onclick="closeMobileNav()"></div>
+  <div class="mobile-nav-drawer" id="mobileNavDrawer" role="dialog" aria-modal="true" aria-label="Mobile Navigation Menu">
+    <div class="mobile-nav-header">
+      <div class="brand-title">EXA<span>INFRA</span></div>
+      <button class="mobile-close-btn" id="btnMobileClose" aria-label="Close Mobile Menu">&times;</button>
+    </div>
+    <div class="mobile-nav-links">
+      <a href="../index.html" class="mobile-link">Home</a>
+      <a href="../apps/index.html" class="mobile-link">📱 Published Android Apps</a>
+      <a href="../apps/freshkeeper.html" class="mobile-link">🍏 FreshKeeper</a>
+      <a href="../apps/karyamitra.html" class="mobile-link">🎙️ KaryaMitra</a>
+      <a href="../apps/sanatan-ai.html" class="mobile-link active">🕉️ Sanatan AI</a>
+      <a href="../about.html" class="mobile-link">🏢 About ExaInfra</a>
+      <a href="../policies/privacy-sanatan-ai.html" class="mobile-link">🛡️ Sanatan AI Privacy</a>
+      <a href="../contact.html" class="mobile-link">✉️ Support Desk</a>
+    </div>
+    <div style="margin-top: 1.5rem;">
+      <a href="../contact.html" class="btn btn-primary btn-full" onclick="closeMobileNav()">
+        <span>✉️ Contact Support Desk</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="apps-hero-section">
+    <div class="container">
+      <div class="app-product-header">
+        <div class="app-product-icon-large" style="background: linear-gradient(135deg, #D97706 0%, #B45309 100%);">
+          🕉️
+        </div>
+        <div class="app-product-meta">
+          <div style="display:flex; align-items:center; gap:0.6rem; margin-bottom:0.4rem; flex-wrap:wrap;">
+            <span class="app-pill" style="background:rgba(217, 119, 6, 0.25); border-color:#D97706; color:#FDE68A;">
+              ★ PRIVACY-FIRST COMPANION
+            </span>
+            <span class="app-pill">100% Offline-First</span>
+            <span class="app-pill">Zero Ads &amp; Zero Telemetry</span>
+          </div>
+          <h1>About Sanatan AI</h1>
+          <p class="app-product-tagline">
+            Welcome to <strong>Sanatan AI</strong> — your privacy-first, authentic companion for daily Hindu devotional practices, scriptural learning, and precise Panchang calculations.
+          </p>
+
+          <div style="display:flex; gap:1rem; align-items:center; flex-wrap:wrap; margin-top:1.25rem;">
+            <a href="../policies/privacy-sanatan-ai.html" class="btn btn-primary">
+              <span>🛡️ Sanatan AI Privacy Policy</span>
+            </a>
+
+            <a href="../contact.html?subject=Sanatan%20AI%20Support" class="btn" style="background:rgba(255, 255, 255, 0.12); color:#FFFFFF; border:1px solid rgba(255, 255, 255, 0.25);">
+              <span>✉️ App Support &amp; Feedback</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Details Section -->
+  <main class="container">
+    <div class="app-detail-layout">
+
+      <!-- Column 1: Mission, 5 Pillars, Our Promise & Permissions -->
+      <div>
+        <div class="about-card">
+          <span class="section-tag" style="background:var(--saffron-light); color:var(--saffron-700); border-color:var(--saffron-border); margin-bottom:0.75rem;">
+            OUR MISSION
+          </span>
+          <h2>Sacred Wisdom, Zero Privacy Compromise</h2>
+          <p>
+            Sanatan AI was created with a simple yet profound vision: <strong>to make the timeless wisdom and sacred heritage of Sanatan Dharma accessible to everyone, everywhere — respectfully, accurately, and with zero privacy compromise.</strong>
+          </p>
+          <p style="margin-bottom:0;">
+            In a digital world filled with distractions, advertisements, and data harvesting, Sanatan AI stands apart as a peaceful, silent space for your daily spiritual journey.
+          </p>
+        </div>
+
+        <div class="section-header-block" style="text-align:left; margin:2rem 0 1rem;">
+          <span class="section-tag">KEY PILLARS OF SANATAN AI</span>
+          <h2 class="section-title" style="font-size:1.85rem; margin-top:0.35rem;">5 Core Pillars</h2>
+        </div>
+
+        <div class="app-features-grid">
+          <div class="app-feature-box">
+            <div class="feature-box-icon" style="color:#B45309; background:var(--saffron-light);">
+              📜
+            </div>
+            <h3>1. Scriptural Authenticity</h3>
+            <p>
+              We believe sacred texts should be accessible in their original beauty. Sanatan AI includes bundled offline scripture collections (such as the <em>Bhagavad Gita</em>, key <em>Upanishads</em>, and <em>Stotrams</em>) with Devanagari text, IAST Romanized transliteration, word-by-word glosses, and translations in both English and Hindi.
+            </p>
+          </div>
+
+          <div class="app-feature-box">
+            <div class="feature-box-icon" style="color:#0284C7; background:var(--blue-light);">
+              🌌
+            </div>
+            <h3>2. Astronomical Precision</h3>
+            <p>
+              Every ritual and observance relies on accurate time. Sanatan AI uses high-precision astronomical algorithms to compute daily <strong>Panchang</strong> parameters — including <em>Tithi</em>, <em>Nakshatra</em>, <em>Yoga</em>, <em>Karana</em>, exact local <em>Sunrise/Sunset</em>, <em>Rahu Kalam</em>, and <em>Day/Night Choghadiya</em> — tailored to your specific city across global locations.
+            </p>
+          </div>
+
+          <div class="app-feature-box">
+            <div class="feature-box-icon" style="color:#059669; background:var(--emerald-light);">
+              🔒
+            </div>
+            <h3>3. 100% Privacy-First &amp; Offline</h3>
+            <p>
+              Sanatan AI operates <strong>100% locally on your device</strong>: no account required, private journal entries encrypted on-device with hardware-backed <strong>AES-256-GCM encryption</strong> via Android KeyStore, zero tracking, and zero advertisements — ever.
+            </p>
+          </div>
+
+          <div class="app-feature-box">
+            <div class="feature-box-icon" style="color:#7C3AED; background:#F5F3FF;">
+              🤖
+            </div>
+            <h3>5. Grounded, Respectful AI</h3>
+            <p>
+              When using our optional retrieval-assisted AI feature (<em>Ask Sanatan</em>), answers are strictly grounded in verified scriptural references. The app distinguishes traditional interpretations from historical facts, never invents quotes, and respects the sanctity of tradition.
+            </p>
+          </div>
+        </div>
+
+        <!-- Pillar 4: Complete Devotional Suite -->
+        <div class="about-card">
+          <h2>4. 📿 Complete Devotional Suite</h2>
+          <p>Designed for daily practice, Sanatan AI includes:</p>
+          <ul style="list-style:disc; padding-left:1.35rem; color:var(--text-secondary); line-height:1.75; margin-bottom:0;">
+            <li><strong>Digital Japa Mala Counter:</strong> Track your daily mantra repetitions with tactile feedback and round completions.</li>
+            <li><strong>Puja Assistant &amp; Samagri Checklists:</strong> Step-by-step guides for household puja rituals.</li>
+            <li><strong>Vrat &amp; Observance Tracking:</strong> Keep track of Ekadashi, Pradosham, Amavasya, Purnima, and major festival dates.</li>
+            <li><strong>Devotional Audio:</strong> Peaceful, offline-friendly ambient sounds (temple bell, tanpura) for deep meditation and daily Aarti.</li>
+          </ul>
+        </div>
+
+        <!-- Our Promise -->
+        <div class="about-card" style="background:var(--saffron-light); border-color:var(--saffron-border);">
+          <h2 style="color:var(--saffron-700);">Our Promise</h2>
+          <ul style="list-style:disc; padding-left:1.35rem; color:var(--text-secondary); line-height:1.75; margin-bottom:0;">
+            <li><strong>Respect for Tradition:</strong> We honor traditional lineages, family customs, and regional astronomical traditions (<em>Amanta</em> and <em>Purnimanta</em>).</li>
+            <li><strong>Open &amp; Ethical:</strong> Built with open technology, transparent algorithms, and deep respect for user autonomy.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Column 2: Phone Preview & Technical Profile -->
+      <div>
+        <div class="smartphone-frame">
+          <div class="smartphone-notch"></div>
+          <div class="smartphone-screen" style="padding:0; min-height:auto; background:#FAF5EE;">
+            <img src="../assets/sanatan-ai-preview.jpg" alt="Sanatan AI mobile app screenshot showing Today's Panchang for Varanasi, Daily Sadhana routine, Daily Shloka from Bhagavad Gita 2.47, Ask Sanatan, and Daily Puja checklist" style="width:100%; height:auto; display:block;" loading="lazy">
+          </div>
+        </div>
+
+        <div class="spec-box-card">
+          <h3 style="font-size:1.05rem; color:var(--navy-authority); margin-bottom:1rem; border-bottom:1px solid var(--border-card); padding-bottom:0.5rem;">
+            📱 Technical &amp; Privacy Profile
+          </h3>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Application</span>
+            <span class="spec-val">Sanatan AI</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Operation Mode</span>
+            <span class="spec-val">100% Offline-First</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Local Storage</span>
+            <span class="spec-val">Room DB &amp; DataStore</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Journal Encryption</span>
+            <span class="spec-val">AES-256-GCM KeyStore</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Ads &amp; Analytics</span>
+            <span class="spec-val">None (Zero SDKs)</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Traditions</span>
+            <span class="spec-val">Amanta &amp; Purnimanta</span>
+          </div>
+          <div class="spec-list-row">
+            <span class="spec-lbl">Publisher</span>
+            <span class="spec-val">ExaInfra Technologies</span>
+          </div>
+
+          <div style="display:flex; flex-direction:column; gap:0.65rem; margin-top:1.25rem;">
+            <a href="../policies/privacy-sanatan-ai.html" class="btn btn-primary btn-full">
+              🛡️ Read Privacy Policy
+            </a>
+            <a href="../contact.html?subject=Sanatan%20AI%20Support" class="btn btn-full" style="background:var(--bg-subtle); color:var(--navy-authority); border:1px solid var(--border-card);">
+              ✉️ Contact App Support
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer-terminal">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-col">
+          <div class="brand-title" style="margin-bottom:0.75rem; color:#FFFFFF;">EXA<span style="color:var(--saffron-500);">INFRA</span></div>
+          <p style="font-size:0.88rem; color:#94A3B8; line-height:1.65; margin-bottom:1rem;">
+            ExaInfra Technologies — Android &amp; web application publisher and digital services studio built for privacy, speed, and reliability.
+          </p>
+          <div style="font-size:0.78rem; color:#64748B; font-weight:600; letter-spacing:0.04em;">
+            DATA JURISDICTION: REPUBLIC OF INDIA &bull; DPDP ACT 2023
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Android Applications</h4>
+          <ul>
+            <li><a href="freshkeeper.html">FreshKeeper Grocery Tracker</a></li>
+            <li><a href="karyamitra.html">KaryaMitra Regional To-Do</a></li>
+            <li><a href="sanatan-ai.html">Sanatan AI Devotional Companion</a></li>
+            <li><a href="scalp-vault.html">Scalp Vault Hair Health</a></li>
+            <li><a href="studio-pro.html">Studio Pro Audio Editor &amp; DAW</a></li>
+            <li><a href="timepay-365.html">TimePay 365 Time &amp; Payroll</a></li>
+            <li><a href="document-studio.html">Document Studio PDF &amp; Vault</a></li>
+            <li><a href="clipforge-ai.html">ClipForge AI Video Studio</a></li>
+            <li><a href="tynto.html">Tynto Digital Notebook</a></li>
+            <li><a href="hydrapulse.html">HydraPulse Hydration Tracker</a></li>
+            <li><a href="index.html">All Mobile Applications</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Studio &amp; Policies</h4>
+          <ul>
+            <li><a href="../index.html">ExaInfra Studio Home</a></li>
+            <li><a href="../about.html">About ExaInfra</a></li>
+            <li><a href="../policies/privacy-sanatan-ai.html">Sanatan AI Privacy Policy</a></li>
+            <li><a href="../policies/privacy-scalp-vault.html">Scalp Vault Privacy Policy</a></li>
+            <li><a href="../policies/privacy-studio-pro.html">Studio Pro Privacy Policy</a></li>
+            <li><a href="../policies/privacy-timepay-365.html">TimePay 365 Privacy Policy</a></li>
+            <li><a href="../policies/privacy-document-studio.html">Document Studio Privacy Policy</a></li>
+            <li><a href="../policies/privacy-clipforge-ai.html">ClipForge AI Privacy Policy</a></li>
+            <li><a href="../policies/privacy-tynto.html">Tynto Privacy Policy</a></li>
+            <li><a href="../policies/privacy-hydrapulse.html">HydraPulse Privacy Policy</a></li>
+            <li><a href="../policies/privacy-ai-presentation-studio.html">AI Presentation Studio Privacy Policy</a></li>
+            <li><a href="../policies/privacy.html">Master Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Compliance &amp; Support</h4>
+          <p style="font-size:0.85rem; color:#94A3B8; line-height:1.6; margin-bottom:0.75rem;">
+            Official developer support and privacy compliance desk.
+          </p>
+          <div style="font-size:0.85rem; margin-bottom:0.6rem;">
+            <a href="mailto:privacy@exainfra.in" style="color:var(--saffron-400); text-decoration:none; font-weight:700;">✉ privacy@exainfra.in</a>
+          </div>
+          <div style="font-size:0.78rem; color:#64748B; font-weight:600;">
+            GOOGLE PLAY VERIFIED DEVELOPER
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          &copy; 2026 ExaInfra Technologies. All Rights Reserved.
+        </div>
+        <div style="display:flex; gap:1.5rem; flex-wrap:wrap;">
+          <a href="../policies/privacy-sanatan-ai.html" style="color:#94A3B8; text-decoration:none;">Sanatan AI Policy</a>
+          <a href="../policies/data-deletion.html" style="color:var(--saffron-400); text-decoration:none; font-weight:600;">Data Deletion</a>
+          <a href="../policies/terms.html" style="color:#94A3B8; text-decoration:none;">Terms of Service</a>
+          <a href="../contact.html" style="color:#94A3B8; text-decoration:none;">Contact Desk</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="../app.js?v=20261209"></script>
+</body>
+</html>
